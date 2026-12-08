@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Animal Care Center Veteriner Kliniği</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--lac:#24335a;--yesil:#9fd3c7;--yesil2:#d6eee8;--mercan:#ee6a4e;--seftali:#fde3d9;--zemin:#f3f6f8;--soluk:#5f6b7d}
+html{scroll-behavior:smooth}
+body{font-family:"Lexend",system-ui,sans-serif;background:var(--zemin);color:var(--lac);line-height:1.55;font-weight:400}
+img{display:block;max-width:100%}
+.kap{max-width:1260px;margin:0 auto;padding:0 20px}
+h1,h2,h3{letter-spacing:-.03em;line-height:1.1;font-weight:600}
+
+.ust{padding:18px 0}
+.ust .kap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--lac)}
+.logo img{width:44px;height:44px}
+.logo b{font-weight:600;font-size:1.05rem;line-height:1.1;display:block}
+.logo span{font-size:.76rem;color:var(--soluk)}
+.menu{display:flex;gap:4px;background:#fff;border-radius:99px;padding:5px}
+.menu a{padding:9px 16px;border-radius:99px;text-decoration:none;color:var(--lac);font-size:.92rem}
+.menu a:hover{background:var(--zemin)}
+.tel{background:var(--lac);color:#fff;text-decoration:none;padding:11px 18px;border-radius:99px;font-weight:500;font-size:.92rem}
+
+.b{display:grid;gap:12px}
+.t{border-radius:28px;overflow:hidden;position:relative;background:#fff}
+.t>img{width:100%;height:100%;object-fit:cover}
+.etiket{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);padding:8px 14px;border-radius:99px;font-size:.84rem;font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:99px;font-weight:600;text-decoration:none;font-size:.95rem}
+.btn-m{background:var(--mercan);color:#fff}
+.btn-l{background:var(--lac);color:#fff}
+.btn-b{background:#fff;color:var(--lac)}
+
+.hero{grid-template-columns:1.25fr .9fr .9fr;grid-template-rows:290px 230px}
+.t-baslik{grid-row:span 2;background:var(--yesil2);padding:40px;display:flex;flex-direction:column;justify-content:space-between}
+.t-baslik h1{font-size:clamp(2.3rem,4vw,3.6rem)}
+.t-baslik p{color:var(--soluk);margin:16px 0 24px;max-width:26em}
+.dugmeler{display:flex;gap:8px;flex-wrap:wrap}
+.patiler-ikon{display:flex;gap:8px}
+.patiler-ikon svg{width:30px;height:30px;fill:var(--lac);opacity:.85}
+.t-hero{grid-column:span 2}
+.t-puan{background:var(--mercan);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.t-puan b{font-size:3.4rem;font-weight:700;line-height:1}
+.t-puan .yildiz{letter-spacing:2px}
+.t-saat{background:var(--lac);color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.t-saat b{font-size:1.35rem}
+.t-saat span{color:#c3cbdb;font-size:.9rem}
+.nokta{display:inline-block;width:10px;height:10px;border-radius:50%;background:#3ccf86;margin-right:8px}
+
+.bolum{padding:80px 0 0}
+.bolum-bas{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:22px;padding:0 6px}
+.bolum-bas h2{font-size:clamp(1.9rem,3.2vw,2.8rem)}
+.bolum-bas p{color:var(--soluk);max-width:28em}
+
+.hizmet{grid-template-columns:repeat(4,1fr);grid-auto-rows:320px}
+.h-kart .alt{position:absolute;left:12px;right:12px;bottom:12px;background:#fff;border-radius:20px;padding:16px 18px}
+.h-kart h3{font-size:1.1rem}
+.h-kart p{font-size:.86rem;color:var(--soluk)}
+.genis{grid-column:span 2}
+.t-renk{padding:28px;display:flex;flex-direction:column;justify-content:space-between}
+.t-renk h3{font-size:1.4rem;margin-bottom:8px}
+.t-renk p{color:var(--soluk)}
+.seftali{background:var(--seftali)}
+.yesil{background:var(--yesil)}
+
+.klinik{background:var(--lac);color:#fff;border-radius:36px;padding:52px 36px;margin-top:80px}
+.klinik .bolum-bas p{color:#c3cbdb}
+.klinik-b{grid-template-columns:1.3fr 1fr 1fr;grid-template-rows:240px 240px}
+.klinik .t{background:#2f4170}
+.uzun{grid-row:span 2}
+.t-bilgi{padding:26px;display:flex;flex-direction:column;justify-content:space-between}
+.t-bilgi b{font-size:1.2rem}
+.t-bilgi span{color:#c3cbdb;font-size:.92rem}
+.t-yesil{background:var(--yesil)!important;color:var(--lac)}
+.t-yesil span{color:#3d4a63}
+
+.yorum-b{grid-template-columns:1fr 2fr}
+.yorum-b .t{padding:36px}
+.yorum-b .buyuk{font-size:6rem;font-weight:700;line-height:1;color:var(--mercan)}
+.yorum-b h3{font-size:1.6rem;margin-bottom:10px}
+.yorum-b p{color:var(--soluk)}
+
+.cta{grid-template-columns:1fr 1fr;margin-top:12px}
+.cta .t-renk{background:var(--mercan);color:#fff;padding:44px}
+.cta .t-renk h2{font-size:clamp(1.9rem,3vw,2.6rem);margin-bottom:12px}
+.cta .t-renk p{color:#ffe6de;margin-bottom:24px}
+.cta .foto{min-height:320px}
+
+.ilet{grid-template-columns:1fr 1fr 1.4fr;margin:80px 0 60px}
+.ilet .t{padding:26px}
+.ilet small{display:block;color:var(--soluk);font-size:.8rem;margin-bottom:4px}
+.ilet a,.ilet p{display:block;color:var(--lac);font-weight:600;text-decoration:none;font-size:1.02rem}
+.t-wa{background:#25d366!important;display:flex!important;flex-direction:column;justify-content:space-between;min-height:180px}
+.t-wa h3{color:#fff;font-size:1.4rem}
+.t-wa svg{width:40px;height:40px;fill:#fff}
+.t-harita{grid-row:span 2;padding:0!important;min-height:380px}
+.t-harita iframe{width:100%;height:100%;border:0}
+footer{text-align:center;color:var(--soluk);font-size:.85rem;padding:0 0 40px}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:600;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+a:focus-visible{outline:3px solid var(--mercan);outline-offset:3px}
+
+@media (max-width:1020px){
+  .menu{display:none}
+  .hero{grid-template-columns:1fr 1fr;grid-template-rows:auto 260px 190px}
+  .t-baslik{grid-column:span 2;grid-row:auto}
+  .hizmet{grid-template-columns:1fr 1fr}
+  .klinik-b{grid-template-columns:1fr 1fr;grid-template-rows:260px 200px 200px}
+  .uzun{grid-row:auto;grid-column:span 2}
+  .yorum-b,.cta{grid-template-columns:1fr}
+  .ilet{grid-template-columns:1fr 1fr}
+  .t-harita{grid-column:span 2;grid-row:auto}
+  .bolum-bas{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:600px){
+  .kap{padding:0 12px}
+  .tel{display:none}
+  .t-baslik{padding:28px 22px}
+  .hero{grid-template-rows:auto 230px 170px}
+  .hizmet{grid-template-columns:1fr;grid-auto-rows:290px}
+  .genis{grid-column:auto}
+  .t-renk{min-height:0}
+  .hizmet .t-renk{height:auto}
+  .klinik{padding:38px 14px;border-radius:26px}
+  .klinik-b{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:220px}
+  .uzun{grid-column:auto}
+  .ilet{grid-template-columns:1fr}
+  .t-harita{grid-column:auto}
+  .cta .t-renk{padding:30px 24px}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <a class="logo" href="#"><img src="../assets/logo-v2.png" alt=""><div><b>Animal Care Center</b><span>Veteriner Kliniği</span></div></a>
+    <nav class="menu"><a href="#hizmetler">Hizmetler</a><a href="#klinik">Klinik</a><a href="#iletisim">İletişim</a></nav>
+    <a class="tel" href="tel:+905528034616">0552 803 46 16</a>
+  </div>
+</header>
+
+<main class="kap">
+  <section class="b hero">
+    <div class="t t-baslik">
+      <div class="patiler-ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="5" cy="9" r="2.2"/><circle cx="9.5" cy="5" r="2.2"/><circle cx="14.5" cy="5" r="2.2"/><circle cx="19" cy="9" r="2.2"/><path d="M12 10c-3 0-6.5 4.5-6.5 7.3 0 2 1.6 2.9 3.3 2.9 1.4 0 2-.7 3.2-.7s1.8.7 3.2.7c1.7 0 3.3-.9 3.3-2.9C18.5 14.5 15 10 12 10z"/></svg></div>
+      <div>
+        <h1>Kedinizin ve köpeğinizin sağlığı bizde emin ellerde</h1>
+        <p>Fikirtepe'de, haftanın her günü açık veteriner kliniği. Muayene, aşı, tanı ve tedavi takibi.</p>
+        <div class="dugmeler">
+          <a class="btn btn-m" href="https://wa.me/905528034616?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Randevu al</a>
+          <a class="btn btn-b" href="#hizmetler">Hizmetler</a>
+        </div>
+      </div>
+    </div>
+    <div class="t t-hero"><img src="../assets/kedi-evde.jpg" alt="Pencere kenarında uzanan beyaz gri kedi" style="object-position:50% 45%"><span class="etiket">Mutlu ve sağlıklı can dostları</span></div>
+    <div class="t t-puan"><span class="yildiz">★★★★★</span><div><b>4,8</b><div>Google'da 230 yorum</div></div></div>
+    <div class="t t-saat"><b><span class="nokta"></span>Her gün açık</b><span>Pzt – Cmt 09:00–20:00<br>Pazar 10:00–17:00</span></div>
+  </section>
+
+  <section class="bolum" id="hizmetler">
+    <div class="bolum-bas"><h2>Hizmetlerimiz</h2><p>Kedi ve köpeklerinizin yavruluktan yaşlılığa her dönemi için.</p></div>
+    <div class="b hizmet">
+      <div class="t h-kart genis"><img src="../assets/kedi-muayene.jpg" alt="Muayene masasında gri kedi" loading="lazy"><div class="alt"><h3>Muayene ve tanı</h3><p>Dikkatli muayene, doğru tanı</p></div></div>
+      <div class="t h-kart"><img src="../assets/asi.jpg" alt="Muayene masasında yavru köpek" loading="lazy"><div class="alt"><h3>Aşı</h3><p>Aşı takvimi ve parazit koruması</p></div></div>
+      <div class="t t-renk seftali"><div><h3>Doğru tanı hayat kurtarır</h3><p>Başka yerde çözüm bulunamayan rahatsızlıklarda da kaynağı arıyor, tedaviyi sonuna kadar takip ediyoruz.</p></div></div>
+      <div class="t t-renk yesil"><div><h3>Mama ve aksesuar</h3><p>Kedi ve köpek maması, ödül, tasma ve oyuncak kliniğimizdeki mağazada.</p></div></div>
+      <div class="t h-kart"><img src="../assets/petshop.jpg" alt="Mama ve aksesuar rafları" loading="lazy"><div class="alt"><h3>Mağaza</h3><p>Geniş mama ve aksesuar çeşidi</p></div></div>
+      <div class="t h-kart genis"><img src="../assets/yasli-kopek.jpg" alt="Sahibinin kucağında dinlenen yaşlı labrador" loading="lazy"><div class="alt"><h3>Tedavi takibi</h3><p>Uzun süren rahatsızlıklarda yakın takip</p></div></div>
+    </div>
+  </section>
+
+  <section class="klinik" id="klinik">
+    <div class="bolum-bas"><h2>Kliniğimiz</h2><p>Fikirtepe Elite Concept'te, geniş ve ferah bir klinik. Girişimiz tekerlekli sandalyeye uygun.</p></div>
+    <div class="b klinik-b">
+      <div class="t uzun"><img src="../assets/resepsiyon.jpg" alt="Animal Care Center resepsiyonu" loading="lazy"></div>
+      <div class="t"><img src="../assets/tabela.jpg" alt="Animal Care Center tabelası" loading="lazy"></div>
+      <div class="t t-bilgi"><b>Kolay ulaşım</b><span>Rüzgar Sokak, Elite Concept A2 Blok No:44 BF</span></div>
+      <div class="t t-bilgi t-yesil"><b>Haftanın 7 günü</b><span>Pazar günü de 10:00–17:00 arası açığız.</span></div>
+      <div class="t"><img src="../assets/dinlenen-kopek.jpg" alt="Klinikte dinlenen köpek" loading="lazy" style="object-position:50% 75%"></div>
+    </div>
+  </section>
+
+  <section class="bolum">
+    <div class="b yorum-b">
+      <div class="t"><div class="buyuk">4,8</div><p>Google'da 230 yorum</p></div>
+      <div class="t" style="display:flex;flex-direction:column;justify-content:center"><h3>Hasta sahiplerimiz ne diyor?</h3><p>Yorumlarda en çok doğru tanıdan ve hekimlerimizin ilgisinden söz ediliyor. Uzun bir arayıştan sonra bize gelen pek çok can dostu burada iyileşti.</p></div>
+    </div>
+    <div class="b cta">
+      <div class="t t-renk"><div><h2>Randevunuzu WhatsApp'tan alın</h2><p>Yazın ya da arayın, size uygun saati birlikte belirleyelim.</p><div class="dugmeler"><a class="btn btn-b" href="https://wa.me/905528034616?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a><a class="btn btn-l" href="tel:+905528034616">Arayın</a></div></div></div>
+      <div class="t foto"><img src="../assets/patiler.jpg" alt="Avuçta duran köpek patisi ve yanında kedi patisi" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="iletisim">
+    <div class="b ilet">
+      <a class="t t-wa" href="https://wa.me/905528034616?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><h3>WhatsApp'tan yazın</h3></a>
+      <div class="t"><small>Telefon</small><a href="tel:+905528034616">0552 803 46 16</a><small style="margin-top:14px">Saatler</small><p>Pzt – Cmt 09:00–20:00<br>Pazar 10:00–17:00</p></div>
+      <div class="t t-harita"><iframe src="https://maps.google.com/maps?q=Animal%20Care%20Center%20Veteriner%20Klini%C4%9Fi%20Fikirtepe&output=embed" loading="lazy" title="Animal Care Center konumu"></iframe></div>
+      <div class="t" style="grid-column:span 2"><small>Adres</small><p>Fikirtepe Mah. Rüzgar Sok. Elite Concept A2 Blok No:44 BF, Kadıköy / İstanbul</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>© 2026 Animal Care Center Veteriner Kliniği, Fikirtepe, Kadıköy</footer>
+
+<a class="wa-sabit" href="https://wa.me/905528034616?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(15,31,61,.88);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
