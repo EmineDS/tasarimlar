@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Özkal CNC ve Otomat · Doğalgaz, otogaz ve otomotiv parçaları</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gece:#111315;--panel:#1a1d21;--panel2:#24282d;--turuncu:#ff6a1a;--metin:#ece9e4;--gri:#9aa0a8;--acik:#e8e4dd}
+html{scroll-behavior:smooth}
+body{font-family:"Barlow",system-ui,sans-serif;background:var(--gece);color:var(--metin);line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+h1,h2,h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:.95;letter-spacing:-.01em}
+.kap{max-width:1240px;margin:0 auto;padding:0 32px}
+a{color:inherit}
+
+header{position:absolute;top:0;left:0;right:0;z-index:20}
+header .kap{display:flex;align-items:center;justify-content:space-between;height:86px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:44px;height:44px}
+.logo b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:1.5rem;letter-spacing:.06em;line-height:1}
+.logo span{display:block;font-size:.8rem;color:var(--gri)}
+nav ul{display:flex;gap:30px;list-style:none}
+nav a{text-decoration:none;font-weight:500}
+nav a:hover{color:var(--turuncu)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;font-weight:600;text-decoration:none;font-size:1rem;border-radius:4px;transition:background .2s,color .2s}
+.btn-t{background:var(--turuncu);color:#111}
+.btn-t:hover{background:#fff}
+.btn-c{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.btn-c:hover{background:#fff;color:#111}
+
+.hero{position:relative;min-height:min(92vh,880px);display:flex;align-items:flex-end;padding:150px 0 70px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(17,19,21,.75) 0%,rgba(17,19,21,.25) 35%,rgba(17,19,21,.85) 78%,var(--gece) 100%)}
+.hero .kap{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(3.6rem,10vw,9.5rem);text-transform:none;margin-bottom:22px}
+.hero h1 span{display:block}
+.hero h1 span:nth-child(2){color:var(--turuncu)}
+.hero p{font-size:1.2rem;max-width:560px;color:#d6d2cb;margin-bottom:32px}
+.dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+
+.seritler{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #2c3036;border-bottom:1px solid #2c3036}
+.seritler div{padding:26px 28px;border-left:1px solid #2c3036}
+.seritler div:first-child{border-left:0}
+.seritler b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:2.2rem;line-height:1;color:#fff}
+.seritler span{color:var(--gri);font-size:.95rem}
+
+section{padding:110px 0}
+.bas{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px;flex-wrap:wrap}
+.bas h2{font-size:clamp(2.6rem,5.4vw,4.6rem);max-width:700px}
+.bas p{max-width:420px;color:var(--gri)}
+
+.alanlar{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.alan{background:var(--panel);border-radius:8px;overflow:hidden;display:flex;flex-direction:column}
+.alan>img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.alan .ic{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1}
+.alan h3{font-size:2.3rem;margin-bottom:10px}
+.alan p{color:var(--gri);margin-bottom:22px;flex:1}
+.minik{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.minik img{background:#fff;border-radius:6px;aspect-ratio:1;object-fit:contain;padding:6px;width:100%}
+
+.yol{background:var(--panel)}
+.yol .kap{display:grid;grid-template-columns:1fr 1.1fr;gap:64px;align-items:center}
+.yol>.kap>img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:8px}
+.yol h2{font-size:clamp(2.6rem,5vw,4.2rem);margin-bottom:36px}
+.adimlar{list-style:none;counter-reset:a}
+.adimlar li{counter-increment:a;display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-top:1px solid #2c3036}
+.adimlar li::before{content:"0" counter(a);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:2.2rem;line-height:1;color:var(--turuncu)}
+.adimlar h3{font-size:1.7rem;margin-bottom:6px}
+.adimlar p{color:var(--gri)}
+
+.vitrin-izgara{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.vitrin-izgara figure{background:var(--acik);border-radius:8px;position:relative;overflow:hidden}
+.vitrin-izgara img{width:100%;aspect-ratio:1;object-fit:contain;padding:18px;mix-blend-mode:multiply}
+.vitrin-izgara figcaption{position:absolute;left:12px;bottom:10px;font-size:.8rem;font-weight:600;color:#3d3a35}
+
+.neden{padding-top:0}
+.neden-izgara{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#2c3036;border:1px solid #2c3036;border-radius:8px;overflow:hidden}
+.neden-izgara div{background:var(--gece);padding:34px 28px}
+.neden-izgara svg{width:34px;height:34px;stroke:var(--turuncu);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:22px}
+.neden-izgara h3{font-size:1.8rem;margin-bottom:8px}
+.neden-izgara p{color:var(--gri);font-size:.98rem}
+
+.cta{background:var(--turuncu);color:#111;padding:0}
+.cta .kap{display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch;padding:0;max-width:none}
+.cta .ic{padding:90px 60px 90px max(32px,calc((100vw - 1240px)/2 + 32px))}
+.cta h2{font-size:clamp(2.6rem,5vw,4.4rem);margin-bottom:16px}
+.cta p{font-size:1.15rem;margin-bottom:30px;max-width:520px}
+.cta .btn-t{background:#111;color:#fff}
+.cta .btn-t:hover{background:#fff;color:#111}
+.cta .btn-c{border-color:#111;color:#111}
+.cta .btn-c:hover{background:#111;color:#fff}
+.cta img{width:100%;height:100%;object-fit:cover;min-height:380px}
+
+.iletisim .kap{display:grid;grid-template-columns:1fr 1.2fr;gap:56px}
+.iletisim .kap>*{min-width:0}
+.iletisim h2{font-size:clamp(2.6rem,5vw,4rem);margin-bottom:28px}
+.iletisim dl div{padding:16px 0;border-bottom:1px solid #2c3036}
+.iletisim dt{font-size:.85rem;color:var(--gri)}
+.iletisim dd{font-weight:600;font-size:1.1rem}
+.iletisim dd a{text-decoration:none}
+.iletisim dd a:hover{color:var(--turuncu)}
+.iletisim iframe{width:100%;height:100%;min-height:420px;border:0;border-radius:8px;background:var(--panel);filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid #2c3036;padding:30px 0 100px;text-align:center;color:var(--gri);font-size:.9rem}
+
+a:focus-visible{outline:2px solid var(--turuncu);outline-offset:3px}
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.5)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:1000px){
+  nav{display:none}
+  .alanlar{grid-template-columns:1fr 1fr}
+  .yol .kap,.iletisim .kap,.cta .kap{grid-template-columns:1fr}
+  .yol>.kap>img{aspect-ratio:16/10}
+  .seritler,.neden-izgara{grid-template-columns:1fr 1fr}
+  .seritler div:nth-child(3){border-left:0}
+  .seritler div:nth-child(n+3){border-top:1px solid #2c3036}
+  .vitrin-izgara{grid-template-columns:repeat(3,1fr)}
+  .cta .ic{padding:70px 32px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{padding:0 20px}
+  header .btn{display:none}
+  section{padding:76px 0}
+  .hero{min-height:min(88vh,720px);padding:120px 0 50px}
+  .seritler div{padding:18px 16px}
+  .seritler b{font-size:1.7rem}
+  .alanlar,.neden-izgara{grid-template-columns:1fr}
+  .vitrin-izgara{grid-template-columns:1fr 1fr;gap:10px}
+  .cta .ic{padding:60px 20px}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="6" fill="#d11a2a"/><text x="24" y="32.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="21" fill="#fff" letter-spacing="-.5">ÖZ</text></svg><div><b>ÖZKAL</b><span>CNC ve Otomat Sanayi</span></div></a>
+    <nav aria-label="Ana menü"><ul><li><a href="#alanlar">Sektörler</a></li><li><a href="#uretim">Üretim</a></li><li><a href="#parcalar">Parçalar</a></li><li><a href="#iletisim">İletişim</a></li></ul></nav>
+    <a class="btn btn-t" href="https://wa.me/905327623623?text=Merhaba%2C%20teklif%20almak%20istiyorum." target="_blank" rel="noopener">Teklif alın</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../assets/talas.jpg" alt="Torna tezgâhında dönen pirinç parça ve talaşlar">
+  <div class="kap">
+    <h1><span>Doğalgaz.</span><span>Otogaz.</span><span>Otomotiv.</span></h1>
+    <p>Bu sektörlerin içinde çalışan küçük parçaları 1995'ten beri Dudullu'daki atölyemizde, otomat ve CNC tezgâhlarında üretiyoruz.</p>
+    <div class="dugmeler">
+      <a class="btn btn-t" href="https://wa.me/905327623623?text=Merhaba%2C%20%C3%A7izimimi%20g%C3%B6ndermek%20istiyorum." target="_blank" rel="noopener">Çiziminizi gönderin</a>
+      <a class="btn btn-c" href="tel:+902163645808">0216 364 58 08</a>
+    </div>
+  </div>
+</section>
+
+<div class="kap">
+  <div class="seritler">
+    <div><b>1995</b><span>Kemal Öz kurdu</span></div>
+    <div><b>ISO 9001</b><span>2015 kalite sistemi</span></div>
+    <div><b>Otomat + CNC</b><span>Seri ve hassas üretim</span></div>
+    <div><b>Dudullu</b><span>İMES Sanayi Sitesi</span></div>
+  </div>
+</div>
+
+<section id="alanlar">
+  <div class="kap">
+    <div class="bas">
+      <h2>Üç sektör, tek atölye</h2>
+      <p>Her sektörün parçası farklı malzeme ve ölçü ister. Elektrik sektörüne de bakır ve pirinç bağlantı parçaları üretiyoruz.</p>
+    </div>
+    <div class="alanlar">
+      <article class="alan">
+        <img src="../assets/dogalgaz.jpg" alt="Pirinç bağlantılı doğalgaz tesisatı" loading="lazy">
+        <div class="ic"><h3>Doğalgaz</h3><p>Doğalgaz ekipmanları için standartlara uygun, belgeli pirinç parçalar.</p>
+          <div class="minik"><img src="../assets/parca-2.jpg" alt="" loading="lazy"><img src="../assets/parca-27.jpg" alt="" loading="lazy"><img src="../assets/parca-31.jpg" alt="" loading="lazy"></div></div>
+      </article>
+      <article class="alan">
+        <img src="../assets/otogaz.jpg" alt="Araçta otogaz dönüşüm kiti" loading="lazy">
+        <div class="ic"><h3>Otogaz</h3><p>Dönüşüm kitlerinin rakor, kelepçe, somun ve cıvata gibi bütün yardımcı parçaları.</p>
+          <div class="minik"><img src="../assets/parca-46.jpg" alt="" loading="lazy"><img src="../assets/parca-44.jpg" alt="" loading="lazy"><img src="../assets/parca-17.jpg" alt="" loading="lazy"></div></div>
+      </article>
+      <article class="alan">
+        <img src="../assets/otomotiv.jpg" alt="Otomotiv üretim hattı" loading="lazy">
+        <div class="ic"><h3>Otomotiv</h3><p>Araç üreticileri ve yan sanayi için çelik ve alüminyum talaşlı imalat parçaları.</p>
+          <div class="minik"><img src="../assets/parca-42.jpg" alt="" loading="lazy"><img src="../assets/parca-95.jpg" alt="" loading="lazy"><img src="../assets/parca-100.jpg" alt="" loading="lazy"></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="yol" id="uretim">
+  <div class="kap">
+    <img src="../assets/atolye.jpg" alt="Özkal atölyesinde otomat torna tezgâhları" loading="lazy">
+    <div>
+      <h2>Çubuktan parçaya</h2>
+      <ol class="adimlar">
+        <li><div><h3>Malzeme</h3><p>Parçaya göre pirinç, çelik, alüminyum ya da bakır çubuk seçiyoruz.</p></div></li>
+        <li><div><h3>Tornalama</h3><p>Yüksek adetler otomatta, karmaşık ölçüler CNC tezgâhta işleniyor.</p></div></li>
+        <li><div><h3>Kontrol</h3><p>Parçalar ISO 9001:2015 kalite sistemimize göre ölçülüp kontrol ediliyor.</p></div></li>
+        <li><div><h3>Teslim</h3><p>Söz verdiğimiz standartta ve zamanda paketleyip teslim ediyoruz.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="parcalar">
+  <div class="kap">
+    <div class="bas">
+      <h2>Tezgâhımızdan çıkanlar</h2>
+      <p>Atölyemizde ürettiğimiz parçalardan birkaçı. Tamamı için katalog isteyebilirsiniz.</p>
+    </div>
+    <div class="vitrin-izgara">
+      <figure><img src="../assets/parca-5.jpg" alt="Pirinç parça" loading="lazy"><figcaption>Pirinç</figcaption></figure>
+      <figure><img src="../assets/parca-92.jpg" alt="Çelik blok" loading="lazy"><figcaption>Çelik</figcaption></figure>
+      <figure><img src="../assets/parca-112.jpg" alt="Delikli pirinç burç" loading="lazy"><figcaption>Pirinç</figcaption></figure>
+      <figure><img src="../assets/parca-54.jpg" alt="Bakır parça" loading="lazy"><figcaption>Bakır</figcaption></figure>
+      <figure><img src="../assets/parca-74.jpg" alt="Pirinç blok" loading="lazy"><figcaption>Pirinç</figcaption></figure>
+      <figure><img src="../assets/parca-24.jpg" alt="Alüminyum parça" loading="lazy"><figcaption>Alüminyum</figcaption></figure>
+      <figure><img src="../assets/parca-91.jpg" alt="Çelik parça" loading="lazy"><figcaption>Çelik</figcaption></figure>
+      <figure><img src="../assets/parca-105.jpg" alt="Pirinç parça" loading="lazy"><figcaption>Pirinç</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="neden">
+  <div class="kap">
+    <div class="bas"><h2>Neden Özkal?</h2></div>
+    <div class="neden-izgara">
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>1995'ten beri</h3><p>Otuz yılı aşkın süredir aynı işi yapıyoruz: talaşlı imalat.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Belgeli kalite</h3><p>ISO 9001:2015 kalite yönetim sistemiyle çalışıyoruz.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M4 20l6-6M14 4l6 6-8 8-6-6z"/></svg><h3>Özel ölçü</h3><p>Katalogda olmayan cıvata, somun ve bağlantı parçasını üretiyoruz.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><h3>Dudullu'da</h3><p>Anadolu yakasının sanayi bölgesinde, İMES Sanayi Sitesi'ndeyiz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="kap">
+    <div class="ic">
+      <h2>Parçanızın çizimini gönderin</h2>
+      <p>Malzemesine, ölçüsüne ve adedine bakıp fiyatı ve teslim süresini size bildirelim.</p>
+      <div class="dugmeler">
+        <a class="btn btn-t" href="https://wa.me/905327623623?text=Merhaba%2C%20%C3%A7izimimi%20g%C3%B6ndermek%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan gönderin</a>
+        <a class="btn btn-c" href="mailto:info@ozkalotomat.com">E-posta atın</a>
+      </div>
+    </div>
+    <img src="../assets/olcum.jpg" alt="Pirinç parçayı kumpasla ölçen usta" loading="lazy">
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <div>
+      <h2>Atölyemize gelin</h2>
+      <dl>
+        <div><dt>Adres</dt><dd>İMES Sanayi Sitesi C Blok, 311. Sokak No:9, Y. Dudullu, Ümraniye / İstanbul</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+902163645808">0216 364 58 08</a></dd></div>
+        <div><dt>Cep</dt><dd><a href="tel:+905327623623">0532 762 36 23</a></dd></div>
+        <div><dt>Faks</dt><dd>0216 364 57 92</dd></div>
+        <div><dt>E-posta</dt><dd><a href="mailto:info@ozkalotomat.com">info@ozkalotomat.com</a></dd></div>
+      </dl>
+    </div>
+    <iframe src="https://maps.google.com/maps?q=%C3%96zkal%20CNC%20ve%20Otomat%20Sanayi%2C%20Dudullu&amp;z=15&amp;output=embed" loading="lazy" title="Özkal konumu"></iframe>
+  </div>
+</section>
+
+<footer>© 2026 Özkal CNC ve Otomat Sanayi, Dudullu, Ümraniye</footer>
+
+<a class="wa-sabit" href="https://wa.me/905327623623?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(15,31,61,.88);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
