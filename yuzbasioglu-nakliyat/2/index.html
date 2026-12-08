@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Yüzbaşıoğlu Nakliyat</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--kara:#0c0d10;--kara2:#16181d;--kirmizi:#e0292f;--krem:#f2efe9;--gri:#9aa0aa;--cizgi:rgba(255,255,255,.1)}
+html{scroll-behavior:smooth}
+body{font-family:"Bricolage Grotesque",system-ui,sans-serif;background:var(--kara);color:#fff;line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+.kap{max-width:1280px;margin:0 auto;padding:0 32px}
+h1,h2,h3{line-height:1.05;letter-spacing:-.03em;font-weight:700}
+
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo svg{width:42px;height:42px}
+.logo b{display:block;font-weight:800;font-size:1.1rem;letter-spacing:.04em;line-height:1}
+.logo small{display:block;font-size:.76rem;color:var(--gri);margin-top:3px}
+
+.ust{position:absolute;top:0;left:0;right:0;z-index:20}
+.ust .kap{display:flex;align-items:center;justify-content:space-between;height:92px}
+.ust nav{display:flex;gap:32px;font-size:.95rem}
+.ust nav a{color:#d9dce1;text-decoration:none}
+.ust nav a:hover{color:#fff}
+.hap{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:99px;font-weight:600;text-decoration:none;transition:background .25s,color .25s}
+.hap-k{background:var(--kirmizi);color:#fff}
+.hap-k:hover{background:#fff;color:var(--kara)}
+.hap-c{border:1px solid rgba(255,255,255,.35);color:#fff}
+.hap-c:hover{background:#fff;color:var(--kara)}
+
+/* hero */
+.sahne{position:relative;min-height:min(100vh,940px);padding:150px 0 60px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.sahne::before{content:"";position:absolute;left:50%;top:44%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(224,41,47,.28),rgba(224,41,47,0) 62%)}
+.dev{position:absolute;left:0;right:0;top:118px;text-align:center;font-size:clamp(4rem,15.5vw,15rem);font-weight:800;font-variation-settings:"wdth" 75;line-height:1.06;padding-top:.04em;letter-spacing:-.04em;background:linear-gradient(180deg,#fff 20%,rgba(255,255,255,.12));-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.sahne .kutu{position:relative;z-index:2;width:min(290px,46vw);margin:0 auto -30px;filter:drop-shadow(0 40px 40px rgba(0,0,0,.6));animation:in 1.3s cubic-bezier(.16,.8,.24,1) .1s both}
+@keyframes in{from{transform:translateY(40px) rotate(-4deg);opacity:0}to{transform:none;opacity:1}}
+.kartlar{position:relative;z-index:3;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:14px}
+.cam{background:rgba(255,255,255,.06);border:1px solid var(--cizgi);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:22px;padding:26px}
+.cam h1{font-size:clamp(1.5rem,2.3vw,2rem);margin-bottom:18px;font-weight:700}
+.cam.kirmizi{background:linear-gradient(135deg,rgba(224,41,47,.55),rgba(224,41,47,.18));border-color:rgba(224,41,47,.6)}
+.cam b{display:block;font-size:2.6rem;font-weight:800;line-height:1}
+.cam span{color:#c9ccd2;font-size:.93rem}
+
+/* hizmetler: krem bölüm */
+.krem{background:var(--krem);color:var(--kara);padding:120px 0;border-radius:40px 40px 0 0;margin-top:-1px}
+.krem h2{font-size:clamp(2.4rem,5vw,4.6rem);max-width:12em;margin-bottom:64px}
+.satir{display:grid;grid-template-columns:90px 1fr 1.1fr;gap:40px;align-items:center;padding:38px 0;border-top:1px solid rgba(12,13,16,.14)}
+.satir:last-child{border-bottom:1px solid rgba(12,13,16,.14)}
+.satir .no{font-size:1rem;font-weight:700;color:var(--kirmizi)}
+.satir h3{font-size:clamp(1.8rem,3vw,2.6rem);margin-bottom:10px}
+.satir p{color:#4b4f57;max-width:28em}
+.satir img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:20px;filter:grayscale(.35);transition:filter .5s}
+.satir:hover img{filter:none}
+
+/* şerit */
+.serit-bolum{padding:120px 0 60px}
+.serit-bolum h2{font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:12px}
+.serit-bolum p{color:var(--gri);max-width:36em}
+.serit{display:flex;gap:16px;overflow-x:auto;padding:44px 32px 20px;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#333 transparent}
+.serit figure{flex:0 0 min(520px,82vw);scroll-snap-align:start}
+.serit img{width:100%;height:340px;object-fit:cover;border-radius:20px}
+.serit figcaption{margin-top:12px;color:#c9ccd2;font-size:.95rem}
+.serit figure.genis{flex-basis:min(760px,90vw)}
+
+
+/* söz */
+.soz{padding:110px 0;text-align:center}
+.soz blockquote{font-size:clamp(2rem,4.4vw,3.9rem);font-weight:700;line-height:1.12;letter-spacing:-.03em;max-width:17em;margin:0 auto;padding:.06em 0}
+.soz blockquote em{font-style:normal;color:var(--kirmizi)}
+.soz cite{display:block;margin-top:26px;color:var(--gri);font-style:normal}
+
+/* çağrı */
+.cagri{position:relative;margin:0 32px;border-radius:36px;overflow:hidden;min-height:560px;display:grid;place-items:center;text-align:center}
+.cagri>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cagri::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(12,13,16,.55),rgba(12,13,16,.85))}
+.cagri div{position:relative;z-index:1;padding:60px 24px}
+.cagri h2{font-size:clamp(2.6rem,6vw,5.4rem);margin-bottom:18px}
+.cagri p{color:#d4d6db;margin:0 auto 32px;max-width:30em}
+.cagri .dugmeler{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* iletişim */
+.iletisim{padding:110px 0 60px}
+.iletisim h2{font-size:clamp(2.2rem,4vw,3.6rem);margin-bottom:40px}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ig .cam small{display:block;color:var(--gri);font-size:.86rem;margin-bottom:6px}
+.ig .cam a,.ig .cam p{display:block;color:#fff;text-decoration:none;font-weight:600;font-size:1.05rem;line-height:1.5}
+.ig .cam a:hover{color:var(--kirmizi)}
+footer{border-top:1px solid var(--cizgi);padding:28px 0;color:var(--gri);font-size:.9rem}
+footer .kap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.5)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  .ust nav{display:none}
+  .kartlar,.ig{grid-template-columns:1fr 1fr}
+  .kartlar .cam:first-child{grid-column:span 2}
+  .satir{grid-template-columns:1fr;gap:18px}
+  .satir .no{display:none}
+  .sahne{min-height:auto;padding-top:220px}
+  .dev{top:110px}
+}
+@media (max-width:600px){
+  .kap{padding:0 18px}
+  .ust .hap span{display:none}
+  .ig{grid-template-columns:1fr}
+  .krem{padding:80px 0;border-radius:28px 28px 0 0}
+  .cagri{margin:0 12px;min-height:460px}
+  .serit{padding:34px 18px 20px}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Yüzbaşıoğlu Nakliyat ana sayfa">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M5 22 24 6l19 16" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10 20v22h28V20" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/><path d="M3 41c10-13 23-2 42-17" fill="none" stroke="#e0292f" stroke-width="5" stroke-linecap="round"/></svg>
+      <span><b>YÜZBAŞIOĞLU</b><small>Evden Eve Nakliyat</small></span>
+    </a>
+    <nav>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#ekip">Ekibimiz</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="hap hap-k" href="tel:+905327980678"><span>Hemen arayın</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+</header>
+
+<section class="sahne">
+  <div class="dev" aria-hidden="true">TAŞIYORUZ</div>
+  <img class="kutu" src="../assets/koliler.png" alt="Kırmızı bantla kapatılmış taşıma kolileri">
+  <div class="kap">
+    <div class="kartlar">
+      <div class="cam kirmizi">
+        <h1>İstanbul'u ve tüm Türkiye'yi güvenle ve huzurla taşıyoruz</h1>
+        <a class="hap" style="background:#fff;color:#0c0d10" href="https://wa.me/905327980678?text=Merhaba%2C%20ta%C5%9F%C4%B1nma%20i%C3%A7in%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan fiyat alın</a>
+      </div>
+      <div class="cam"><b>2002</b><span>yılından beri İstanbul'da evden eve nakliyat</span></div>
+      <div class="cam"><b>81 il</b><span>İstanbul'dan Türkiye'nin dört bir yanına</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="krem" id="hizmetler">
+  <div class="kap">
+    <h2>Ev, ofis ya da depo. Hepsini aynı özenle taşıyoruz.</h2>
+    <div class="satir">
+      <span class="no">01</span>
+      <div><h3>Evden eve nakliyat</h3><p>İstanbul'un tüm ilçelerinde şehir içi taşıma. Eşyalarınızı kendi ustalarımız paketler ve taşır.</p></div>
+      <img src="../assets/paketleme.jpg" alt="Koltuğu kırmızı koruyucu filme saran eller" loading="lazy">
+    </div>
+    <div class="satir">
+      <span class="no">02</span>
+      <div><h3>Şehirlerarası nakliyat</h3><p>Türkiye'nin tüm illerine taşıyoruz. Size bir süre veriyoruz ve taşımanız bu süre içinde tamamlanıyor.</p></div>
+      <img src="../assets/sehirlerarasi.jpg" alt="Otoyolda giden beyaz taşıma kamyonu" loading="lazy">
+    </div>
+    <div class="satir">
+      <span class="no">03</span>
+      <div><h3>Eşya depolama</h3><p>Eksperimiz eşyalarınızın listesini çıkarır, eşyalarınız saklama koşullarına uygun şekilde muhafaza edilir.</p></div>
+      <img src="../assets/depo.jpg" alt="Raflarda paketlenmiş eşyaların durduğu depo" loading="lazy">
+    </div>
+    <div class="satir">
+      <span class="no">04</span>
+      <div><h3>Ofis taşımacılığı</h3><p>Büro, ofis ve fuar taşımalarını da aynı ekip ve aynı özenle yapıyoruz.</p></div>
+      <img src="../assets/ofis.jpg" alt="Ofis mobilyalarını taşıyan ekip" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="serit-bolum" id="ekip">
+  <div class="kap">
+    <h2>Logolu araçlarımız, kendi ustalarımız</h2>
+    <p>Evden eve nakliyatı kendi ustalarımızla ve kendi araçlarımızla yapıyoruz.</p>
+  </div>
+  <div class="serit">
+    <figure><img src="../assets/tir.jpg" alt="Yüzbaşıoğlu logolu büyük beyaz tır" loading="lazy"><figcaption>Şehirlerarası taşımalar için tırımız</figcaption></figure>
+    <figure class="genis"><img src="../assets/hero-tasima.jpg" alt="Paketlenmiş kanepeyi kamyona taşıyan ekip" loading="lazy"><figcaption>Taşıma günü, eşyalar paketli</figcaption></figure>
+    <figure><img src="../assets/kamyon-kirmizi.jpg" alt="Yüzbaşıoğlu logolu kırmızı kabinli kamyon" loading="lazy"><figcaption>Şehir içi kamyonumuz</figcaption></figure>
+    <figure><img src="../assets/yeni-ev.jpg" alt="Yeni evinde kolilerin arasında çay içen çift" loading="lazy"><figcaption>Yeni evde ilk çay</figcaption></figure>
+  </div>
+</section>
+
+<section class="soz">
+  <div class="kap">
+    <blockquote>Bütün nakliyat firmaları <em>aynı değildir.</em></blockquote>
+    <cite>Yüzbaşıoğlu Nakliyat, 2002'den beri</cite>
+  </div>
+</section>
+
+<section class="cagri">
+  <img src="../assets/gece-kopru.jpg" alt="Gece Boğaz Köprüsü'nden geçen kamyon" loading="lazy">
+  <div>
+    <h2>Taşınma tarihiniz belli mi?</h2>
+    <p>Adreslerinizi ve tarihinizi yazın, size fiyat verelim.</p>
+    <div class="dugmeler">
+      <a class="hap hap-k" href="https://wa.me/905327980678?text=Merhaba%2C%20ta%C5%9F%C4%B1nma%20i%C3%A7in%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+      <a class="hap hap-c" href="tel:+905327980678">0532 798 06 78</a>
+    </div>
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <h2>Bize ulaşın</h2>
+    <div class="ig">
+      <div class="cam"><small>Anadolu Yakası</small><a href="tel:+902163122022">0216 312 20 22</a><small style="margin-top:14px">Avrupa Yakası</small><a href="tel:+902122942022">0212 294 20 22</a></div>
+      <div class="cam"><small>Cep</small><a href="tel:+905327980678">0532 798 06 78</a><a href="tel:+905343839129">0534 383 91 29</a></div>
+      <div class="cam"><small>E-posta</small><a href="mailto:yuzbasioglunakliyat@gmail.com" style="word-break:break-all">yuzbasioglunakliyat@gmail.com</a></div>
+      <div class="cam"><small>Adres</small><p>Eski Ankara Cad. Saray Sk. No:5 B Blok, Sarıgazi, Sancaktepe / İstanbul</p></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="kap"><span>© 2026 Yüzbaşıoğlu Evden Eve Nakliyat</span><span>Sarıgazi, Sancaktepe / İstanbul</span></div></footer>
+
+<a class="wa-sabit" href="https://wa.me/905327980678?text=Merhaba%2C%20ta%C5%9F%C4%B1nma%20i%C3%A7in%20fiyat%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(15,31,61,.88);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
