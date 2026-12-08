@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>KB Klinik · Ne için geliyorsunuz? Seçin, randevunuzu ayarlayalım</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gok:#56b4d3;--gok2:#3a9cbf;--koyu:#1c2428;--koyu2:#2a353a;--acik:#e9f6fa;--kar:#fff;--soluk:#5a6a71;--sari:#ffd256;--cizgi:#dbe9ee}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;color:var(--koyu);background:#fff;line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{max-width:1220px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--koyu);outline-offset:3px}
+h1,h2,h3{font-weight:800;letter-spacing:-.03em;line-height:1.05}
+
+header{background:var(--gok)}
+.nav{display:flex;align-items:center;gap:30px;height:82px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo .rozet{width:46px;height:46px;border-radius:14px;background:#fff;display:grid;place-items:center}
+.logo svg{width:34px;height:32px}
+.logo b{display:block;font-weight:800;font-size:1.25rem;line-height:1;letter-spacing:-.02em}
+.logo small{display:block;font-size:.75rem;font-weight:600;margin-top:3px;opacity:.75}
+.menu{display:flex;gap:26px;list-style:none;margin-left:auto;font-weight:700;font-size:.95rem}
+.menu a{text-decoration:none}
+.menu a:hover{text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:800;border-radius:16px;padding:15px 24px;font-size:1rem;border:0;cursor:pointer;font-family:inherit;transition:background .2s,transform .2s}
+.btn svg{width:20px;height:20px;fill:currentColor}
+.btn-k{background:var(--koyu);color:#fff}
+.btn-k:hover{background:var(--koyu2)}
+.btn-b{background:#fff;color:var(--koyu)}
+.btn-b:hover{background:var(--acik)}
+
+.hero{background:var(--gok);padding:34px 0 0;overflow:hidden}
+.hero .kap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end}
+.hero-metin{padding-bottom:80px}
+.hero h1{font-size:clamp(2.7rem,5.2vw,4.6rem)}
+.hero .alt{margin-top:16px;font-size:1.12rem;font-weight:500;max-width:560px}
+.secici{margin-top:30px;background:#fff;border-radius:24px;padding:24px;box-shadow:0 24px 50px -24px rgba(28,36,40,.45)}
+.secici legend{font-weight:800;font-size:1rem;margin-bottom:14px}
+.cipler{display:flex;flex-wrap:wrap;gap:10px}
+.cipler label{cursor:pointer}
+.cipler input{position:absolute;opacity:0;pointer-events:none}
+.cipler span{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:40px;border:1.5px solid var(--cizgi);font-weight:700;font-size:.93rem;background:var(--acik);transition:background .15s,border-color .15s,color .15s}
+.cipler label:hover span{border-color:var(--gok2)}
+.cipler input:checked+span{background:var(--koyu);border-color:var(--koyu);color:#fff}
+.cipler input:focus-visible+span{outline:3px solid var(--gok2);outline-offset:2px}
+.secici .alt-satir{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;flex-wrap:wrap}
+.secici .not{font-size:.88rem;color:var(--soluk)}
+.secici .btn{background:#25d366;color:#fff}
+.secici .btn:hover{background:#1fb457}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:200px 200px 0 0}
+.puan-kart{position:absolute;left:-36px;bottom:60px;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 18px 40px -18px rgba(28,36,40,.5);display:flex;align-items:center;gap:14px}
+.puan-kart b{font-size:2rem;line-height:1;letter-spacing:-.03em}
+.puan-kart span{display:block;font-size:.84rem;color:var(--soluk);font-weight:600;line-height:1.35}
+.puan-kart i{font-style:normal;color:#f3b40c;letter-spacing:2px}
+
+section{padding:100px 0}
+.bas{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:44px}
+.bas h2{font-size:clamp(2.2rem,4vw,3.3rem);max-width:16ch}
+.bas p{max-width:420px;color:var(--soluk)}
+.izgara{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.tedavi{background:var(--acik);border-radius:22px;padding:26px 24px;display:flex;flex-direction:column;gap:12px;text-decoration:none;border:1.5px solid transparent;transition:border-color .2s,background .2s}
+.tedavi:hover{border-color:var(--gok2);background:#fff}
+.tedavi svg{width:44px;height:44px;stroke:var(--gok2);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.tedavi h3{font-size:1.18rem;letter-spacing:-.02em}
+.tedavi p{font-size:.92rem;color:var(--soluk);line-height:1.5}
+.tedavi.vurgu{background:var(--koyu);color:#fff}
+.tedavi.vurgu p{color:#b7c6cc}
+.tedavi.vurgu svg{stroke:var(--gok)}
+.tedavi.vurgu:hover{background:var(--koyu2)}
+
+.cocuk{background:var(--koyu);color:#fff;border-radius:36px;margin:0 28px;padding:0;overflow:hidden}
+.cocuk-ic{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}
+.cocuk img{width:100%;height:100%;min-height:520px;object-fit:cover;object-position:50% 40%}
+.cocuk .metin{padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
+.cocuk h2{font-size:clamp(2.2rem,3.8vw,3.2rem)}
+.cocuk p{margin-top:18px;color:#c3d0d5;max-width:470px}
+.cocuk ul{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.cocuk li{display:flex;gap:12px;align-items:center;font-weight:600}
+.cocuk li::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--sari)}
+.cocuk .btn{align-self:flex-start;background:var(--sari);color:var(--koyu)}
+
+.tani .kap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.tani-kart{border-radius:28px;overflow:hidden;position:relative;min-height:420px;color:#fff;display:flex;align-items:flex-end}
+.tani-kart img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tani-kart::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(28,36,40,.86) 0%,rgba(28,36,40,.25) 55%,rgba(28,36,40,0) 100%)}
+.tani-kart div{position:relative;z-index:1;padding:34px}
+.tani-kart h3{font-size:1.8rem}
+.tani-kart p{margin-top:8px;color:#dbe5e8;max-width:420px}
+
+.hekimler{background:var(--acik)}
+.hekim-satir{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.hekim{background:#fff;border-radius:24px;padding:18px;display:flex;gap:18px;align-items:center}
+.hekim img{width:96px;height:96px;border-radius:18px;object-fit:cover;object-position:50% 22%;flex:none}
+.hekim h3{font-size:1.1rem;letter-spacing:-.02em}
+.hekim span{display:block;font-size:.9rem;color:var(--soluk);margin-top:2px}
+
+.yorum-izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.yorum{background:var(--gok);border-radius:24px;padding:30px 28px;display:flex;flex-direction:column;gap:16px}
+.yorum:nth-child(2){background:var(--sari)}
+.yorum:nth-child(3){background:var(--acik)}
+.yorum p{font-weight:600;font-size:1.08rem;line-height:1.5}
+.yorum small{margin-top:auto;font-weight:700;opacity:.75}
+
+.iletisim .kap{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px}
+.ilet-kart{background:var(--gok);border-radius:28px;padding:44px 40px}
+.ilet-kart h2{font-size:clamp(2.1rem,3.6vw,2.9rem)}
+.ilet-kart dl{margin:26px 0 30px;display:grid;gap:16px}
+.ilet-kart dt{font-size:.82rem;font-weight:800;opacity:.7}
+.ilet-kart dd{font-weight:600}
+.ilet-kart dd a{text-decoration:none}
+.ilet-kart dd a:hover{text-decoration:underline}
+.ilet-kart .dugmeler{display:flex;gap:10px;flex-wrap:wrap}
+.harita{border-radius:28px;overflow:hidden;min-height:440px;background:var(--acik)}
+.harita iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
+footer{padding:30px 0 100px;font-size:.88rem;color:var(--soluk)}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .nav .btn{margin-left:auto}
+  .hero .kap{grid-template-columns:1fr;gap:20px}
+  .hero-metin{padding-bottom:20px}
+  .hero-foto{max-width:420px;margin:0 auto;width:100%}
+  .puan-kart{left:-10px}
+  .izgara{grid-template-columns:1fr 1fr}
+  .bas{flex-direction:column;align-items:flex-start;gap:12px}
+  .cocuk-ic,.tani .kap,.iletisim .kap{grid-template-columns:1fr}
+  .cocuk img{min-height:0;aspect-ratio:4/3.4}
+  .cocuk .metin{padding:44px 34px}
+  .hekim-satir,.yorum-izgara{grid-template-columns:1fr}
+  section{padding:80px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{padding:0 20px}
+  .nav{height:70px}
+  .logo small{display:none}
+  .logo .rozet{width:40px;height:40px}
+  .nav .btn{padding:11px 14px;font-size:.88rem}
+  .hero h1{font-size:2.5rem}
+  .secici{padding:18px}
+  .cipler span{padding:9px 13px;font-size:.88rem}
+  .secici .btn{width:100%}
+  .izgara{grid-template-columns:1fr}
+  .izgara .tedavi{grid-column:auto!important}
+  .cocuk{margin:0 12px;border-radius:26px}
+  .cocuk .metin{padding:36px 24px}
+  .tani-kart{min-height:340px}
+  .tani-kart div{padding:24px}
+  .ilet-kart{padding:32px 24px}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap nav">
+    <a class="logo" href="#" aria-label="KB Klinik ana sayfa">
+      <span class="rozet"><svg viewBox="16 0 68 64" fill="none" stroke="#3a9cbf" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M52.5 7.2C34 1.5 20 4 20 21c0 9 3 18 6 25 5 12 9 13 13 12 3-1 5-4 7-7"/><path d="M36 12.5c9 1.5 15 .5 22-2s11-5 14-5c6 .5 7 7.5 6 19-.5 2.5-4 5-10.5 6.2 4.5.3 6.5 1.8 7.5 2.8s.5 2.5 0 4.5c-4.5 15-10.5 22-13.5 20-5-3-14-16-24-30"/><path d="M47 18.8 25.8 39"/><path d="M54.5 12.5 57.5 42"/></svg></span>
+      <span><b>KB Klinik</b><small>Kartal diş polikliniği</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#tedaviler">Tedaviler</a></li>
+      <li><a href="#cocuk">Çocuklar</a></li>
+      <li><a href="#hekimler">Hekimler</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a class="btn btn-k" href="tel:+902163615577">0216 361 55 77</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding-bottom:0">
+  <div class="kap">
+    <div class="hero-metin">
+      <h1>Ne için geliyorsunuz? Seçin, randevunuzu ayarlayalım.</h1>
+      <p class="alt">Kartal Atalar'daki kliniğimizde üç hekimle 11 alanda tedavi veriyoruz. Seçtiğiniz konu WhatsApp mesajınıza kendiliğinden yazılır.</p>
+      <form class="secici" id="secici">
+        <fieldset style="border:0">
+          <legend>Hangi konuda yardım istiyorsunuz?</legend>
+          <div class="cipler">
+            <label><input type="radio" name="konu" value="genel muayene" checked><span>Genel muayene</span></label>
+            <label><input type="radio" name="konu" value="diş ağrısı"><span>Dişim ağrıyor</span></label>
+            <label><input type="radio" name="konu" value="implant"><span>İmplant</span></label>
+            <label><input type="radio" name="konu" value="kanal tedavisi"><span>Kanal tedavisi</span></label>
+            <label><input type="radio" name="konu" value="dolgu"><span>Dolgu</span></label>
+            <label><input type="radio" name="konu" value="diş eti"><span>Diş eti</span></label>
+            <label><input type="radio" name="konu" value="ortodonti (diş teli)"><span>Diş teli</span></label>
+            <label><input type="radio" name="konu" value="estetik diş hekimliği"><span>Gülüş estetiği</span></label>
+            <label><input type="radio" name="konu" value="çocuğumun dişleri"><span>Çocuğum için</span></label>
+          </div>
+        </fieldset>
+        <div class="alt-satir">
+          <span class="not">Mesajı göndermeden önce değiştirebilirsiniz.</span>
+          <a class="btn" id="wa-git" href="https://wa.me/905414576656?text=Merhaba%2C%20genel%20muayene%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp'tan randevu iste</a>
+        </div>
+      </form>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/eldiven.jpg" alt="Diş hekimi eldivenli elleriyle bir hastayı tedavi ediyor">
+      <div class="puan-kart"><b>4,9</b><span><i aria-hidden="true">★★★★★</i><br>Google'da 82 yorum</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="tedaviler">
+  <div class="kap">
+    <div class="bas">
+      <h2>11 tedavi, tek klinik</h2>
+      <p>Bir tedaviye girip başka bir şeye ihtiyacınız olduğunu öğrenirseniz, aynı klinikte devam edebilirsiniz.</p>
+    </div>
+    <div class="izgara">
+      <a class="tedavi vurgu" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M14 8c-4 0-7 3-7 8 0 4 2 7 3 10M34 8c4 0 7 3 7 8 0 4-2 7-3 10M14 8c4 0 6 2 10 2s6-2 10-2"/><path d="M18 26h12M19 31h10M20 36h8M22 41h4"/></svg><h3>İmplant</h3><p>Eksik dişin yerine çene kemiğine titanyum yapay kök.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M24 10c-3-3-13-3-14 6-1 6 3 12 5 20 1 4 4 4 5 0l2-8h4l2 8c1 4 4 4 5 0 2-8 6-14 5-20-1-9-11-9-14-6z"/><path d="M24 16v14"/></svg><h3>Kanal tedavisi</h3><p>Dişin içindeki iltihaplı dokuyu temizleyip dişi korumak.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M24 10c-3-3-13-3-14 6-1 6 3 12 5 20 1 4 4 4 5 0l2-8h4l2 8c1 4 4 4 5 0 2-8 6-14 5-20-1-9-11-9-14-6z"/><circle cx="24" cy="19" r="4"/></svg><h3>Dolgular</h3><p>Çürüyen ya da kırılan dişin onarılması.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M24 10c-3-3-13-3-14 6-1 6 3 12 5 20 1 4 4 4 5 0l2-8h4l2 8c1 4 4 4 5 0 2-8 6-14 5-20-1-9-11-9-14-6z"/><path d="M33 8l2-4M38 13l4-2M37 8l3-3"/></svg><h3>Estetik diş hekimliği</h3><p>Dişlerin rengi, şekli ve boyutuyla gülüşü düzenlemek.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M8 18c5 5 27 5 32 0M8 30c5-5 27-5 32 0"/><path d="M14 20v8M24 21v6M34 20v8"/></svg><h3>Ortodonti</h3><p>Çapraşık dişler ve diş arası boşluklar için.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M10 14h28v6c0 3-2 5-5 5H15c-3 0-5-2-5-5z"/><path d="M15 25v9M23 25v11M31 25v9"/></svg><h3>Protetik diş hekimliği</h3><p>Kırılan ya da kaybedilen dişler için protez ve kaplama.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M8 20c6-6 26-6 32 0"/><path d="M14 18c0 6 2 14 4 18M24 16v22M34 18c0 6-2 14-4 18"/></svg><h3>Diş eti tedavileri</h3><p>Periodontoloji: diş eti hastalıkları ve çekilmeler.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><path d="M10 38 30 18M28 12l8 8M33 9l6 6-4 4-6-6z"/></svg><h3>Ağız ve çene cerrahisi</h3><p>Diş çekimi ve ağız içi cerrahi işlemler.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><rect x="7" y="11" width="34" height="24" rx="3"/><path d="M14 26c3-6 6-6 10 0s7 6 10 0M18 41h12"/></svg><h3>Dental tanı ve radyoloji</h3><p>Röntgenle dişleri ve kemiği görüp doğru teşhis koymak.</p></a>
+      <a class="tedavi" href="#iletisim"><svg viewBox="0 0 48 48"><rect x="8" y="9" width="32" height="22" rx="3"/><path d="M17 39h14M24 31v8M16 20h4l2-4 4 8 2-4h4"/></svg><h3>Dijital diş hekimliği</h3><p>Bilgisayar destekli diş hekimliği uygulamaları.</p></a>
+      <a class="tedavi vurgu" href="#cocuk" style="grid-column:span 2"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="15"/><path d="M18 27c3 4 9 4 12 0"/><circle cx="19" cy="20" r="1.5" fill="currentColor"/><circle cx="29" cy="20" r="1.5" fill="currentColor"/></svg><h3>Çocuk diş hekimliği</h3><p>Pedodonti: çocukların süt ve kalıcı dişlerine özel bakım. Aşağıda daha fazlası var.</p></a>
+    </div>
+  </div>
+</section>
+
+<section class="cocuk" id="cocuk">
+  <div class="cocuk-ic">
+    <img src="../assets/cocuk-koltuk.jpg" alt="Diş koltuğunda gülümseyen bir çocuk ve hekim">
+    <div class="metin">
+      <h2>Çocuğunuzun ilk diş hekimi deneyimi güzel geçsin</h2>
+      <p>Pedodonti, diş hekimliğinin çocuklarla ilgilenen dalı. Çocuğunuzun süt dişlerini ve yeni çıkan kalıcı dişlerini takip ediyoruz.</p>
+      <ul>
+        <li>Süt dişi ve kalıcı diş kontrolleri</li>
+        <li>Çürük ve dolgu tedavisi</li>
+        <li>Diş fırçalama ve ağız bakımı eğitimi</li>
+      </ul>
+      <a class="btn" href="https://wa.me/905414576656?text=Merhaba%2C%20%C3%A7ocu%C4%9Fum%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Çocuğum için randevu al</a>
+    </div>
+  </div>
+</section>
+
+<section class="tani">
+  <div class="kap">
+    <div class="tani-kart"><img src="../assets/rontgen.jpg" alt="Hekim panoramik röntgen filmlerini inceliyor"><div><h3>Önce teşhis</h3><p>Tedaviye başlamadan önce röntgenle dişlerinizi ve kemiğinizi inceliyoruz.</p></div></div>
+    <div class="tani-kart"><img src="../assets/tarayici.jpg" alt="Dijital diş hekimliğinde kullanılan ekran ve cihaz"><div><h3>Güncel cihazlar</h3><p>Tedavilerimizi son bilimsel veriler ışığında, güncel teknolojik cihazlarla yapıyoruz.</p></div></div>
+  </div>
+</section>
+
+<section class="hekimler" id="hekimler">
+  <div class="kap">
+    <div class="bas">
+      <h2>Hekimlerimiz</h2>
+      <p>Kurucu hekimimiz oral implantoloji uzmanı. Kanal tedavisi ve estetik için ayrı hekimlerimiz var.</p>
+    </div>
+    <div class="hekim-satir">
+      <div class="hekim"><img src="../assets/esma.jpg" alt="Dr. Esma Kütan Bilkil"><div><h3>Dr. Esma Kütan Bilkil</h3><span>Kurucu hekim, oral implantoloji uzmanı</span></div></div>
+      <div class="hekim"><img src="../assets/kagan.jpg" alt="Dt. Kağan Adalı"><div><h3>Dt. Kağan Adalı</h3><span>Diş hekimi, endodonti</span></div></div>
+      <div class="hekim"><img src="../assets/celal.jpg" alt="Dt. Celal Uygur"><div><h3>Dt. Celal Uygur</h3><span>Estetik diş hekimi</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="kap">
+    <div class="bas">
+      <h2>Hastalarımızdan</h2>
+      <p>Google'da 82 yorumla 4,9 puanımız var.</p>
+    </div>
+    <div class="yorum-izgara">
+      <div class="yorum"><p>“Güler yüzlü, çok yetenekli, titiz ve mükemmeliyetçi. Kanal tedavimi ve porselen kaplamamı yaptı, çok doğal görünüyor.”</p><small>S., kanal ve kaplama</small></div>
+      <div class="yorum"><p>“Annemle birlikte gittik. Randevusuna çok sadık, eli hafif, çok da insancıl bir doktor.”</p><small>C., protez, dolgu ve kanal</small></div>
+      <div class="yorum"><p>“Zorlu bir süreç olmasına rağmen süreci çok profesyonel, itinalı ve güven verici ilerletiyor.”</p><small>Amalgam dolgu sökümü</small></div>
+    </div>
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim" style="padding-top:0">
+  <div class="kap">
+    <div class="ilet-kart">
+      <h2>Bize ulaşın</h2>
+      <dl>
+        <div><dt>Adres</dt><dd>Atalar Mah. Çanakkale Cad. (Çardak Sk.) Parlak Apt. No 17A, Kartal / İstanbul</dd></div>
+        <div><dt>Telefon</dt><dd><a href="tel:+902163615577">0216 361 55 77</a></dd></div>
+        <div><dt>WhatsApp</dt><dd><a href="https://wa.me/905414576656" target="_blank" rel="noopener">0541 457 66 56</a></dd></div>
+        <div><dt>E-posta</dt><dd><a href="mailto:iletisim@kbklinik.com">iletisim@kbklinik.com</a></dd></div>
+      </dl>
+      <div class="dugmeler">
+        <a class="btn btn-k" href="#secici">Konu seçip yazın</a>
+        <a class="btn btn-b" href="tel:+902163615577">Hemen arayın</a>
+      </div>
+    </div>
+    <div class="harita"><iframe title="KB Klinik harita" loading="lazy" src="https://maps.google.com/maps?q=KB%20Klinik%2C%20Atalar%2C%20%C3%87anakkale%20Cad.%2C%20Kartal&amp;z=16&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Özel KB Ağız ve Diş Sağlığı Polikliniği, Kartal</span>
+    <span>Mesul müdür: Dr. Esma Kütan Bilkil</span>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905414576656?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(28,36,40,.9);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+<script>
+(function(){
+  var f=document.getElementById('secici'),a=document.getElementById('wa-git');
+  function guncelle(){
+    var k=f.querySelector('input[name=konu]:checked').value;
+    a.href='https://wa.me/905414576656?text='+encodeURIComponent('Merhaba, '+k+' için randevu almak istiyorum.');
+  }
+  f.addEventListener('change',guncelle);guncelle();
+})();
+</script>
+</body>
+</html>
