@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Crystal Halı Yıkama · Çekmeköy'ün halı yıkama fabrikası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gece:#0e2a45;--gece2:#08192b;--buz:#e8f1f8;--krem:#f7f3ec;--kristal:#2f8fdd;--kristal2:#1f77c0;--yazi:#14202c;--soluk:#5f6a75;--cizgi:#e2ddd3}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;color:var(--yazi);background:var(--krem);line-height:1.65;font-size:16.5px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{max-width:1180px;margin:0 auto;padding:0 32px}
+:focus-visible{outline:3px solid var(--kristal);outline-offset:3px}
+.serif{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.01em}
+.serif i{font-style:italic}
+
+.ust{background:var(--gece2);color:#d6e2ee;font-size:.86rem}
+.ust .kap{display:flex;gap:26px;align-items:center;height:40px}
+.ust a{text-decoration:none}
+.ust .sag{margin-left:auto}
+
+.hero{position:relative;height:min(90vh,820px);min-height:560px;color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,25,43,.55) 0%,rgba(8,25,43,.1) 30%,rgba(8,25,43,.25) 55%,rgba(8,25,43,.85) 100%)}
+nav{position:relative;z-index:2}
+nav .kap{display:flex;align-items:center;gap:34px;height:88px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff}
+.logo svg{width:30px;height:34px}
+.logo span{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:600;letter-spacing:.02em}
+.logo small{font-family:"Hanken Grotesk",sans-serif;font-size:.72rem;letter-spacing:.08em;opacity:.8;display:block;margin-top:-4px}
+.menu{display:flex;gap:28px;list-style:none;font-size:.95rem;font-weight:500;margin-left:auto}
+.menu a{text-decoration:none}
+.menu a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;border-radius:8px;padding:12px 20px;font-size:.95rem;transition:background .2s}
+.btn-b{background:#fff;color:var(--gece)}
+.btn-b:hover{background:var(--buz)}
+.btn-k{background:var(--kristal);color:#fff}
+.btn-k:hover{background:var(--kristal2)}
+.btn .ok{width:22px;height:22px;border-radius:50%;background:var(--gece);display:grid;place-items:center}
+.btn .ok svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2.4}
+.hero-yazi{position:absolute;z-index:2;left:0;right:0;bottom:72px}
+.hero h1{font-size:clamp(2.8rem,5.6vw,5rem);line-height:1.02;max-width:12em}
+.hero p{margin-top:16px;max-width:34em;color:#e1ebf4;font-size:1.08rem}
+.hero .btn{margin-top:28px}
+
+.etiket{display:inline-block;border:1px solid var(--cizgi);background:#fff;border-radius:30px;padding:4px 14px;font-size:.82rem;color:var(--soluk)}
+.ortala{text-align:center}
+.yap{padding:100px 0 70px}
+.yap h2{margin-top:18px;font-size:clamp(2.2rem,4vw,3.3rem);line-height:1.08}
+.yap .alt{margin:14px auto 0;max-width:36em;color:var(--soluk)}
+.uc{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.foto-kart{position:relative;border-radius:14px;overflow:hidden;aspect-ratio:3/4;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:26px}
+.foto-kart img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.foto-kart::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(8,25,43,.85))}
+.foto-kart>*:not(img){position:relative;z-index:1}
+.foto-kart h3{font-family:"Cormorant Garamond",serif;font-size:1.9rem;font-weight:600;line-height:1.1}
+.foto-kart p{margin-top:6px;font-size:.93rem;color:#dce7f1}
+.foto-kart .btn{margin-top:16px;align-self:flex-start;padding:9px 16px;font-size:.88rem}
+.cipler{margin-top:34px;padding-top:28px;border-top:1px solid var(--cizgi);display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.cipler span{background:#fff;border:1px solid var(--cizgi);border-radius:8px;padding:7px 14px;font-size:.9rem}
+.cipler b{color:var(--kristal2);font-weight:600}
+
+.sor{padding:0 0 100px}
+.sor .kap>div{background:#fff;border-radius:16px;padding:22px 26px;display:flex;align-items:center;gap:20px;flex-wrap:wrap;box-shadow:0 10px 30px -20px rgba(8,25,43,.35)}
+.sor .ik{width:48px;height:48px;border-radius:50%;background:var(--buz);display:grid;place-items:center;flex:none}
+.sor .ik svg{width:24px;height:24px;stroke:var(--kristal2);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sor b{display:block}
+.sor small{color:var(--soluk)}
+.sor .btn{margin-left:auto}
+
+.yolculuk{background:var(--gece);color:#fff;padding:110px 0}
+.yolculuk .kap{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.yolculuk .etiket{background:transparent;border-color:rgba(255,255,255,.3);color:#c9d8e6}
+.yolculuk h2{margin-top:18px;font-size:clamp(2.2rem,4vw,3.3rem);line-height:1.08}
+.cizelge{margin-top:40px;position:relative;list-style:none}
+.cizelge::before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:1px;background:rgba(255,255,255,.25)}
+.cizelge li{position:relative;padding-left:40px}
+.cizelge li+li{margin-top:28px}
+.cizelge li::before{content:"";position:absolute;left:0;top:7px;width:15px;height:15px;border-radius:50%;background:var(--gece);border:2px solid #7cc0f2}
+.cizelge .no{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.15rem;color:#9bd0f7}
+.cizelge b{display:block;font-size:1.12rem;font-weight:600;margin-top:2px}
+.cizelge p{color:#bccddd;font-size:.96rem;margin-top:4px}
+.yolculuk img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px}
+
+.sayilar{padding:90px 0;border-bottom:1px solid var(--cizgi)}
+.sayilar .kap{display:grid;grid-template-columns:repeat(4,1fr)}
+.sayi{text-align:center;padding:0 16px}
+.sayi+.sayi{border-left:1px solid var(--cizgi)}
+.sayi b{display:block;font-size:clamp(2.4rem,4vw,3.4rem);font-weight:500;letter-spacing:-.03em;line-height:1}
+.sayi span{display:block;margin-top:10px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.2rem;color:var(--soluk)}
+
+.sss{padding:100px 0}
+.sss .kap{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:start}
+.sss h2{margin-top:18px;font-size:clamp(2.1rem,3.6vw,3rem);line-height:1.08}
+.sss img{margin-top:30px;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:14px}
+.sorular details{border-bottom:1px solid var(--cizgi)}
+.sorular details:first-child{border-top:1px solid var(--cizgi)}
+.sorular summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:22px 0;font-weight:600;font-size:1.05rem}
+.sorular summary::-webkit-details-marker{display:none}
+.sorular summary::after{content:"+";font-size:1.5rem;font-weight:300;line-height:1;color:var(--kristal2)}
+.sorular details[open] summary::after{content:"−"}
+.sorular p{padding:0 0 22px;color:var(--soluk)}
+
+footer{background:var(--gece2);color:#c9d6e3;padding:80px 0 110px}
+footer .kap{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:44px}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:.95rem}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer iframe{width:100%;height:260px;border:0;border-radius:12px}
+.telif{margin-top:20px;font-size:.84rem;opacity:.7}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  .menu,.ust .gizle{display:none}
+  nav .btn{margin-left:auto}
+  .uc{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
+  .foto-kart{aspect-ratio:4/3}
+  .yolculuk .kap,.sss .kap,footer .kap{grid-template-columns:1fr;gap:44px}
+  .yolculuk img{aspect-ratio:4/3}
+  .sayilar .kap{grid-template-columns:1fr 1fr;row-gap:40px}
+  .sayi:nth-child(3){border-left:0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{padding:0 20px}
+  .ust .kap{gap:14px;font-size:.8rem}
+  nav .kap{height:72px}
+  nav .btn{padding:10px 14px;font-size:.88rem}
+  .logo span{font-size:1.35rem}
+  .hero{min-height:620px}
+  .hero h1{font-size:2.7rem}
+  .hero-yazi{bottom:96px}
+  .sor .btn{margin-left:0}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ust">
+  <div class="kap">
+    <span>Taşdelen, Çekmeköy</span>
+    <a href="tel:+902163799502">0216 379 95 02</a>
+    <span class="gizle">08:30 - 17:30</span>
+    <a class="sag gizle" href="mailto:info@crystalhaliyikama.com">info@crystalhaliyikama.com</a>
+  </div>
+</div>
+
+<header class="hero">
+  <img src="../assets/yikama-hatti.jpg" alt="Fabrikada tam otomatik halı yıkama makinesinin fırçaları altından geçen bir halı">
+  <nav>
+    <div class="kap">
+      <a class="logo" href="#" aria-label="Crystal Halı Yıkama">
+        <svg viewBox="0 0 44 48" aria-hidden="true"><path d="M22 2 37 13 32.5 38 22 46 11.5 38 7 13z" fill="#7cc0f2"/><path d="M22 2 28.5 13 22 46 15.5 13z" fill="#fff" opacity=".85"/><path d="M7 13h30" stroke="#0e2a45" stroke-width="1.2" opacity=".35"/></svg>
+        <div><span>Crystal</span><small>HALI YIKAMA</small></div>
+      </a>
+      <ul class="menu">
+        <li><a href="#hizmetler">Hizmetler</a></li>
+        <li><a href="#yolculuk">Nasıl yıkıyoruz</a></li>
+        <li><a href="#sorular">Sorular</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+      <a class="btn btn-b" href="tel:+905334413402">Hemen ara</a>
+    </div>
+  </nav>
+  <div class="hero-yazi">
+    <div class="kap">
+      <h1 class="serif">Çekmeköy'ün halı yıkama <i>fabrikası</i></h1>
+      <p>2018'den beri halılarınızı, yorganlarınızı ve perdelerinizi kendi tesisimizde, tam otomatik makinelerde yıkayıp kurutuyoruz.</p>
+      <a class="btn btn-k" href="https://wa.me/905334413402?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan bilgi al<span class="ok"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+    </div>
+  </div>
+</header>
+
+<section class="yap" id="hizmetler">
+  <div class="kap ortala">
+    <span class="etiket">Hizmetlerimiz</span>
+    <h2 class="serif">Halıdan perdeye, <i>hepsi tek adreste</i></h2>
+    <p class="alt">Yıkattığınız ürünleri belirlenen tarih ve saatte ücretsiz teslim ediyoruz.</p>
+    <div class="uc">
+      <div class="foto-kart"><img src="../assets/kilim.jpg" alt="Yıkanmış bir kilimin yakından dokusu ve saçakları" loading="lazy"><h3>Halı ve kilim</h3><p>Tam otomatik makinelerde yıkama ve kurutma</p><a class="btn btn-b" href="https://wa.me/905334413402?text=Merhaba%2C%20hal%C4%B1%20y%C4%B1katmak%20istiyorum." target="_blank" rel="noopener">Bilgi al</a></div>
+      <div class="foto-kart"><img src="../assets/yorgan.jpg" alt="Katlanmış temiz yorganlar ve battaniyeler" loading="lazy"><h3>Yorgan ve battaniye</h3><p>Yıkanıp ücretsiz teslim edilir</p><a class="btn btn-b" href="https://wa.me/905334413402?text=Merhaba%2C%20yorgan%20ve%20battaniye%20y%C4%B1katmak%20istiyorum." target="_blank" rel="noopener">Bilgi al</a></div>
+      <div class="foto-kart"><img src="../assets/perde.jpg" alt="Aydınlık bir pencerede temiz zebra perde" loading="lazy"><h3>Stor ve zebra perde</h3><p>Yıkanıp ücretsiz teslim edilir</p><a class="btn btn-b" href="https://wa.me/905334413402?text=Merhaba%2C%20perde%20y%C4%B1katmak%20istiyorum." target="_blank" rel="noopener">Bilgi al</a></div>
+    </div>
+    <div class="cipler">
+      <span>Koltuk, <b>yerinde yıkama</b></span>
+      <span>Kanepe, <b>yerinde yıkama</b></span>
+      <span>Yatak, <b>yerinde yıkama</b></span>
+      <span>Seçili ürünlerde <b>ücretsiz keşif</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="sor">
+  <div class="kap">
+    <div>
+      <span class="ik"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5.2A8 8 0 1 1 21 12z"/></svg></span>
+      <span><b>Hangi ürününüz için ne gerektiğinden emin değil misiniz?</b><small>Fotoğrafını WhatsApp'tan gönderin, size bilgi verelim.</small></span>
+      <a class="btn btn-k" href="https://wa.me/905334413402?text=Merhaba%2C%20bir%20%C3%BCr%C3%BCn%C3%BCm%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">Fotoğraf gönder</a>
+    </div>
+  </div>
+</section>
+
+<section class="yolculuk" id="yolculuk">
+  <div class="kap">
+    <div>
+      <span class="etiket">Nasıl yıkıyoruz</span>
+      <h2 class="serif">Halınızın <i>bizdeki yolculuğu</i></h2>
+      <ol class="cizelge">
+        <li><span class="no">Birinci adım</span><b>Teslim alıyoruz</b><p>Ne yıkatacağınızı ve size uygun günü konuşuyor, ürünlerinizi alıyoruz.</p></li>
+        <li><span class="no">İkinci adım</span><b>Tam otomatik makinelerde yıkıyoruz</b><p>Çekmeköy'deki fabrikamızda, kendi hazırladığımız temizleyicilerle.</p></li>
+        <li><span class="no">Üçüncü adım</span><b>Kurutuyoruz</b><p>Kurutma da yine tam otomatik makinelerde yapılıyor.</p></li>
+        <li><span class="no">Dördüncü adım</span><b>Zamanında, ücretsiz teslim ediyoruz</b><p>Belirlenen tarih ve saatte kapınıza getiriyoruz.</p></li>
+      </ol>
+    </div>
+    <img src="../assets/kurutma.jpg" alt="Kurutma bölümünde asılı duran yıkanmış halılar" loading="lazy">
+  </div>
+</section>
+
+<section class="sayilar">
+  <div class="kap">
+    <div class="sayi"><b>2018</b><span>kuruluş yılımız</span></div>
+    <div class="sayi"><b>~10 yıl</b><span>kadromuzun tecrübesi</span></div>
+    <div class="sayi"><b>4,9</b><span>Google puanımız</span></div>
+    <div class="sayi"><b>62</b><span>müşteri yorumu</span></div>
+  </div>
+</section>
+
+<section class="sss" id="sorular">
+  <div class="kap">
+    <div>
+      <span class="etiket">Sık sorulanlar</span>
+      <h2 class="serif">Aklınıza <i>takılanlar</i></h2>
+      <img src="../assets/rulo-hali.jpg" alt="Naylona sarılıp raflara dizilmiş temiz halılar" loading="lazy">
+    </div>
+    <div class="sorular">
+      <details open><summary>Teslimat ücretli mi?</summary><p>Hayır. Yıkadığımız ürünlerinizi belirlenen tarih ve saatte ücretsiz teslim ediyoruz.</p></details>
+      <details><summary>Halılar nerede yıkanıyor?</summary><p>Taşdelen, Çekmeköy'deki halı yıkama fabrikamızda, tam otomatik makinelerde yıkanıp kurutuluyor.</p></details>
+      <details><summary>Koltuğumu ya da yatağımı evde yıkatabilir miyim?</summary><p>Evet. Koltuk, kanepe ve yatak için yerinde yıkama hizmetimiz var.</p></details>
+      <details><summary>Keşif ücretli mi?</summary><p>Seçili ürünlerde keşif ücretsiz. Hangi ürün için olduğunu yazın, bilgi verelim.</p></details>
+      <details><summary>Hangi saatlerde ulaşabilirim?</summary><p>08:30 ile 17:30 arasında 0216 379 95 02 ya da 0533 441 34 02 numarasından ulaşabilirsiniz.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer id="iletisim">
+  <div class="kap">
+    <div>
+      <h3>Crystal Halı Yıkama</h3>
+      <ul><li>Ekşioğlu Mah. 35. Sk. No:22 D:1</li><li>Taşdelen, Çekmeköy / İstanbul</li><li>08:30 - 17:30</li></ul>
+      <p class="telif">© Crystal Halı Yıkama</p>
+    </div>
+    <div>
+      <h3>Bize ulaşın</h3>
+      <ul><li><a href="tel:+902163799502">0216 379 95 02</a></li><li><a href="tel:+905334413402">0533 441 34 02</a></li><li><a href="mailto:info@crystalhaliyikama.com">info@crystalhaliyikama.com</a></li></ul>
+    </div>
+    <iframe title="Crystal Halı Yıkama harita" loading="lazy" src="https://maps.google.com/maps?q=Crystal%20Hal%C4%B1%20Y%C4%B1kama%2C%20Ta%C5%9Fdelen%2C%20%C3%87ekmek%C3%B6y&amp;z=15&amp;output=embed"></iframe>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905334413402?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(8,25,43,.9);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
