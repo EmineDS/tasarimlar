@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Silver House Mobilya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--kara:#141312;--kara2:#1d1b19;--pirinc:#c9a36b;--kemik:#efe8dd;--gri:#a39d94;--cizgi:rgba(239,232,221,.12);--kirmizi:#c8232c}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;background:var(--kara);color:var(--kemik);line-height:1.65;font-size:17px}
+img{display:block;max-width:100%}
+.kap{max-width:1280px;margin:0 auto;padding:0 32px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.04;letter-spacing:-.01em}
+
+.logo{display:inline-flex;align-items:baseline;gap:5px;text-decoration:none;font-weight:600;letter-spacing:.14em;font-size:1.08rem;position:relative;color:var(--kemik)}
+.logo i{font-style:normal;color:var(--kirmizi);position:relative}
+.logo svg{position:absolute;right:-2px;top:-12px;width:32px;height:13px}
+
+.ust{position:absolute;top:0;left:0;right:0;z-index:20}
+.ust .kap{display:flex;align-items:center;justify-content:space-between;height:96px}
+.ust nav{display:flex;gap:36px;font-size:.94rem}
+.ust nav a{color:var(--kemik);text-decoration:none;opacity:.85}
+.ust nav a:hover{opacity:1;color:var(--pirinc)}
+.cizgi-btn{display:inline-flex;align-items:center;gap:10px;color:var(--kemik);text-decoration:none;border:1px solid rgba(239,232,221,.4);padding:12px 22px;border-radius:2px;font-size:.94rem;transition:background .3s,color .3s}
+.cizgi-btn:hover{background:var(--kemik);color:var(--kara)}
+.dolu-btn{display:inline-flex;align-items:center;gap:10px;background:var(--pirinc);color:var(--kara);text-decoration:none;padding:15px 28px;border-radius:2px;font-weight:600;transition:background .3s}
+.dolu-btn:hover{background:var(--kemik)}
+
+/* hero */
+.hero{position:relative;height:min(100vh,900px);min-height:640px;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:yaklas 14s ease-out both}
+@keyframes yaklas{from{transform:scale(1.08)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,18,.55),rgba(20,19,18,.1) 35%,rgba(20,19,18,.88))}
+.hero .kap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:70px}
+.hero h1{font-size:clamp(3rem,7vw,6.6rem);max-width:11em;margin-bottom:28px}
+.hero h1 em{color:var(--pirinc)}
+.hero-alt{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.hero-alt p{max-width:30em;color:#d6cfc4}
+.hero-alt .dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+
+/* şerit */
+.bilgi{border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
+.bilgi .kap{display:grid;grid-template-columns:repeat(4,1fr)}
+.bilgi div{padding:30px 0;border-left:1px solid var(--cizgi);padding-left:26px}
+.bilgi div:first-child{border-left:0;padding-left:0}
+.bilgi b{display:block;font-family:"Cormorant Garamond",serif;font-size:2.2rem;font-weight:500;color:var(--pirinc);line-height:1.1}
+.bilgi span{color:var(--gri);font-size:.92rem}
+
+/* koleksiyon */
+.bolum{padding:120px 0}
+.bas{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:end;margin-bottom:56px}
+.bas h2{font-size:clamp(2.6rem,5vw,4.4rem)}
+.bas p{color:var(--gri)}
+.koleksiyon{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
+.parca{position:relative;overflow:hidden;border-radius:4px;text-decoration:none;color:var(--kemik)}
+.parca img{width:100%;height:100%;object-fit:cover;transition:transform 1s ease}
+.parca:hover img{transform:scale(1.05)}
+.parca::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,18,0) 50%,rgba(20,19,18,.85))}
+.parca div{position:absolute;left:24px;right:24px;bottom:22px;z-index:1}
+.parca h3{font-size:2rem}
+.parca span{font-size:.9rem;color:#d6cfc4}
+.p1{grid-column:span 7;height:520px}
+.p2{grid-column:span 5;height:520px}
+.p3{grid-column:span 4;height:420px}
+.p4{grid-column:span 4;height:420px}
+.p5{grid-column:span 4;height:420px}
+
+/* atölye */
+.atolye{background:var(--kara2)}
+.atolye-g{display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:center}
+.atolye-foto{position:relative;padding:0 0 80px 0}
+.atolye-foto .b{width:84%;aspect-ratio:16/10;object-fit:cover;border-radius:4px}
+.atolye-foto .k{position:absolute;right:0;bottom:0;width:52%;aspect-ratio:4/3;object-fit:cover;border-radius:4px;border:6px solid var(--kara2)}
+.atolye h2{font-size:clamp(2.4rem,4.4vw,3.8rem);margin-bottom:20px}
+.atolye p{color:var(--gri);margin-bottom:26px}
+.liste{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.liste li{padding:12px 0;border-top:1px solid var(--cizgi);font-size:.97rem}
+.liste li::before{content:"";display:inline-block;width:7px;height:7px;background:var(--pirinc);margin-right:12px;vertical-align:middle;transform:rotate(45deg)}
+
+/* malzeme */
+.malzeme{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.malzeme figure{border-radius:4px;overflow:hidden}
+.malzeme figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.malzeme .yazi{background:var(--kemik);color:var(--kara);padding:40px;border-radius:4px;display:flex;flex-direction:column;justify-content:space-between}
+.malzeme .yazi h3{font-size:2.2rem;margin-bottom:14px}
+.malzeme .yazi p{color:#4a4640;margin-bottom:20px}
+.markalar{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:"Cormorant Garamond",serif;font-size:1.35rem;font-weight:600}
+
+/* söz */
+.soz{text-align:center;padding:130px 0}
+.soz blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(2.4rem,5.6vw,5rem);font-style:italic;line-height:1.08;max-width:14em;margin:0 auto;padding:.05em 0}
+.soz cite{display:block;margin-top:24px;color:var(--gri);font-style:normal;letter-spacing:.06em}
+
+/* işler */
+.isler{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.isler figure img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:4px}
+.isler figcaption{margin-top:12px;color:var(--gri)}
+
+/* çağrı */
+.cagri{margin:0 32px;border:1px solid rgba(201,163,107,.45);border-radius:4px;padding:100px 40px;text-align:center;background:radial-gradient(ellipse at top,rgba(201,163,107,.16),rgba(201,163,107,0) 60%)}
+.cagri h2{font-size:clamp(2.6rem,5.5vw,4.8rem);margin-bottom:18px}
+.cagri p{color:var(--gri);max-width:32em;margin:0 auto 34px}
+.cagri .dugmeler{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* iletişim */
+.iletisim{padding:110px 0 40px}
+.ig{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--cizgi)}
+.ig div{padding:28px 24px 0 0}
+.ig small{display:block;color:var(--gri);font-size:.84rem;margin-bottom:6px;letter-spacing:.04em}
+.ig a,.ig p{color:var(--kemik);text-decoration:none;font-size:1.05rem}
+.ig a:hover{color:var(--pirinc)}
+footer{padding:50px 0 40px;color:var(--gri);font-size:.88rem}
+footer .kap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:600;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.5)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:1020px){
+  .ust nav{display:none}
+  .bas,.atolye-g{grid-template-columns:1fr}
+  .bilgi .kap{grid-template-columns:1fr 1fr}
+  .bilgi div:nth-child(3){border-left:0;padding-left:0}
+  .p1,.p2{grid-column:span 12;height:420px}
+  .p3,.p4,.p5{grid-column:span 6;height:340px}
+  .p5{grid-column:span 12}
+  .malzeme{grid-template-columns:1fr 1fr}
+  .malzeme .yazi{grid-column:span 2}
+  .ig{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  .kap{padding:0 18px}
+  .ust .cizgi-btn{display:none}
+  .p3,.p4,.p5{grid-column:span 12;height:300px}
+  .isler,.liste{grid-template-columns:1fr}
+  .malzeme{grid-template-columns:1fr}
+  .malzeme .yazi{grid-column:auto;padding:30px 24px}
+  .cagri{margin:0 12px;padding:70px 22px}
+  .ig{grid-template-columns:1fr}
+  .bolum{padding:84px 0}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="ust">
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Silver House ana sayfa">SILVER<i>HOUSE<svg viewBox="0 0 34 14" aria-hidden="true"><path d="M2 13 13 3l9 7 4-4 6 7" fill="none" stroke="#efe8dd" stroke-width="2" stroke-linejoin="round"/></svg></i></a>
+    <nav>
+      <a href="#koleksiyon">Ürünler</a>
+      <a href="#atolye">Atölye</a>
+      <a href="#malzeme">Malzemeler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="cizgi-btn" href="tel:+902166313567">0216 631 35 67</a>
+  </div>
+</header>
+
+<section class="hero">
+  <img src="../assets/gece-mutfak.jpg" alt="Akşam ışığında ceviz ve siyah dolaplı mutfak">
+  <div class="kap">
+    <h1>Yaşam alanlarınıza <em>değer katan</em> mobilyalar</h1>
+    <div class="hero-alt">
+      <p>Silver House, mutfaktan giyinme odasına kadar mobilyalarınızı ölçünüze göre tasarlıyor, kendi tesisinde üretiyor ve monte ediyor.</p>
+      <div class="dugmeler">
+        <a class="dolu-btn" href="https://wa.me/905416252929?text=Merhaba%2C%20mobilya%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+        <a class="cizgi-btn" href="#koleksiyon">Ürünleri görün</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bilgi">
+  <div class="kap">
+    <div><b>1500 m²</b><span>kendi üretim tesisimiz</span></div>
+    <div><b>Häfele</b><span>A Kalite Noktası</span></div>
+    <div><b>Ölçüye özel</b><span>tasarım, imalat, montaj</span></div>
+    <div><b>Ümraniye</b><span>tüm İstanbul'a hizmet</span></div>
+  </div>
+</section>
+
+<section class="bolum" id="koleksiyon">
+  <div class="kap">
+    <div class="bas">
+      <h2>Her oda için, ölçüsüne göre</h2>
+      <p>Mutfak, banyo, genç ve çocuk odası, yatak ve yemek odası, çalışma odası, gardırop, vestiyer ve kitaplık. Hepsini istediğiniz ölçülerde üretiyoruz.</p>
+    </div>
+    <div class="koleksiyon">
+      <a class="parca p1" href="#iletisim"><img src="../assets/hero-mutfak.jpg" alt="Grafit ve meşe dolaplı modern mutfak" loading="lazy"><div><h3>Mutfak</h3><span>Tasarım, imalat, uygulama ve montaj</span></div></a>
+      <a class="parca p2" href="#iletisim"><img src="../assets/gardrop.jpg" alt="Meşe raflı giyinme odası" loading="lazy"><div><h3>Gardırop</h3><span>Giyinme odası, vestiyer, portmanto</span></div></a>
+      <a class="parca p3" href="#iletisim"><img src="../assets/genc-odasi.jpg" alt="Gömme dolaplı genç odası" loading="lazy"><div><h3>Genç odası</h3><span>Dolap, masa ve raflar</span></div></a>
+      <a class="parca p4" href="#iletisim"><img src="../assets/banyo.jpg" alt="Ceviz lavabo dolaplı banyo" loading="lazy"><div><h3>Banyo</h3><span>Lavabo dolapları</span></div></a>
+      <a class="parca p5" href="#iletisim"><img src="../assets/tv-unitesi.jpg" alt="Gömme kitaplık ve TV ünitesi" loading="lazy"><div><h3>Kitaplık ve TV</h3><span>Duvar boyu üniteler</span></div></a>
+    </div>
+  </div>
+</section>
+
+<section class="bolum atolye" id="atolye">
+  <div class="kap atolye-g">
+    <div class="atolye-foto">
+      <img class="b" src="../assets/logolu-makine.jpg" alt="Üstünde Silver House yazan kenar bantlama makinesi" loading="lazy">
+      <img class="k" src="../assets/atolye.jpg" alt="Kenar bantlama makinesinde çalışan usta" loading="lazy">
+    </div>
+    <div>
+      <h2>Mobilyalarınız kendi atölyemizden çıkıyor</h2>
+      <p>1500 m²'lik tesisimizde, uzman ekibimiz ve yeni teknoloji makinelerimizle üretiyoruz. Mobilya imalatçılarına da ebatlama ve kenar bantlama hizmeti veriyoruz.</p>
+      <ul class="liste"><li>MDF</li><li>Sunta</li><li>Akrilik</li><li>Masifpan</li><li>Kontra</li><li>OSB</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="bolum" id="malzeme">
+  <div class="kap malzeme">
+    <figure><img src="../assets/malzeme.jpg" alt="Meşe, ceviz, lake ve kuvars malzeme örnekleri" loading="lazy"></figure>
+    <figure><img src="../assets/aksesuar.jpg" alt="Yavaş kapanan raylı mutfak çekmecesi" loading="lazy"></figure>
+    <div class="yazi">
+      <div><h3>Sektörün önde gelen markalarıyla</h3><p>Häfele yetkili çözüm noktasıyız. Mobilya aksesuarlarını geniş stoğumuzdan ayrıca satıyoruz.</p></div>
+      <div class="markalar"><span>Häfele</span><span>Blum</span><span>Franke</span><span>Belenco</span><span>Çimstone</span><span>Kastamonu</span><span>Corian</span><span>Hanex</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="soz">
+  <div class="kap">
+    <blockquote>Kaliteli malzeme, kaliteli işçilik. Ödün vermeden.</blockquote>
+    <cite>Silver House</cite>
+  </div>
+</section>
+
+<section class="bolum" style="padding-top:0">
+  <div class="kap">
+    <div class="bas"><h2>Yaptığımız işlerden</h2><p>Ümraniye başta olmak üzere Anadolu yakasında ve tüm İstanbul'da.</p></div>
+    <div class="isler">
+      <figure><img src="../assets/kitaplik-duvari.jpg" alt="Silver House'un yaptığı kitaplık duvarı" loading="lazy"><figcaption>Duvar boyu kitaplık</figcaption></figure>
+      <figure><img src="../assets/vitrinli-dolap.jpg" alt="Silver House'un yaptığı vitrinli dolap" loading="lazy"><figcaption>Vitrinli dolap</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cagri">
+  <h2>Hayalinizdeki mobilyayı konuşalım</h2>
+  <p>Uygun ödeme seçenekleri ve tam zamanında teslim. Ölçülerinizi ve fikrinizi yazın, size dönelim.</p>
+  <div class="dugmeler">
+    <a class="dolu-btn" href="https://wa.me/905416252929?text=Merhaba%2C%20mobilya%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+    <a class="cizgi-btn" href="tel:+905416252929">0541 625 29 29</a>
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <div class="bas" style="margin-bottom:30px"><h2>İletişim</h2></div>
+    <div class="ig">
+      <div><small>Satış danışma hattı</small><a href="tel:+902166313567">0216 631 35 67</a></div>
+      <div><small>Cep</small><a href="tel:+905416252929">0541 625 29 29</a></div>
+      <div><small>E-posta</small><a href="mailto:info@sismanogullarimobilya.com.tr" style="word-break:break-all">info@sismanogullarimobilya.com.tr</a></div>
+      <div><small>Instagram</small><a href="https://www.instagram.com/silverhouse.29/" target="_blank" rel="noopener">@silverhouse.29</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="kap"><span>© 2026 Silver House, Şişmanoğulları Mobilya Dekorasyon</span><span>Ümraniye, İstanbul</span></div></footer>
+
+<a class="wa-sabit" href="https://wa.me/905416252929?text=Merhaba%2C%20mobilya%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(15,31,61,.88);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
