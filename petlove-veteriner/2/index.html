@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>PetLove Veteriner Kliniği · 7/24 acil, yoğun bakım ve uzman bölümler</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--sarap:#2e0e0b;--sarap2:#45160f;--kiremit:#972d1d;--mercan:#e0573f;--mercan2:#c94631;--gul:#f4ddd6;--gul2:#faefeb;--yazi:#241614;--soluk:#6e5752}
+html{scroll-behavior:smooth}
+body{font-family:"Public Sans",system-ui,sans-serif;color:var(--yazi);background:#fff;line-height:1.6;font-size:16.5px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{max-width:1240px;margin:0 auto;padding:0 32px}
+:focus-visible{outline:3px solid var(--mercan);outline-offset:3px}
+.serif{font-family:"Newsreader",Georgia,serif;font-weight:300;letter-spacing:-.015em}
+
+.ust{background:var(--sarap);color:#fff}
+.ust .kap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Newsreader",serif;font-size:1.75rem;font-weight:500;letter-spacing:-.01em;color:#fff}
+.logo svg{width:44px;height:38px}
+.ust-sag{display:flex;align-items:center;gap:22px;font-size:.92rem;font-weight:600}
+.ust-sag a{text-decoration:none}
+.acil{background:var(--mercan);color:#fff;padding:12px 20px;font-weight:700;display:inline-flex;gap:8px;align-items:center}
+.acil:hover{background:var(--mercan2)}
+.alt-menu{border-bottom:1px solid #eadad5}
+.alt-menu .kap{display:flex;gap:34px;height:52px;align-items:center;font-size:.93rem;font-weight:600}
+.alt-menu a{text-decoration:none}
+.alt-menu a:hover{color:var(--kiremit)}
+.alt-menu .sag{margin-left:auto}
+
+.hero{padding:40px 0 0}
+.hero-ic{display:grid;grid-template-columns:1fr 1fr;min-height:540px}
+.hero-panel{background:var(--sarap);color:#fff;padding:56px 52px;display:flex;flex-direction:column;justify-content:center}
+.etiketler{display:flex;gap:10px;flex-wrap:wrap;padding-bottom:22px;border-bottom:1px solid rgba(255,255,255,.35);max-width:440px}
+.etiketler span{border:1px solid rgba(255,255,255,.6);padding:5px 10px;font-size:.82rem;font-weight:600}
+.hero h1{margin-top:30px;font-size:clamp(2.8rem,4.6vw,4.2rem);line-height:1.04}
+.hero p{margin-top:20px;max-width:30em;color:#f1d9d2}
+.yol{margin-top:30px;display:flex;max-width:470px}
+.yol .kutu{flex:1;background:#fff;color:var(--soluk);padding:14px 16px;font-size:.95rem;display:flex;align-items:center;gap:10px}
+.yol .kutu svg{width:18px;height:18px;stroke:var(--kiremit);fill:none;stroke-width:2}
+.yol a{background:var(--gul);color:var(--sarap);text-decoration:none;font-weight:700;padding:14px 20px;white-space:nowrap}
+.yol a:hover{background:#fff}
+.hero-foto{position:relative}
+.hero-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+.bolumler{padding:96px 0 80px}
+.baslik-satir{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.baslik-satir h2{font-size:clamp(2rem,3.2vw,2.8rem);line-height:1.1}
+.baslik-sol{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.btn-m{background:var(--mercan);color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;font-size:.95rem;display:inline-block}
+.btn-m:hover{background:var(--mercan2)}
+.oklar{display:flex;gap:10px}
+.oklar button{width:52px;height:52px;border:1.5px solid var(--yazi);background:#fff;cursor:pointer;display:grid;place-items:center}
+.oklar button:hover{background:var(--gul2)}
+.oklar svg{width:22px;height:22px;stroke:var(--yazi);fill:none;stroke-width:1.8}
+.serit{margin-top:40px;display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 72px)/4);gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:4px}
+.serit::-webkit-scrollbar{display:none}
+.karo{scroll-snap-align:start;background:var(--gul);min-height:190px;padding:24px 26px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none;transition:background .2s}
+.karo:hover{background:#efcabf}
+.karo h3{font-family:"Newsreader",serif;font-weight:400;font-size:1.6rem;line-height:1.15}
+.karo p{font-size:.9rem;color:var(--soluk);margin-top:6px}
+.karo svg{width:30px;height:30px;stroke:var(--yazi);fill:none;stroke-width:1.6}
+.ilerleme{margin-top:30px;height:3px;background:var(--gul);position:relative}
+.ilerleme i{position:absolute;left:0;top:0;bottom:0;width:25%;background:var(--sarap);transition:left .3s}
+
+.gece{display:grid;grid-template-columns:1fr 1fr;margin:0 32px;max-width:1176px;margin-left:auto;margin-right:auto}
+.gece-foto{position:relative;min-height:520px}
+.gece-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.gece-panel{background:var(--kiremit);color:#fff;padding:52px 46px}
+.gece-panel h2{font-size:clamp(1.8rem,2.6vw,2.4rem);line-height:1.15}
+.akordeon{margin-top:30px}
+.akordeon details{border-top:1px solid rgba(255,255,255,.4)}
+.akordeon details:last-child{border-bottom:1px solid rgba(255,255,255,.4)}
+.akordeon summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:16px 0;font-weight:700;font-size:1rem}
+.akordeon summary::-webkit-details-marker{display:none}
+.akordeon summary::after{content:"+";font-size:1.5rem;font-weight:300;line-height:1}
+.akordeon details[open] summary::after{content:"×"}
+.akordeon p{padding:0 0 18px;color:#fbe3dc;font-size:.97rem}
+
+.acil-adim{padding:96px 0}
+.acil-adim h2{font-size:clamp(2rem,3.2vw,2.8rem);line-height:1.1;max-width:18em}
+.adim4{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1.5px solid var(--yazi)}
+.adim4 div{padding:26px 24px 0 0}
+.adim4 .no{font-family:"Newsreader",serif;font-size:2.6rem;font-weight:300;color:var(--kiremit);line-height:1}
+.adim4 h3{margin-top:14px;font-size:1.08rem}
+.adim4 p{margin-top:6px;color:var(--soluk);font-size:.95rem}
+.adim4 a{font-weight:700;color:var(--kiremit)}
+
+.yazilar{padding:0 0 100px}
+.yazilar h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.15;max-width:22em}
+.uc{margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.yazi{background:var(--gul2);display:flex;flex-direction:column}
+.yazi img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.yazi .ic{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.yazi h3{font-size:1.08rem;line-height:1.4}
+.yazi .etk{margin-top:auto;padding-top:20px;display:flex;gap:8px;flex-wrap:wrap}
+.yazi .etk span{border:1px solid #d9b9b0;font-size:.78rem;padding:3px 8px;color:var(--soluk)}
+
+.hekim{display:grid;grid-template-columns:1fr 1fr;max-width:1176px;margin:0 auto 110px}
+.hekim-foto{position:relative;min-height:460px}
+.hekim-foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hekim-panel{background:var(--sarap2);color:#fff;padding:56px 52px;display:flex;flex-direction:column;justify-content:center}
+.hekim-panel .tirnak{font-family:"Newsreader",serif;font-size:4rem;line-height:.6;color:var(--mercan)}
+.hekim-panel h2{margin-top:14px;font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1.25;font-style:italic}
+.hekim-panel p{margin-top:16px;color:#ecd2cb}
+.puan{margin-top:26px;display:flex;align-items:center;gap:14px}
+.puan b{font-family:"Newsreader",serif;font-size:2.6rem;font-weight:400;line-height:1}
+.puan span{font-size:.92rem;color:#ecd2cb}
+
+footer{background:var(--sarap);color:#f2dcd5;padding:70px 0 120px}
+.alt-ust{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.18)}
+.alt-ust .dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.btn-b{background:#fff;color:var(--sarap);text-decoration:none;font-weight:700;padding:12px 20px;font-size:.95rem}
+.kolonlar{margin-top:44px;display:grid;grid-template-columns:1.2fr 1fr 1fr 1.4fr;gap:34px}
+.kolonlar h3{font-size:.86rem;color:#fff;margin-bottom:12px}
+.kolonlar ul{list-style:none;display:grid;gap:6px;font-size:.93rem}
+.kolonlar a{text-decoration:none}
+.kolonlar a:hover{color:#fff}
+.kolonlar iframe{width:100%;height:220px;border:0}
+.telif{margin-top:40px;font-size:.85rem;color:#b9958b}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:1020px){
+  .alt-menu{display:none}
+  .ust-sag .gizle{display:none}
+  .hero{padding:0}
+  .hero .kap{padding:0}
+  .hero-ic,.gece,.hekim{grid-template-columns:1fr}
+  .hero-foto{min-height:360px;order:-1}
+  .gece,.hekim{margin-left:0;margin-right:0}
+  .gece-foto,.hekim-foto{min-height:340px}
+  .serit{grid-auto-columns:calc((100% - 24px)/2)}
+  .adim4{grid-template-columns:1fr 1fr;row-gap:30px}
+  .uc{grid-template-columns:1fr}
+  .kolonlar{grid-template-columns:1fr 1fr}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{padding:0 20px}
+  .logo{font-size:1.45rem}
+  .logo svg{width:36px;height:31px}
+  .acil{padding:10px 14px;font-size:.85rem}
+  .hero-panel,.gece-panel,.hekim-panel{padding:40px 22px}
+  .hero h1{font-size:2.6rem}
+  .yol{flex-direction:column}
+  .serit{grid-auto-columns:78%}
+  .adim4{grid-template-columns:1fr}
+  .kolonlar{grid-template-columns:1fr}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ust">
+  <div class="kap">
+    <a class="logo" href="#" aria-label="PetLove Veteriner Kliniği">
+      <svg viewBox="0 0 56 48" aria-hidden="true"><path d="M28 41C13 31 5 23.5 5 15 5 9 9.6 4.5 15.2 4.5c5 0 8.5 2.8 12.8 7.6 4.3-4.8 7.8-7.6 12.8-7.6C46.4 4.5 51 9 51 15c0 8.5-8 16-23 26z" fill="none" stroke="#e0573f" stroke-width="3.4" stroke-linejoin="round"/><path d="M28 41c-5 4-11 5.2-16.5 3.2" fill="none" stroke="#e0573f" stroke-width="2.6" stroke-linecap="round"/><circle cx="10" cy="43.2" r="3" fill="#e0573f"/><g fill="#fff"><ellipse cx="28" cy="25.6" rx="5.4" ry="4.4"/><circle cx="21.2" cy="19.6" r="2.3"/><circle cx="25.4" cy="16" r="2.3"/><circle cx="30.6" cy="16" r="2.3"/><circle cx="34.8" cy="19.6" r="2.3"/></g></svg>
+      PetLove
+    </a>
+    <div class="ust-sag">
+      <a class="gizle" href="mailto:petlove.tr@gmail.com">petlove.tr@gmail.com</a>
+      <a class="acil" href="tel:+905330280626">Acil: 0533 028 06 26</a>
+    </div>
+  </div>
+</div>
+<div class="alt-menu">
+  <div class="kap">
+    <a href="#bolumler">Bölümler</a>
+    <a href="#gece">Yoğun bakım</a>
+    <a href="#acil">Acil durumda</a>
+    <a href="#sorular">Sorularınız</a>
+    <a href="#hekim">Hekimimiz</a>
+    <a class="sag" href="#iletisim">Kliniği bul</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="kap">
+    <div class="hero-ic">
+      <div class="hero-panel">
+        <div class="etiketler"><span>7/24 Acil</span><span>Nöbetçi veteriner</span><span>Yoğun bakım</span></div>
+        <h1 class="serif">Gece de gündüz de buradayız.</h1>
+        <p>PetLove, Fikirtepe'de 7/24 açık bir veteriner kliniği. Laboratuvar, röntgen, ultrason, ameliyathane ve yoğun bakım aynı çatı altında.</p>
+        <div class="yol">
+          <div class="kutu"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Fikirtepe, Güven Sokak No:2</div>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=PetLove%20Veteriner%20Klini%C4%9Fi%20Fikirtepe%20Kad%C4%B1k%C3%B6y" target="_blank" rel="noopener">Yol tarifi al</a>
+        </div>
+      </div>
+      <div class="hero-foto"><img src="../assets/hekim-kopek.jpg" alt="Veteriner hekim muayene masasında bir köpeği şefkatle tutuyor"></div>
+    </div>
+  </div>
+</header>
+
+<section class="bolumler" id="bolumler">
+  <div class="kap">
+    <div class="baslik-satir">
+      <div class="baslik-sol">
+        <h2 class="serif">Bölümlerimiz</h2>
+        <a class="btn-m" href="#iletisim">Randevu için yazın</a>
+      </div>
+      <div class="oklar">
+        <button type="button" id="geri" aria-label="Önceki bölümler"><svg viewBox="0 0 24 24"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+        <button type="button" id="ileri" aria-label="Sonraki bölümler"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="serit" id="serit">
+      <a class="karo" href="#iletisim"><div><h3>İç Hastalıkları</h3><p>Kurucu hekimimizin yüksek lisans alanı</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Genel Cerrahi</h3><p>Kapalı devre gaz anestezisiyle</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Ortopedi</h3><p>Dijital röntgenle teşhis</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Endoskopi</h3><p>Bronkoskopi, gastroskopi, kolonoskopi</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Doğum</h3><p>Gebelik takibi ve doğum</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Dermatoloji</h3><p>Deri ve tüy sorunları</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Göz ve KBB</h3><p>Göz, kulak, burun, boğaz</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Diş Ünitesi</h3><p>Ultrasonik diş taşı temizliği</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+      <a class="karo" href="#iletisim"><div><h3>Beslenme</h3><p>Beslenme ve diyet planı</p></div><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="ilerleme" aria-hidden="true"><i id="cubuk"></i></div>
+  </div>
+</section>
+
+<section class="gece" id="gece">
+  <div class="gece-foto"><img src="../assets/yogun-bakim.jpg" alt="Yoğun bakım kabininde dinlenen bir kedi, yanında hasta başı monitörü" loading="lazy"></div>
+  <div class="gece-panel">
+    <h2 class="serif">Hayvanınız gece burada kalırsa, yalnız kalmaz</h2>
+    <div class="akordeon">
+      <details open>
+        <summary>Yoğun bakım kabinleri</summary>
+        <p>Kabinlerin ısısı, nemi ve oksijen oranı hayvanınızın durumuna göre ayarlanıyor. Yoğun bakım monitörü kalbi, oksijeni, ısıyı ve tansiyonu sürekli izliyor.</p>
+      </details>
+      <details>
+        <summary>Ameliyathane</summary>
+        <p>Ameliyatlarda kapalı devre gaz anestezi cihazı ve radyocerrahi sistemi kullanıyoruz.</p>
+      </details>
+      <details>
+        <summary>Laboratuvar</summary>
+        <p>Hemogram, biyokimya, idrar ve dışkı analizleri, hormon testleri, antijen ve antikor testleri ile kan gazı ölçümleri kliniğin içinde yapılıyor.</p>
+      </details>
+      <details>
+        <summary>Görüntüleme ve endoskopi</summary>
+        <p>Dijital röntgen ve ultrasonun yanında bronkoskopi, gastroskopi, kolonoskopi ve laparoskopik cerrahi yapıyoruz.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="acil-adim" id="acil">
+  <div class="kap">
+    <h2 class="serif">Acil bir durum mu var? Şöyle ilerleyelim.</h2>
+    <div class="adim4">
+      <div><div class="no">1</div><h3>Yola çıkmadan arayın</h3><p>Durumu anlatın, siz yoldayken hazırlanalım. <a href="tel:+905330280626">0533 028 06 26</a></p></div>
+      <div><div class="no">2</div><h3>Kliniğe gelin</h3><p>Fikirtepe Mah., Güven Sokak No:2, Kadıköy. Gece de açığız.</p></div>
+      <div><div class="no">3</div><h3>Muayene ve tetkik</h3><p>Gerekirse laboratuvar, röntgen ve ultrason aynı yerde yapılır.</p></div>
+      <div><div class="no">4</div><h3>Tedavi ve gözetim</h3><p>Gerekirse hayvanınız yoğun bakım kabininde izlenir.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="yazilar" id="sorular">
+  <div class="kap">
+    <div class="baslik-satir">
+      <h2 class="serif">Hekimlerimiz hayvan sahiplerinin en sık sorduğu soruları yanıtladı.</h2>
+      <a class="btn-m" href="#sorular">Tüm sorular</a>
+    </div>
+    <div class="uc">
+      <a class="yazi" href="#sorular" style="text-decoration:none">
+        <img src="../assets/kopek-yavru.jpg" alt="Veteriner hekim yavru bir köpeği muayene ediyor" loading="lazy">
+        <div class="ic"><h3>Köpeğime kist aşısı yaptırmalı mıyım?</h3><div class="etk"><span>Köpek</span><span>Aşı</span></div></div>
+      </a>
+      <a class="yazi" href="#sorular" style="text-decoration:none">
+        <img src="../assets/yurt-disi.jpg" alt="Taşıma çantasında yolculuk bekleyen bir kedi" loading="lazy">
+        <div class="ic"><h3>Petlerin yurt dışı çıkış işlemleri nasıl yapılır?</h3><div class="etk"><span>Kedi</span><span>Köpek</span><span>Seyahat</span></div></div>
+      </a>
+      <a class="yazi" href="#sorular" style="text-decoration:none">
+        <img src="../assets/dis.jpg" alt="Veteriner hekim bir köpeğin dişlerini kontrol ediyor" loading="lazy">
+        <div class="ic"><h3>Kedi ve köpeklerde nefes kokusunun nedeni ne olabilir?</h3><div class="etk"><span>Ağız ve diş</span></div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="hekim" id="hekim">
+  <div class="hekim-foto"><img src="../assets/laboratuvar.jpg" alt="Klinik laboratuvarında kan analiz cihazı ve tüpler" loading="lazy"></div>
+  <div class="hekim-panel">
+    <div class="tirnak" aria-hidden="true">“</div>
+    <h2 class="serif">Kurucu hekimimiz yedi yıl boyunca İstanbul'un sokak hayvanlarını tedavi etti.</h2>
+    <p>Erciyes Üniversitesi Veteriner Fakültesi'nden 2011'de mezun oldu ve iç hastalıkları alanında yüksek lisans yaptı. Ardından İBB Veteriner Hizmetleri'nde başhekim yardımcısı olarak çalıştı.</p>
+    <div class="puan"><b>4,7</b><span>Google puanı<br>190 yorum</span></div>
+  </div>
+</section>
+
+<footer id="iletisim">
+  <div class="kap">
+    <div class="alt-ust">
+      <a class="logo" href="#" aria-label="PetLove Veteriner Kliniği">
+        <svg viewBox="0 0 56 48" aria-hidden="true"><path d="M28 41C13 31 5 23.5 5 15 5 9 9.6 4.5 15.2 4.5c5 0 8.5 2.8 12.8 7.6 4.3-4.8 7.8-7.6 12.8-7.6C46.4 4.5 51 9 51 15c0 8.5-8 16-23 26z" fill="none" stroke="#e0573f" stroke-width="3.4" stroke-linejoin="round"/><path d="M28 41c-5 4-11 5.2-16.5 3.2" fill="none" stroke="#e0573f" stroke-width="2.6" stroke-linecap="round"/><circle cx="10" cy="43.2" r="3" fill="#e0573f"/><g fill="#fff"><ellipse cx="28" cy="25.6" rx="5.4" ry="4.4"/><circle cx="21.2" cy="19.6" r="2.3"/><circle cx="25.4" cy="16" r="2.3"/><circle cx="30.6" cy="16" r="2.3"/><circle cx="34.8" cy="19.6" r="2.3"/></g></svg>
+        PetLove
+      </a>
+      <div class="dugmeler">
+        <a class="btn-b" href="https://www.google.com/maps/dir/?api=1&amp;destination=PetLove%20Veteriner%20Klini%C4%9Fi%20Fikirtepe%20Kad%C4%B1k%C3%B6y" target="_blank" rel="noopener">Yol tarifi</a>
+        <a class="btn-m" href="tel:+905330280626">Acil: 0533 028 06 26</a>
+      </div>
+    </div>
+    <div class="kolonlar">
+      <div><h3>İletişim</h3><ul><li>Fikirtepe Mah., Güven Sokak No:2, Kadıköy / İstanbul</li><li><a href="tel:+905330280626">0533 028 06 26</a></li><li><a href="mailto:petlove.tr@gmail.com">petlove.tr@gmail.com</a></li><li>7 gün 24 saat açık</li></ul></div>
+      <div><h3>Bölümler</h3><ul><li>İç hastalıkları</li><li>Cerrahi ve ortopedi</li><li>Doğum</li><li>Dermatoloji</li><li>Göz ve KBB</li><li>Beslenme</li></ul></div>
+      <div><h3>Hizmetler</h3><ul><li>Laboratuvar</li><li>Dijital röntgen ve ultrason</li><li>Yoğun bakım</li><li>Endoskopi</li><li>Diş ünitesi</li><li>Mikroçip</li><li>Pet Servis, evde muayene</li></ul></div>
+      <div><iframe title="PetLove Veteriner Kliniği harita" loading="lazy" src="https://maps.google.com/maps?q=PetLove%20Veteriner%20Klini%C4%9Fi%2C%20Fikirtepe%2C%20Kad%C4%B1k%C3%B6y&amp;z=15&amp;output=embed"></iframe></div>
+    </div>
+    <p class="telif">© PetLove Veteriner Kliniği</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var s=document.getElementById('serit'),c=document.getElementById('cubuk');
+  function adim(){var k=s.querySelector('.karo');return k?k.getBoundingClientRect().width+24:300}
+  document.getElementById('ileri').addEventListener('click',function(){s.scrollBy({left:adim(),behavior:'smooth'})});
+  document.getElementById('geri').addEventListener('click',function(){s.scrollBy({left:-adim(),behavior:'smooth'})});
+  function guncelle(){var m=s.scrollWidth-s.clientWidth;var oran=s.clientWidth/s.scrollWidth;c.style.width=(oran*100)+'%';c.style.left=(m>0?(s.scrollLeft/m)*(100-oran*100):0)+'%'}
+  s.addEventListener('scroll',guncelle);window.addEventListener('resize',guncelle);guncelle();
+})();
+</script>
+
+<a class="wa-sabit" href="https://wa.me/905330280626?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(46,14,11,.9);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
