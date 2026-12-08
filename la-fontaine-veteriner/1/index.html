@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>La Fontaine Veteriner Kliniği · 7/24 Kadıköy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--kirmizi:#d4202a;--koyu:#16181d;--gri:#5c616b;--acik:#f6f2f1;--cizgi:#e8e2e0}
+html{scroll-behavior:smooth}
+body{font-family:"Red Hat Display",system-ui,sans-serif;color:var(--koyu);background:#fff;line-height:1.6}
+img{display:block;max-width:100%}
+.kap{max-width:1240px;margin:0 auto;padding:0 28px}
+h1,h2,h3{line-height:1.04;letter-spacing:-.02em}
+
+.serit{background:var(--kirmizi);color:#fff;font-weight:700;font-size:.95rem}
+.serit .kap{display:flex;justify-content:center;gap:10px;align-items:center;padding-top:9px;padding-bottom:9px}
+.serit a{color:#fff}
+.nabiz{width:9px;height:9px;border-radius:50%;background:#fff;animation:nabiz 1.6s infinite}
+@keyframes nabiz{0%{box-shadow:0 0 0 0 rgba(255,255,255,.8)}100%{box-shadow:0 0 0 10px rgba(255,255,255,0)}}
+
+.ust .kap{display:flex;justify-content:space-between;align-items:center;height:86px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--koyu)}
+.logo svg{width:48px;height:48px;flex:none}
+.logo b{display:block;font-weight:900;font-size:1.25rem;letter-spacing:.04em;line-height:1}
+.logo span{display:block;color:var(--kirmizi);font-weight:700;font-size:.82rem;letter-spacing:.02em;margin-top:3px}
+.menu{display:flex;gap:28px}
+.menu a{color:var(--koyu);text-decoration:none;font-weight:700}
+.menu a:hover{color:var(--kirmizi)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:8px;font-weight:800;text-decoration:none;font-size:1.02rem}
+.btn svg{width:20px;height:20px}
+.btn-k{background:var(--kirmizi);color:#fff}
+.btn-s{background:var(--koyu);color:#fff}
+.btn-c{border:2px solid var(--koyu);color:var(--koyu)}
+
+.hero{padding:30px 0 80px}
+.hero .kap{display:grid;grid-template-columns:1.05fr 1fr;gap:50px;align-items:center}
+.yedi{font-size:clamp(7rem,16vw,13.5rem);font-weight:900;color:var(--kirmizi);line-height:.82;letter-spacing:-.06em;margin-bottom:.1em}
+.hero h1{font-size:clamp(2rem,3.6vw,3.1rem);font-weight:800;margin:20px 0 18px}
+.hero p{color:var(--gri);font-size:1.12rem;max-width:30em;margin-bottom:30px}
+.dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foto{position:relative}
+.hero-foto img{border-radius:20px;aspect-ratio:4/5;object-fit:cover;width:100%;object-position:60% 50%}
+.adres-kart{position:absolute;right:-18px;bottom:30px;background:#fff;border-radius:14px;padding:16px 20px;box-shadow:0 20px 40px -14px rgba(0,0,0,.3);font-weight:700}
+.adres-kart small{display:block;color:var(--gri);font-weight:500}
+
+.neden{background:var(--acik);padding:80px 0}
+.neden h2{font-size:clamp(2rem,3.6vw,3rem);font-weight:900;text-align:center;margin-bottom:46px}
+.dort{display:grid;grid-template-columns:repeat(4,1fr);gap:30px}
+.dort div{text-align:left}
+.dort svg{width:46px;height:46px;stroke:var(--kirmizi);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px}
+.dort h3{font-size:1.3rem;font-weight:800;color:var(--kirmizi);margin-bottom:6px}
+.dort p{color:var(--gri)}
+
+.sayi{padding:100px 0;text-align:center}
+.sayi small{display:block;font-weight:800;color:var(--kirmizi);font-size:1.15rem;letter-spacing:.02em}
+.sayi b{display:block;font-size:clamp(6rem,15vw,12rem);font-weight:900;line-height:.95;letter-spacing:-.05em}
+.sayi p{color:var(--gri);font-size:1.1rem;max-width:36em;margin:14px auto 0}
+
+.hizmet{padding:0 0 100px}
+.bas{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.bas h2{font-size:clamp(2rem,3.6vw,3rem);font-weight:900}
+.bas p{color:var(--gri);max-width:26em}
+.uc{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:22px}
+.uc article{border:1px solid var(--cizgi);border-radius:16px;overflow:hidden}
+.uc img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.uc div{padding:22px}
+.uc h3{font-size:1.3rem;font-weight:800;margin-bottom:4px}
+.uc p{color:var(--gri);font-size:.95rem}
+.liste{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--cizgi);border-left:1px solid var(--cizgi)}
+.liste span{border-right:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi);padding:20px 22px;font-weight:700;display:flex;gap:10px;align-items:center}
+.liste span::before{content:"";width:8px;height:8px;background:var(--kirmizi);border-radius:2px;flex:none}
+
+.ekip{background:var(--koyu);color:#fff;padding:100px 0}
+.ekip .kap{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:center}
+.ekip img{border-radius:18px;width:100%;aspect-ratio:16/10;object-fit:cover}
+.ekip h2{font-size:clamp(2rem,3.4vw,2.9rem);font-weight:900;margin-bottom:18px}
+.ekip p{color:#c2c5cc;margin-bottom:16px}
+.ekip ul{list-style:none;margin-top:24px;border-top:1px solid rgba(255,255,255,.15)}
+.ekip li{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15);display:flex;justify-content:space-between;gap:20px}
+.ekip li span{color:#9aa0aa}
+
+.blog{padding:100px 0}
+.kartlar{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.kartlar a{background:var(--acik);border-radius:16px;padding:26px;text-decoration:none;color:var(--koyu);display:flex;flex-direction:column;justify-content:space-between;min-height:210px;transition:background .2s}
+.kartlar a:hover{background:#f0e6e4}
+.kartlar small{color:var(--kirmizi);font-weight:800}
+.kartlar h3{font-size:1.2rem;font-weight:800;margin-top:10px}
+.kartlar span{font-weight:700;font-size:.92rem;margin-top:20px}
+
+.cta{position:relative;color:#fff;padding:120px 0;overflow:hidden}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(22,24,29,.92),rgba(22,24,29,.55) 55%,rgba(22,24,29,.2));z-index:1}
+.cta .kap{position:relative;z-index:2}
+.cta h2{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:900;max-width:11em;margin-bottom:16px}
+.cta p{font-size:1.15rem;color:#e2e4e8;max-width:28em;margin-bottom:30px}
+.cta .tel{display:block;font-size:clamp(2rem,4vw,3rem);font-weight:900;color:#fff;text-decoration:none;margin-bottom:26px}
+
+.ilet{padding:90px 0 50px}
+.ilet .kap{display:grid;grid-template-columns:1fr 1.3fr;gap:30px}
+.ilet dl{display:grid;gap:22px}
+.ilet dt{color:var(--gri);font-size:.85rem;font-weight:700}
+.ilet dd{font-weight:800;font-size:1.1rem}
+.ilet dd a{color:var(--koyu);text-decoration:none}
+.ilet iframe{width:100%;height:100%;min-height:400px;border:0;border-radius:18px}
+.ilet>.kap>*{min-width:0}
+footer{text-align:center;color:var(--gri);font-size:.88rem;padding:20px 0 70px}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+a:focus-visible{outline:3px solid var(--kirmizi);outline-offset:3px}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .hero .kap,.ekip .kap,.ilet .kap{grid-template-columns:1fr}
+  .hero-foto img{aspect-ratio:4/3}
+  .adres-kart{right:14px}
+  .dort,.kartlar{grid-template-columns:1fr 1fr}
+  .uc{grid-template-columns:1fr 1fr}
+  .liste{grid-template-columns:1fr 1fr}
+  .bas{flex-direction:column;align-items:flex-start}
+}
+@media (max-width:600px){
+  .serit .uzun{display:none}
+  .kap{padding:0 18px}
+  .ust .btn{display:none}
+  .serit .kap{font-size:.86rem}
+  .dort,.kartlar,.uc{grid-template-columns:1fr}
+  .neden,.sayi,.ekip,.blog{padding:70px 0}
+  .hizmet{padding-bottom:70px}
+  .cta{padding:80px 0}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){.nabiz{animation:none}*{scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<div class="serit"><div class="kap"><span class="nabiz" aria-hidden="true"></span>Şu an açığız.<span class="uzun"> Acil durumda hemen arayın:</span> <a href="tel:+902163485202">0216 348 52 02</a></div></div>
+
+<header class="ust">
+  <div class="kap">
+    <a class="logo" href="#"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#d4202a"/><rect x="18.5" y="8" width="11" height="32" rx="3" fill="#fff"/><rect x="8" y="18.5" width="32" height="11" rx="3" fill="#fff"/><g fill="#d4202a"><ellipse cx="24" cy="26.6" rx="3.6" ry="3"/><circle cx="20.2" cy="22.6" r="1.45"/><circle cx="22.7" cy="20.8" r="1.45"/><circle cx="25.3" cy="20.8" r="1.45"/><circle cx="27.8" cy="22.6" r="1.45"/></g></svg><div><b>LA FONTAINE</b><span>Veteriner Kliniği</span></div></a>
+    <nav class="menu"><a href="#hizmetler">Hizmetler</a><a href="#ekip">Ekibimiz</a><a href="#blog">Bilgiler</a><a href="#iletisim">İletişim</a></nav>
+    <a class="btn btn-k" href="tel:+902163485202">0216 348 52 02</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="kap">
+    <div>
+      <div class="yedi">7/24</div>
+      <h1>Gece gündüz, can dostunuz için buradayız</h1>
+      <p>La Fontaine Veteriner Kliniği 2000 yılından beri Kadıköy Feneryolu'nda, haftanın her günü ve günün her saati açık.</p>
+      <div class="dugmeler">
+        <a class="btn btn-k" href="tel:+902163485202"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Hemen arayın</a>
+        <a class="btn btn-c" href="https://wa.me/905424254784?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan yazın</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/acil-gece.jpg" alt="Gece vakti küçük bir köpeği muayene odasına taşıyan veteriner">
+      <div class="adres-kart"><small>Bizi bulun</small>Fahrettin Kerim Gökay Cad. No:64</div>
+    </div>
+  </div>
+</section>
+
+<section class="neden">
+  <div class="kap">
+    <h2>Neden La Fontaine?</h2>
+    <div class="dort">
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h3>Her saat açık</h3><p>Gece yarısı da, hafta sonu da kapımız açık. Arayın ve gelin.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg><h3>Tanı tek yerde</h3><p>Laboratuvar ve röntgen kliniğimizde. Sonuç için başka yere gitmezsiniz.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10V6z"/><path d="m9 12 2 2 4-4"/></svg><h3>26 yıllık deneyim</h3><p>Kliniğimizi 2000 yılında kuran hekimimiz bugün de hastalarının başında.</p></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.3-7-11a7 7 0 0 1 14 0c0 4.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><h3>Kadıköy'ün içinde</h3><p>Feneryolu'nda, Kuyubaşı'ndayız. Adresimiz Fahrettin Kerim Gökay Caddesi.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sayi">
+  <div class="kap">
+    <small>2000 yılından beri</small>
+    <b>26 yıl</b>
+    <p>Kadıköy'ün kedi ve köpeklerine aynı adreste, aynı özenle bakıyoruz.</p>
+  </div>
+</section>
+
+<section class="hizmet" id="hizmetler">
+  <div class="kap">
+    <div class="bas"><h2>Hizmetlerimiz</h2><p>Muayeneden röntgene, aşıdan kuaföre kadar her şey kliniğimizde.</p></div>
+    <div class="uc">
+      <article><img src="../assets/rontgen.jpg" alt="Köpek röntgenini inceleyen veteriner" loading="lazy"><div><h3>Röntgen ve laboratuvar</h3><p>Tahlil ve görüntülemeyi kliniğimizde yapıyor, tanıyı hızla koyuyoruz.</p></div></article>
+      <article><img src="../assets/dis.jpg" alt="Kedinin dişlerine bakan veteriner" loading="lazy"><div><h3>Diş ünitesi</h3><p>Diş taşı temizliği ve ağız sağlığı kontrolü.</p></div></article>
+      <article><img src="../assets/mikrocip.jpg" alt="Köpeğe mikroçip okutan veteriner" loading="lazy"><div><h3>Mikroçip</h3><p>Can dostunuz kaybolursa size geri dönebilsin.</p></div></article>
+    </div>
+    <div class="liste">
+      <span>Muayene</span><span>Teşhis</span><span>Tedavi</span><span>Aşı ve koruyucu hekimlik</span>
+      <span>Laboratuvar</span><span>Röntgen</span><span>Pet kuaför</span><span>Pet shop</span>
+    </div>
+  </div>
+</section>
+
+<section class="ekip" id="ekip">
+  <div class="kap">
+    <img src="../assets/ekip-masa.jpg" alt="La Fontaine Veteriner Kliniği ekibi muayene masasının başında" loading="lazy">
+    <div>
+      <h2>Kliniğimizi kuran hekim, bugün de burada</h2>
+      <p>Veteriner Hekim İsa Yıldırım 1996'da İstanbul Üniversitesi Veteriner Fakültesi'nden mezun oldu ve La Fontaine'i 2000 yılında kurdu.</p>
+      <p>Ultrasonografi, anestezi, radyoloji ve diş tedavisi gibi alanlarda aldığı eğitimleri hastalarının tedavisinde kullanıyor.</p>
+      <ul>
+        <li>İsa Yıldırım <span>Veteriner Hekim</span></li>
+        <li>Sema Şeker <span>Veteriner Teknikeri</span></li>
+        <li>Şengül Arpacı <span>Veteriner Teknikeri</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="blog" id="blog">
+  <div class="kap">
+    <div class="bas"><h2>Faydalı bilgiler</h2><p>Hekimimizin hasta sahipleri için hazırladığı yazılar.</p></div>
+    <div class="kartlar">
+      <a href="#"><div><small>Köpek</small><h3>Yavru köpek bakımı ve beslenmesi</h3></div><span>Yazıyı okuyun</span></a>
+      <a href="#"><div><small>Kedi ve köpek</small><h3>Kedi ve köpeklerde kısırlaştırma</h3></div><span>Yazıyı okuyun</span></a>
+      <a href="#"><div><small>Kedi</small><h3>Kedilerin gençlik hastalığı</h3></div><span>Yazıyı okuyun</span></a>
+      <a href="#"><div><small>Köpek</small><h3>Köpekleri hangi sıklıkta yıkamalıyız?</h3></div><span>Yazıyı okuyun</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <img src="../assets/gece-sokak.jpg" alt="Gece Kadıköy'de ışıkları yanan bir dükkân ve köpeğini gezdiren biri" loading="lazy">
+  <div class="kap">
+    <h2>Acil bir durum mu var?</h2>
+    <p>Beklemeyin, hemen arayın. Kliniğimiz günün her saati açık.</p>
+    <a class="tel" href="tel:+902163485202">0216 348 52 02</a>
+    <div class="dugmeler"><a class="btn btn-k" href="tel:+902163485202">Hemen arayın</a><a class="btn" style="background:#fff;color:var(--koyu)" href="https://wa.me/905424254784?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp</a></div>
+  </div>
+</section>
+
+<section class="ilet" id="iletisim">
+  <div class="kap">
+    <dl>
+      <div><dt>Telefon</dt><dd><a href="tel:+902163485202">0216 348 52 02</a></dd></div>
+      <div><dt>Cep</dt><dd><a href="tel:+905424254784">0542 425 47 84</a></dd></div>
+      <div><dt>E-posta</dt><dd><a href="mailto:info@kadikoyvet.com">info@kadikoyvet.com</a></dd></div>
+      <div><dt>Adres</dt><dd>Feneryolu Mah. Fahrettin Kerim Gökay Cad. No:64, Kadıköy / İstanbul</dd></div>
+      <div><dt>Çalışma saatleri</dt><dd>7 gün 24 saat açık</dd></div>
+    </dl>
+    <iframe src="https://maps.google.com/maps?q=La%20Fontaine%20Veteriner%20Klini%C4%9Fi%20Kad%C4%B1k%C3%B6y&output=embed" loading="lazy" title="La Fontaine Veteriner konumu"></iframe>
+  </div>
+</section>
+
+<footer>© 2026 La Fontaine Veteriner Kliniği, Feneryolu, Kadıköy</footer>
+
+<a class="wa-sabit" href="https://wa.me/905424254784?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(15,31,61,.88);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
