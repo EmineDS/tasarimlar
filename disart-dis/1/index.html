@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dişart · Kartal'da hafta içi 21:00'e kadar açık diş polikliniği</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700;9..40,800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--gece:#0d3231;--gece2:#134440;--gece3:#1a5550;--turkuaz:#3bb5ac;--amber:#f4b650;--amber2:#e9a32f;--krem:#fbf6ec;--acik:#d7ebe7;--soluk:#a9c6c2;--yazi:#16302e;--yazi2:#44605c}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--yazi);background:var(--krem);line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{max-width:1200px;margin:0 auto;padding:0 28px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.08}
+
+.durum{background:var(--amber);color:var(--gece);font-weight:700;font-size:.92rem}
+.durum .kap{display:flex;align-items:center;justify-content:center;gap:10px;padding-top:9px;padding-bottom:9px;text-align:center}
+.durum i{width:10px;height:10px;border-radius:50%;background:#178a46;box-shadow:0 0 0 4px rgba(23,138,70,.2);flex:none}
+.durum.kapali i{background:#b5452b;box-shadow:0 0 0 4px rgba(181,69,43,.2)}
+header{background:var(--gece);color:#fff}
+.nav{display:flex;align-items:center;gap:32px;height:84px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:46px;height:46px}
+.logo b{display:block;font-size:1.4rem;line-height:1;letter-spacing:-.02em}
+.logo small{display:block;font-size:.74rem;color:var(--soluk);margin-top:4px;font-weight:500}
+.menu{display:flex;gap:28px;list-style:none;margin-left:auto;font-weight:600;font-size:.96rem}
+.menu a{text-decoration:none;color:#dbeae7}
+.menu a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:700;border-radius:12px;padding:15px 24px;font-size:1rem;transition:background .2s}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-a{background:var(--amber);color:var(--gece)}
+.btn-a:hover{background:var(--amber2)}
+.btn-c{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-c:hover{border-color:#fff}
+.btn-g{background:var(--gece);color:#fff}
+.btn-g:hover{background:var(--gece2)}
+
+.hero{background:var(--gece);color:#fff;position:relative;overflow:hidden}
+.hero .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:40px;padding-bottom:96px}
+.hero h1{font-size:clamp(2.6rem,5vw,4.3rem)}
+.hero h1 span{color:var(--amber)}
+.hero p{margin-top:20px;font-size:1.13rem;color:#d3e4e1;max-width:520px}
+.hero .dugmeler{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.mini{display:flex;gap:28px;margin-top:38px;flex-wrap:wrap}
+.mini div b{display:block;font-size:1.6rem;letter-spacing:-.02em}
+.mini div span{font-size:.88rem;color:var(--soluk)}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/4.3;object-fit:cover;border-radius:28px}
+.saat-kart{position:absolute;left:-30px;bottom:-26px;background:var(--krem);color:var(--yazi);border-radius:20px;padding:18px 22px;display:flex;align-items:center;gap:14px;box-shadow:0 20px 40px -18px rgba(0,0,0,.55)}
+.saat-kart svg{width:40px;height:40px;stroke:var(--gece3);fill:none;stroke-width:1.8;stroke-linecap:round}
+.saat-kart b{display:block;font-size:1.25rem;letter-spacing:-.02em}
+.saat-kart span{font-size:.88rem;color:var(--yazi2)}
+
+section{padding:100px 0}
+.bas{max-width:640px;margin-bottom:46px}
+.bas h2{font-size:clamp(2.1rem,3.8vw,3.1rem)}
+.bas p{margin-top:14px;color:var(--yazi2)}
+.ortala{text-align:center;margin-left:auto;margin-right:auto}
+
+.zaman .kap{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.zkart{border-radius:26px;padding:40px 36px;display:flex;flex-direction:column;gap:14px}
+.zkart.acil{background:var(--gece);color:#fff}
+.zkart.rutin{background:var(--acik)}
+.zkart svg{width:48px;height:48px;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.zkart.acil svg{stroke:var(--amber)}
+.zkart.rutin svg{stroke:var(--gece3)}
+.zkart h3{font-size:1.7rem}
+.zkart p{font-size:1.02rem}
+.zkart.acil p{color:#d3e4e1}
+.zkart.rutin p{color:var(--yazi2)}
+.zkart .btn{align-self:flex-start;margin-top:8px}
+
+.saatler{background:#fff}
+.saatler .kap{display:grid;grid-template-columns:.95fr 1.05fr;gap:64px;align-items:center}
+.saatler img{width:100%;aspect-ratio:4/3.3;object-fit:cover;border-radius:26px}
+.tablo{list-style:none;margin-top:28px;border-top:1px solid #e3ece9}
+.tablo li{display:flex;justify-content:space-between;gap:20px;padding:15px 4px;border-bottom:1px solid #e3ece9;font-size:1.05rem}
+.tablo li b{font-weight:600}
+.tablo li span{font-weight:700;color:var(--gece3)}
+.tablo li.bugun{background:var(--krem);border-radius:10px;padding-left:14px;padding-right:14px}
+.tablo li.bugun b::after{content:" · bugün";color:var(--amber2);font-weight:700}
+.tablo li.kapali span{color:#9a5a4a}
+
+.tedaviler{background:var(--gece);color:#fff}
+.tedaviler .bas p{color:#d3e4e1}
+.izgara{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ted{background:var(--gece2);border-radius:18px;padding:24px 22px;display:flex;flex-direction:column;gap:8px;text-decoration:none;border:1px solid transparent;transition:border-color .2s,background .2s}
+.ted:hover{border-color:var(--turkuaz);background:var(--gece3)}
+.ted h3{font-size:1.12rem;letter-spacing:-.015em}
+.ted p{font-size:.92rem;color:#c3d9d5;line-height:1.5}
+.ted b{color:var(--amber);font-size:.8rem;font-weight:700}
+
+.hekim-izgara{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.hekim{background:#fff;border-radius:26px;overflow:hidden;display:grid;grid-template-columns:.85fr 1.15fr}
+.hekim img{width:100%;height:100%;min-height:360px;object-fit:cover;object-position:50% 18%}
+.hekim div{padding:32px 30px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.hekim h3{font-size:1.45rem}
+.hekim .unvan{color:var(--gece3);font-weight:700;font-size:.95rem}
+.hekim p{color:var(--yazi2);font-size:.97rem}
+
+.bant{background:var(--amber);color:var(--gece);border-radius:30px;padding:56px 52px;display:flex;justify-content:space-between;align-items:center;gap:30px}
+.bant h2{font-size:clamp(1.9rem,3.4vw,2.6rem);max-width:18ch}
+.bant p{margin-top:10px;font-weight:500;max-width:520px}
+.bant .dugmeler{display:flex;gap:12px;flex-wrap:wrap;flex:none}
+
+.iletisim .kap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:stretch}
+.iletisim h2{font-size:clamp(2.1rem,3.8vw,3.1rem)}
+.bilgi{list-style:none;margin:28px 0 32px;display:grid;gap:16px}
+.bilgi li{display:grid;grid-template-columns:110px 1fr;gap:12px;padding-bottom:16px;border-bottom:1px solid #e3e0d6}
+.bilgi b{font-weight:600;color:var(--yazi2);font-size:.93rem}
+.bilgi a{text-decoration:none;font-weight:600}
+.bilgi a:hover{text-decoration:underline}
+.harita{border-radius:26px;overflow:hidden;min-height:420px;background:var(--acik)}
+.harita iframe{width:100%;height:100%;min-height:420px;border:0;display:block}
+footer{background:var(--gece);color:var(--soluk);padding:30px 0 100px;font-size:.9rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  .menu{display:none}
+  .nav .btn{margin-left:auto}
+  .hero .kap,.saatler .kap,.iletisim .kap,.zaman .kap{grid-template-columns:1fr;gap:44px}
+  .hero-foto{max-width:460px}
+  .saat-kart{left:-10px}
+  .izgara{grid-template-columns:1fr 1fr}
+  .hekim-izgara{grid-template-columns:1fr}
+  .bant{flex-direction:column;align-items:flex-start;padding:44px 34px}
+  section{padding:80px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{padding:0 20px}
+  .nav{height:70px}
+  .logo small{display:none}
+  .logo svg{width:40px;height:40px}
+  .nav .btn{padding:11px 14px;font-size:.88rem}
+  .hero h1{font-size:2.45rem}
+  .hero .btn{width:100%}
+  .saat-kart{position:relative;left:0;bottom:0;margin-top:-30px;margin-left:14px;margin-right:14px}
+  .izgara{grid-template-columns:1fr}
+  .hekim{grid-template-columns:1fr}
+  .hekim img{min-height:0;aspect-ratio:4/4}
+  .zkart{padding:32px 24px}
+  .bant{padding:36px 24px;border-radius:24px}
+  .bant .btn{width:100%}
+  .bilgi li{grid-template-columns:1fr;gap:2px}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="durum" id="durum"><div class="kap"><i aria-hidden="true"></i><span id="durum-yazi">Hafta içi 21:00'e, cumartesi 18:00'e kadar açığız</span></div></div>
+<header>
+  <div class="kap nav">
+    <a class="logo" href="#" aria-label="Dişart ana sayfa">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#3bb5ac" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="3.6" d="M61 20C49 11 36 5 26 8 15 11 12 25 17 40c4 13 8 23 10 31 3 11 5 21 10 21 6 0 8-9 12-15 4 6 6 14 11 14 5 0 7-11 10-21 3-9 7-19 10-31 4-15 2-26-6-29-7-3-14 1-21 4"/><path stroke-width="2.8" d="M10 60C2 54 18 49 36 46c22-4 44-11 56-24"/></g><path fill="#f4b650" d="M90 4l1.6 6.4L98 12l-6.4 1.6L90 20l-1.6-6.4L82 12l6.4-1.6z"/><text x="26" y="63" font-family="Georgia,serif" font-size="34" fill="#3bb5ac" letter-spacing="-3">DA</text></svg>
+      <span><b>Dişart</b><small>Ağız ve Diş Sağlığı Polikliniği</small></span>
+    </a>
+    <ul class="menu">
+      <li><a href="#saatler">Saatler</a></li>
+      <li><a href="#tedaviler">Tedaviler</a></li>
+      <li><a href="#hekimler">Hekimler</a></li>
+      <li><a href="#iletisim">İletişim</a></li>
+    </ul>
+    <a class="btn btn-a" href="https://wa.me/905551694134?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Randevu al</a>
+  </div>
+</header>
+
+<main>
+<section class="hero" style="padding:0">
+  <div class="kap">
+    <div>
+      <h1>İşten sonra da gelebilirsiniz. <span>Hafta içi 21:00'e kadar</span> açığız.</h1>
+      <p>Kartal Esentepe'deki kliniğimizde mesai saatinde vakit bulamayanlar için akşam da randevu veriyoruz. Cumartesi de 18:00'e kadar buradayız.</p>
+      <div class="dugmeler">
+        <a class="btn btn-a" href="https://wa.me/905551694134?text=Merhaba%2C%20ak%C5%9Fam%20saatlerinde%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Akşam randevusu al</a>
+        <a class="btn btn-c" href="tel:+902167714134"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.8 2z"/></svg>0216 771 41 34</a>
+      </div>
+      <div class="mini">
+        <div><b>09:00-21:00</b><span>Pazartesi-cuma</span></div>
+        <div><b>09:00-18:00</b><span>Cumartesi</span></div>
+        <div><b>5,0 ★</b><span>Google, 47 yorum</span></div>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/aksam-klinik.jpg" alt="Akşam ışıklarında boş ve hazır bir muayene odası">
+      <div class="saat-kart"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Akşam randevusu</b><span>İş ve okul çıkışına göre</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="zaman">
+  <div class="kap">
+    <div class="zkart acil">
+      <svg viewBox="0 0 48 48"><path d="M24 6 4 40h40z"/><path d="M24 19v10M24 34v.5"/></svg>
+      <h3>Ani diş ağrısı mı?</h3>
+      <p>Gün içinde başlayan ağrılar ve acil durumlar için akşam geç saatlere kadar buradayız. Önce arayın, sizi uygun saate alalım.</p>
+      <a class="btn btn-a" href="tel:+902167714134">Hemen arayın</a>
+    </div>
+    <div class="zkart rutin">
+      <svg viewBox="0 0 48 48"><rect x="7" y="10" width="34" height="31" rx="4"/><path d="M7 19h34M16 6v8M32 6v8M16 27h6M16 33h12"/></svg>
+      <h3>Kontrol ve rutin tedaviler</h3>
+      <p>Yoğun iş temposu ya da okul programı yüzünden gelemiyorsanız günün geç saatlerinde randevu alabilirsiniz.</p>
+      <a class="btn btn-g" href="https://wa.me/905551694134?text=Merhaba%2C%20kontrol%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Kontrol randevusu al</a>
+    </div>
+  </div>
+</section>
+
+<section class="saatler" id="saatler">
+  <div class="kap">
+    <img src="../assets/bekleme.jpg" alt="Kliniğin akşam ışığındaki bekleme alanı">
+    <div>
+      <h2 style="font-size:clamp(2.1rem,3.8vw,3.1rem)">Çalışma saatlerimiz</h2>
+      <p style="margin-top:14px;color:var(--yazi2)">Pazar dışında her gün açığız. Bugünün satırı işaretli.</p>
+      <ul class="tablo" id="tablo">
+        <li data-gun="1"><b>Pazartesi</b><span>09:00-21:00</span></li>
+        <li data-gun="2"><b>Salı</b><span>09:00-21:00</span></li>
+        <li data-gun="3"><b>Çarşamba</b><span>09:00-21:00</span></li>
+        <li data-gun="4"><b>Perşembe</b><span>09:00-21:00</span></li>
+        <li data-gun="5"><b>Cuma</b><span>09:00-21:00</span></li>
+        <li data-gun="6"><b>Cumartesi</b><span>09:00-18:00</span></li>
+        <li data-gun="0" class="kapali"><b>Pazar</b><span>Kapalı</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="tedaviler" id="tedaviler">
+  <div class="kap">
+    <div class="bas">
+      <h2>Tedavilerimiz</h2>
+      <p>İmplanttan gülüş tasarımına kadar 15 tedaviyi aynı klinikte yapıyoruz. Randevunuzu akşam saatlerine de alabilirsiniz.</p>
+    </div>
+    <div class="izgara">
+      <a class="ted" href="#iletisim"><b>Cerrahi</b><h3>Ağrısız implant</h3><p>Tomografi destekli planlama ve ileri anestezi teknikleriyle.</p></a>
+      <a class="ted" href="#iletisim"><b>Estetik</b><h3>Gülüş tasarımı</h3><p>Zirkonyum, E-max ve lamine ile kişiye özel dijital tasarım.</p></a>
+      <a class="ted" href="#iletisim"><b>Estetik</b><h3>Diş beyazlatma</h3><p>Profesyonel beyazlatma ile daha açık renkli dişler.</p></a>
+      <a class="ted" href="#iletisim"><b>Ortodonti</b><h3>Şeffaf plak ve braket</h3><p>Çapraşık dişler için şeffaf plak ya da estetik braket.</p></a>
+      <a class="ted" href="#iletisim"><b>Koruyucu</b><h3>Kanal tedavisi</h3><p>Endodonti ile doğal dişinizi kurtarmak.</p></a>
+      <a class="ted" href="#iletisim"><b>Koruyucu</b><h3>Diş eti tedavisi</h3><p>Diş eti kanaması ve çekilmeleri için periodontoloji.</p></a>
+      <a class="ted" href="#iletisim"><b>Koruyucu</b><h3>Diş taşı temizliği</h3><p>Detartraj ile fırçanın ulaşamadığı taşların temizlenmesi.</p></a>
+      <a class="ted" href="#iletisim"><b>Protez</b><h3>Hareketli protez</h3><p>Tam, kancalı ve çıtçıtlı protezler.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="hekimler">
+  <div class="kap">
+    <div class="bas">
+      <h2>Hekimlerimiz</h2>
+      <p>Kliniğimizde iki diş hekimi çalışıyor.</p>
+    </div>
+    <div class="hekim-izgara">
+      <div class="hekim"><img src="../assets/busra.jpg" alt="Dt. Büşra Nurman Alkan"><div><h3>Dt. Büşra Nurman Alkan</h3><span class="unvan">Estetik diş hekimliği, gülüş tasarımı</span><p>2019'da Abant İzzet Baysal Üniversitesi Diş Hekimliği Fakültesi'nden mezun oldu. Estetik diş hekimliği, zirkonyum ve lamina, kanal tedavisi ve ağız cerrahisi alanlarında çalışıyor.</p></div></div>
+      <div class="hekim"><img src="../assets/asli.jpg" alt="Dt. Aslı Meltem Özkan"><div><h3>Dt. Aslı Meltem Özkan</h3><span class="unvan">Diş hekimi</span><p>Dişart'ın hekim kadrosunda, hastalarımızın muayene ve tedavileriyle ilgileniyor.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="kap">
+    <div class="bant">
+      <div>
+        <h2>Bu akşam için yer var mı, bize sorun</h2>
+        <p>WhatsApp'tan yazın ya da arayın, size uygun saati birlikte bulalım.</p>
+      </div>
+      <div class="dugmeler">
+        <a class="btn btn-g" href="https://wa.me/905551694134?text=Merhaba%2C%20bu%20ak%C5%9Fam%20i%C3%A7in%20randevu%20var%20m%C4%B1%3F" target="_blank" rel="noopener">WhatsApp'tan sor</a>
+        <a class="btn btn-g" style="background:transparent;border:1.5px solid var(--gece);color:var(--gece)" href="tel:+902167714134">Ara</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim" style="padding-top:0">
+  <div class="kap">
+    <div>
+      <h2>Bize ulaşın</h2>
+      <ul class="bilgi">
+        <li><b>Adres</b><span>Esentepe Mah. İnönü Cad. No:149 A, Kartal / İstanbul</span></li>
+        <li><b>Telefon</b><a href="tel:+902167714134">0216 771 41 34</a></li>
+        <li><b>WhatsApp</b><a href="https://wa.me/905551694134" target="_blank" rel="noopener">0555 169 41 34</a></li>
+        <li><b>E-posta</b><a href="mailto:iletisim@disart.com.tr">iletisim@disart.com.tr</a></li>
+      </ul>
+      <a class="btn btn-g" href="https://wa.me/905551694134?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">WhatsApp'tan randevu al</a>
+    </div>
+    <div class="harita"><iframe title="Dişart harita" loading="lazy" src="https://maps.google.com/maps?q=Di%C5%9Fart%20A%C4%9F%C4%B1z%20ve%20Di%C5%9F%20Sa%C4%9Fl%C4%B1%C4%9F%C4%B1%20Poliklini%C4%9Fi%2C%20Esentepe%2C%20Kartal&amp;z=16&amp;output=embed"></iframe></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Özel Dişart Ağız ve Diş Sağlığı Polikliniği, Kartal</span>
+    <span>Pzt-Cuma 09:00-21:00 · Cmt 09:00-18:00</span>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905551694134?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(13,50,49,.92);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+<script>
+(function(){
+  var simdi=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Istanbul'}));
+  var gun=simdi.getDay(),dk=simdi.getHours()*60+simdi.getMinutes();
+  var kapanis=gun===0?0:(gun===6?18*60:21*60),acilis=9*60;
+  var bar=document.getElementById('durum'),y=document.getElementById('durum-yazi');
+  if(gun!==0&&dk>=acilis&&dk<kapanis){
+    y.textContent='Şu an açığız · bugün '+(gun===6?'18:00':'21:00')+"'e kadar";
+  }else{
+    bar.classList.add('kapali');
+    var yarin=(gun+1)%7;
+    y.textContent=(gun!==0&&dk<acilis)?'Şu an kapalıyız · bugün 09:00\'da açıyoruz':(yarin===0?'Şu an kapalıyız · pazartesi 09:00\'da açıyoruz':'Şu an kapalıyız · yarın 09:00\'da açıyoruz');
+  }
+  var li=document.querySelector('#tablo li[data-gun="'+gun+'"]');if(li)li.classList.add('bugun');
+})();
+</script>
+</body>
+</html>
