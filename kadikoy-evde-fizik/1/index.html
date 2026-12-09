@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kadıköy Evde Fizik Tedavi · Fizyoterapistiniz evinize gelsin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--cam:#1f5a43;--koyu:#123628;--acik:#eef5f0;--yaprak:#3f8a62;--yazi:#1b2a23;--ikincil:#3d4d45;--cizgi:#d6e4da;--sari:#f2c14e}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--yazi);background:#fff;line-height:1.62;font-size:18px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{width:min(1180px,100% - 48px);margin:0 auto}
+h1,h2,h3{font-family:'Lexend',sans-serif;line-height:1.15;color:var(--koyu);letter-spacing:-.015em}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:12px;font-weight:700;text-decoration:none;font-size:1.02rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:var(--cam);color:#fff}
+.btn-w{background:#25d366;color:#fff}
+.btn-c{background:#fff;color:var(--cam);border:1.5px solid var(--cizgi)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+a:focus-visible,button:focus-visible{outline:3px solid var(--yaprak);outline-offset:3px}
+
+header{border-bottom:1px solid var(--cizgi);background:#fff;position:sticky;top:0;z-index:20}
+header .kap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.logo{text-decoration:none;font-family:'Lexend',sans-serif;line-height:1.1}
+.logo b{display:block;color:var(--cam);font-size:1.25rem;font-weight:700}
+.logo span{color:var(--ikincil);font-size:.88rem;font-weight:500}
+nav{display:flex;gap:28px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--cam)}
+
+.hero{padding:60px 0 80px;background:linear-gradient(180deg,var(--acik),#fff)}
+.hero .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:700}
+.hero p{font-size:1.2rem;color:var(--ikincil);margin:22px 0 30px;max-width:520px}
+.hero .dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:4/4.2;object-fit:cover;border-radius:26px}
+.hero-foto .puan{position:absolute;left:-24px;bottom:30px;background:#fff;border-radius:18px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(18,54,40,.5);display:flex;gap:14px;align-items:center}
+.hero-foto .puan b{font-family:'Lexend',sans-serif;font-size:2rem;color:var(--koyu)}
+.hero-foto .puan span{font-size:.95rem;color:var(--ikincil);line-height:1.3}
+.yildiz{color:#e0a526;letter-spacing:2px}
+
+section{padding:90px 0}
+.baslik{max-width:680px;margin-bottom:46px}
+.baslik p{color:var(--ikincil);margin-top:14px;font-size:1.1rem}
+
+.hikaye{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.kart{border:1px solid var(--cizgi);border-radius:24px;overflow:hidden;display:grid;grid-template-columns:.9fr 1.1fr}
+.kart img{width:100%;height:100%;object-fit:cover;min-height:280px}
+.kart .ic{padding:26px}
+.kart .durum{font-weight:700;color:var(--yaprak);font-size:.95rem}
+.kart .once,.kart .sonra{display:flex;gap:10px;margin-top:14px;align-items:flex-start}
+.kart .once i,.kart .sonra i{flex:none;font-style:normal;font-size:.8rem;font-weight:700;border-radius:20px;padding:3px 10px;margin-top:3px}
+.kart .once i{background:#f1ece4;color:#6b5a3c}
+.kart .sonra i{background:var(--acik);color:var(--cam)}
+.kart .sonra p{font-weight:600;color:var(--koyu)}
+.kart small{display:block;margin-top:16px;color:var(--ikincil);font-size:.92rem}
+
+.fizyo{background:var(--koyu);color:#dce9e1}
+.fizyo .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.fizyo h2{color:#fff}
+.fizyo p{margin-top:16px;color:#c9dbd0;font-size:1.08rem}
+.fizyo img{width:100%;aspect-ratio:4/3.4;object-fit:cover;border-radius:26px}
+.fizyo blockquote{margin-top:26px;border-left:4px solid var(--sari);padding:4px 0 4px 20px;font-size:1.15rem;color:#fff}
+.fizyo blockquote span{display:block;margin-top:8px;font-size:.95rem;color:#b9cfc2}
+
+.adimlar{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:a}
+.adim{background:var(--acik);border-radius:22px;padding:28px}
+.adim::before{counter-increment:a;content:counter(a);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--cam);color:#fff;font-family:'Lexend',sans-serif;font-weight:700;margin-bottom:18px}
+.adim h3{font-size:1.25rem;margin-bottom:8px}
+.adim p{color:var(--ikincil)}
+
+.iletisim{background:var(--acik)}
+.iletisim .kap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.iletisim img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:26px}
+.iletisim table{border-collapse:collapse;width:100%;margin:24px 0 28px;background:#fff;border-radius:16px;overflow:hidden}
+.iletisim td{padding:14px 18px;border-bottom:1px solid var(--cizgi)}
+.iletisim td:last-child{text-align:right;font-weight:700}
+.iletisim .dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+
+footer{background:var(--koyu);color:#c9dbd0;padding:34px 0 96px;font-size:.95rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  nav{display:none}
+  .hero .kap,.fizyo .kap,.iletisim .kap{grid-template-columns:1fr;gap:36px}
+  .hero-foto .puan{left:16px}
+  .hikaye{grid-template-columns:1fr}
+  .adimlar{grid-template-columns:1fr}
+  section{padding:70px 0}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .kap{width:calc(100% - 36px)}
+  header .btn{padding:11px 14px;font-size:.92rem}
+  .logo b{font-size:1.05rem}
+  .hero{padding:36px 0 56px}
+  .hero h1{font-size:2.4rem}
+  .kart{grid-template-columns:1fr}
+  .kart img{min-height:0;aspect-ratio:16/10}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Kadıköy Evde Fizik Tedavi ana sayfa"><b>Kadıköy Evde Fizik Tedavi</b><span>Evinizde fizyoterapi</span></a>
+    <nav>
+      <a href="#hikayeler">İyileşme hikâyeleri</a>
+      <a href="#fizyoterapist">Fizyoterapistimiz</a>
+      <a href="#nasil">Nasıl çalışıyoruz</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-y" href="tel:+905456157473">Hemen arayın</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="kap">
+    <div>
+      <h1>Fizyoterapistiniz evinize gelsin</h1>
+      <p>Felç, ameliyat ya da kırık sonrası hastanıza kendi evinde fizik tedavi uyguluyoruz. Yolculuk yok, bekleme salonu yok. Tedavi, hastanızın her gün yürüdüğü koridorda başlıyor.</p>
+      <div class="dugmeler">
+        <a class="btn btn-w" href="https://wa.me/905456157473?text=Merhaba%2C%20evde%20fizik%20tedavi%20hakk%C4%B1nda%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp’tan yazın</a>
+        <a class="btn btn-c" href="#hikayeler">İyileşme hikâyeleri</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/hero-diz.jpg" alt="Fizyoterapistin elleri, evde koltukta oturan yaşlı bir hastanın dizini egzersizde destekliyor">
+      <div class="puan"><b>5,0</b><span><span class="yildiz">★★★★★</span><br>Google’da 51 yorum</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="hikayeler">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Hastalarımızın yakınları anlatıyor</h2>
+      <p>Aşağıdakiler, Google’da bize yorum bırakan ailelerin kendi sözleriyle anlattığı iyileşmeler.</p>
+    </div>
+    <div class="hikaye">
+      <article class="kart">
+        <img src="../assets/baston.jpg" alt="Bastonla evin koridorunda yürüyen birinin ayakları ve bastonu">
+        <div class="ic">
+          <div class="durum">Beyin kanaması sonrası felç</div>
+          <div class="once"><i>Önce</i><p>Desteksiz oturamıyordu.</p></div>
+          <div class="sonra"><i>Şimdi</i><p>Bastonuyla yürüyebiliyor.</p></div>
+          <small>Emine A., Google yorumu</small>
+        </div>
+      </article>
+      <article class="kart">
+        <img src="../assets/yurutec.jpg" alt="Salonda duran bir yürüteç ve onu tutan eller">
+        <div class="ic">
+          <div class="durum">Femur kırığı ameliyatı sonrası</div>
+          <div class="once"><i>Önce</i><p>Yataktan kendi başına çıkamıyordu.</p></div>
+          <div class="sonra"><i>Şimdi</i><p>İlk seanstan sonraki gün ayağa kalktı, 2 haftada yürüteci bıraktı.</p></div>
+          <small>Google yorumu</small>
+        </div>
+      </article>
+      <article class="kart">
+        <img src="../assets/merdiven.jpg" alt="Merdiven tırabzanını tutan el ve basamağa basan ayak">
+        <div class="ic">
+          <div class="durum">Diz protezi ameliyatı sonrası</div>
+          <div class="once"><i>Önce</i><p>Ayağa kalkmaya bile korkuyordu.</p></div>
+          <div class="sonra"><i>Şimdi</i><p>Birkaç seans sonra merdiven inip çıkabiliyor.</p></div>
+          <small>Taliha, Google yorumu</small>
+        </div>
+      </article>
+      <article class="kart">
+        <img src="../assets/omuz.jpg" alt="Fizyoterapistin eli, egzersiz bandıyla kolunu kaldıran birinin omzunu destekliyor">
+        <div class="ic">
+          <div class="durum">Donuk omuz</div>
+          <div class="once"><i>Önce</i><p>Omzundaki ağrı yüzünden çoğu şeyi yapamıyordu.</p></div>
+          <div class="sonra"><i>Şimdi</i><p>Yapamadığı çoğu şeyi yeniden yapıyor, normal hayatına döndü.</p></div>
+          <small>Gamze D., Google yorumu</small>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="fizyo" id="fizyoterapist">
+  <div class="kap">
+    <div>
+      <h2>Ferhat Gürses ve ekibimiz</h2>
+      <p>Yorumlarda en çok adı geçen fizyoterapistimiz Ferhat Gürses. Tecrübesinin yanında hastasına moral vermesi, onu motive etmesi ve aileyle sürekli iletişimde kalması en sık teşekkür edilen yanı.</p>
+      <p>Her hasta için önce tanışma seansı yapıyor, ardından tedaviyi hastanın evine, temposuna ve doktorunun önerilerine göre planlıyoruz.</p>
+      <blockquote>“Gerek verdiği moral ile gerekse tecrübesi ile zor zamanlarımızın geçmesine büyük katkısı oldu.”<span>Google yorumu</span></blockquote>
+    </div>
+    <img src="../assets/kapi.jpg" alt="Fizyoterapistin tedavi çantasıyla bir evin kapısında beklediği an, yalnızca el ve çanta görünüyor">
+  </div>
+</section>
+
+<section id="nasil">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Nasıl çalışıyoruz?</h2>
+    </div>
+    <div class="adimlar">
+      <div class="adim"><h3>Arayın ya da yazın</h3><p>Hastanızın durumunu ve doktorunun önerisini dinliyoruz. Hafta içi ve cumartesi gece yarısına kadar ulaşabilirsiniz.</p></div>
+      <div class="adim"><h3>Tanışma seansı</h3><p>Fizyoterapistimiz evinize geliyor, hastanızı değerlendiriyor ve neler yapabileceğini birlikte görüyoruz.</p></div>
+      <div class="adim"><h3>Evde tedavi</h3><p>Seanslar evinizde devam ediyor. Gelişmeyi sizinle ve gerekirse doktorunuzla paylaşıyoruz.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <div>
+      <h2>Bize ulaşın</h2>
+      <table>
+        <tr><td>Pazartesi-cumartesi</td><td>09:00-00:00</td></tr>
+        <tr><td>Pazar</td><td>Kapalı</td></tr>
+        <tr><td>Telefon</td><td><a href="tel:+905456157473">0545 615 74 73</a></td></tr>
+        <tr><td>Ofis</td><td>Fikirtepe, Kadıköy</td></tr>
+      </table>
+      <div class="dugmeler">
+        <a class="btn btn-w" href="https://wa.me/905456157473?text=Merhaba%2C%20evde%20fizik%20tedavi%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp’tan yazın</a>
+        <a class="btn btn-c" href="tel:+905456157473">0545 615 74 73</a>
+      </div>
+    </div>
+    <img src="../assets/el-ele.jpg" alt="Yaşlı bir annenin elini tutan yetişkin evladının eli">
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Kadıköy Evde Fizik Tedavi</span>
+    <span>Şua Elite Concept Sitesi, Fikirtepe Mah. Rüzgar Sok. A2 Blok, Kadıköy</span>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905456157473?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(18,54,40,.92);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
