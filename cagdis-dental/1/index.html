@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Çağdiş Ağız ve Diş Sağlığı · Maltepe ve Ümraniye'de kanal tedavisi ve diş estetiği</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--lacivert:#1f3a56;--koyu:#13263a;--gumus:#b7c0c8;--acik:#eef3f7;--cizgi:#d9e2ea;--yazi:#1c2a38;--soluk:#3e4f60;--turkuaz:#2f9ea3}
+html{scroll-behavior:smooth}
+body{font-family:'Onest',system-ui,sans-serif;color:var(--yazi);background:#fff;line-height:1.6;font-size:17px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{width:min(1180px,100% - 48px);margin:0 auto}
+h1,h2,h3{line-height:1.15;letter-spacing:-.02em;color:var(--koyu)}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem);font-weight:700}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:12px;font-weight:600;text-decoration:none;font-size:1rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-l{background:var(--lacivert);color:#fff}
+.btn-c{background:#fff;color:var(--lacivert);border:1.5px solid var(--cizgi)}
+.btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--turkuaz);outline-offset:3px}
+
+.ust-bant{background:var(--koyu);color:#dbe5ee;font-size:.9rem}
+.ust-bant .kap{display:flex;justify-content:space-between;gap:16px;padding:9px 0;flex-wrap:wrap}
+.ust-bant a{text-decoration:none;color:#fff;font-weight:600}
+header{background:#fff;border-bottom:1px solid var(--cizgi);position:sticky;top:0;z-index:20}
+header .kap{display:flex;align-items:center;justify-content:space-between;padding:14px 0;gap:20px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:42px;height:42px}
+.logo b{font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.35rem;letter-spacing:.12em;color:var(--lacivert)}
+.logo small{display:block;font-size:.72rem;color:var(--soluk);letter-spacing:.02em;font-weight:500;margin-top:-2px}
+nav{display:flex;gap:28px;font-weight:500}
+nav a{text-decoration:none;color:var(--yazi)}
+nav a:hover{color:var(--lacivert)}
+
+.hero{background:var(--acik);padding:64px 0 72px}
+.hero .kap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.etiket{display:inline-block;background:#fff;color:var(--lacivert);font-weight:600;font-size:.9rem;padding:7px 14px;border-radius:30px;border:1px solid var(--cizgi)}
+.hero h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:800;margin:18px 0 20px}
+.hero p{font-size:1.15rem;color:var(--soluk);max-width:540px}
+.hero .dugmeler{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.puanlar{display:flex;gap:28px;margin-top:34px;flex-wrap:wrap}
+.puanlar div b{display:block;font-size:1.6rem;color:var(--koyu)}
+.puanlar div span{font-size:.92rem;color:var(--soluk)}
+.hero-foto{position:relative}
+.hero-foto img{border-radius:24px;aspect-ratio:4/4.4;object-fit:cover;object-position:60% 30%;width:100%}
+.hero-foto .kart{position:absolute;left:-28px;bottom:28px;background:#fff;border-radius:16px;padding:16px 20px;box-shadow:0 20px 40px -20px rgba(19,38,58,.45);max-width:270px}
+.hero-foto .kart b{display:block;color:var(--koyu)}
+.hero-foto .kart span{font-size:.92rem;color:var(--soluk)}
+
+section{padding:90px 0}
+.baslik{max-width:680px;margin-bottom:44px}
+.baslik p{color:var(--soluk);margin-top:14px;font-size:1.08rem}
+
+.korku .kap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.korku img{border-radius:22px;aspect-ratio:4/3.4;object-fit:cover;width:100%}
+.korku .alinti{margin-top:22px;background:var(--acik);border-radius:18px;padding:22px 24px}
+.korku .alinti p{font-size:1.05rem;color:var(--yazi)}
+.korku .alinti span{display:block;margin-top:8px;font-size:.9rem;color:var(--soluk);font-weight:600}
+details{border-bottom:1px solid var(--cizgi)}
+details:first-of-type{border-top:1px solid var(--cizgi)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;font-weight:700;font-size:1.15rem;color:var(--koyu)}
+summary::-webkit-details-marker{display:none}
+summary i{flex:none;width:34px;height:34px;border-radius:50%;background:var(--acik);display:grid;place-items:center;font-style:normal;color:var(--lacivert);font-size:1.3rem;transition:transform .25s}
+details[open] summary i{transform:rotate(45deg)}
+details p{padding:0 50px 22px 0;color:var(--soluk)}
+
+.cihaz{background:var(--koyu);color:#dfe8f0}
+.cihaz h2{color:#fff}
+.cihaz .baslik p{color:#c6d3df}
+.cihaz .duzen{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.cihaz img{border-radius:22px;aspect-ratio:1/1;object-fit:cover;width:100%}
+.cihaz ul{list-style:none;display:grid;gap:14px}
+.cihaz li{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:18px 20px}
+.cihaz li b{display:block;color:#fff;font-size:1.08rem;margin-bottom:4px}
+.cihaz li span{color:#c6d3df;font-size:.98rem}
+
+.hekim .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hekim img{border-radius:22px;aspect-ratio:4/3.2;object-fit:cover;width:100%}
+.hekim h2 small{display:block;font-size:1rem;color:var(--turkuaz);font-weight:600;letter-spacing:0;margin-bottom:8px}
+.hekim p{color:var(--soluk);margin-top:16px}
+.hekim .egitim{margin-top:24px;display:grid;gap:10px}
+.hekim .egitim div{display:flex;gap:12px;align-items:flex-start;background:var(--acik);border-radius:14px;padding:14px 16px}
+.hekim .egitim svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--lacivert);stroke-width:2;margin-top:2px}
+
+.tedaviler{background:var(--acik)}
+.gruplar{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.grup{background:#fff;border-radius:20px;padding:26px 24px;border:1px solid var(--cizgi)}
+.grup h3{font-size:1.2rem;margin-bottom:6px}
+.grup p{font-size:.95rem;color:var(--soluk);margin-bottom:16px}
+.grup ul{list-style:none;display:grid;gap:8px}
+.grup li{display:flex;gap:10px;align-items:center;font-weight:500}
+.grup li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--turkuaz);flex:none}
+
+.yorumlar .kap>div{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.yorum{border:1px solid var(--cizgi);border-radius:20px;padding:26px}
+.yorum .yildiz{color:#e0a526;letter-spacing:2px}
+.yorum p{margin:12px 0 16px;color:var(--yazi)}
+.yorum span{font-weight:600;color:var(--soluk);font-size:.95rem}
+
+.subeler{background:var(--acik)}
+.sube-izgara{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.sube{background:#fff;border-radius:22px;overflow:hidden;border:1px solid var(--cizgi);display:flex;flex-direction:column}
+.sube .ic{padding:28px}
+.sube h3{font-size:1.45rem}
+.sube .puan{font-size:.95rem;color:var(--soluk);margin-top:4px}
+.sube dl{display:grid;grid-template-columns:auto 1fr;gap:8px 18px;margin:20px 0 24px}
+.sube dt{color:var(--soluk);font-size:.95rem}
+.sube dd{font-weight:600}
+.sube dd a{text-decoration:none}
+.sube iframe{width:100%;height:240px;border:0;margin-top:auto;display:block}
+
+footer{background:var(--koyu);color:#c6d3df;padding:34px 0 90px;font-size:.95rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:#fff}
+
+@media (max-width:980px){
+  nav{display:none}
+  .hero .kap,.korku .kap,.cihaz .duzen,.hekim .kap{grid-template-columns:1fr;gap:36px}
+  .hero-foto .kart{left:16px}
+  .gruplar{grid-template-columns:1fr 1fr}
+  .yorumlar .kap>div{grid-template-columns:1fr}
+  .sube-izgara{grid-template-columns:1fr}
+  section{padding:70px 0}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .kap{width:calc(100% - 36px)}
+  .ust-bant .kap{justify-content:center;font-size:.85rem}
+  .ust-bant .kap span:first-child{display:none}
+  header .btn{padding:11px 14px;font-size:.92rem}
+  .logo small{display:none}
+  .hero{padding:40px 0 56px}
+  .hero h1{font-size:2.35rem}
+  .gruplar{grid-template-columns:1fr}
+  details p{padding-right:0}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="ust-bant">
+  <div class="kap">
+    <span>Pazartesi-cumartesi açığız</span>
+    <span>Maltepe <a href="tel:+905447336686">0544 733 66 86</a> · Ümraniye <a href="tel:+905333257856">0533 325 78 56</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Çağdiş ana sayfa">
+      <svg viewBox="0 0 120 120" aria-hidden="true"><path d="M62 30C52 14 28 12 20 26c-8 15 0 38 10 56 7 12 14 22 22 32-4-14-14-30-20-46-6-16-8-30-2-38 6-8 20-6 28 4z" fill="#263b52"/><path d="M58 33c8-14 26-22 38-18 12 4 14 18 8 34-6 18-24 42-52 65 12-22 18-40 16-54-1-12-4-20-10-27z" fill="#b7c0c8"/></svg>
+      <div><b>ÇAĞDİŞ</b><small>Ağız ve Diş Sağlığı Polikliniği</small></div>
+    </a>
+    <nav>
+      <a href="#kanal">Kanal tedavisi</a>
+      <a href="#hekim">Hekimimiz</a>
+      <a href="#tedaviler">Tedaviler</a>
+      <a href="#subeler">Şubeler</a>
+    </nav>
+    <a class="btn btn-l" href="https://wa.me/905447336686?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Randevu al</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="kap">
+    <div>
+      <span class="etiket">Endodonti ve diş estetiği · Maltepe ve Ümraniye</span>
+      <h1>Kanal tedavisi düşündüğünüz kadar zor değil</h1>
+      <p>Dişinizi çektirmeden kurtarmanın yolu çoğu zaman kanal tedavisidir. Endodonti uzmanı Dt. Duygu Günal tedaviyi size adım adım anlatarak, rahat hissetmenizi önemseyerek yapıyor.</p>
+      <div class="dugmeler">
+        <a class="btn btn-l" href="https://wa.me/905447336686?text=Merhaba%2C%20kanal%20tedavisi%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Muayene randevusu al<svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-c" href="#kanal">Aklınızdaki sorular</a>
+      </div>
+      <div class="puanlar">
+        <div><b>4,8</b><span>Maltepe, Google</span></div>
+        <div><b>4,8</b><span>Ümraniye, Google</span></div>
+        <div><b>13+ yıl</b><span>Uzman hekim deneyimi</span></div>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/duygu.jpg" alt="Dt. Duygu Günal, Çağdiş kliniğinin tedavi odasında">
+      <div class="kart"><b>Dt. Duygu Günal</b><span>Endodonti uzmanı, kompozit bonding ve gülüş tasarımı</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="korku" id="kanal">
+  <div class="kap">
+    <div>
+      <img src="../assets/endo.jpg" alt="Eldivenli eller, kanal tedavisinde kullanılan ince aletleri hazırlıyor">
+      <div class="alinti">
+        <p>“Diş hekimlerine olan korkumu kısa sürede halletti, diş taşı temizliği ve kanal tedavisini son derece acısız ve rahat bir şekilde gerçekleştirdi.”</p>
+        <span>Bekircan Ç., Google yorumu</span>
+      </div>
+    </div>
+    <div>
+      <div class="baslik">
+        <h2>Kanal tedavisinden önce en çok sorulanlar</h2>
+        <p>Çekindiğiniz şeyi muayeneden önce konuşalım. Tedavinin her adımını koltuğa oturmadan anlatıyoruz.</p>
+      </div>
+      <details open>
+        <summary>Kanal tedavisi neden gerekir?<i>+</i></summary>
+        <p>Dişin içindeki sinir ve damar dokusu iltihaplandığında ya da zarar gördüğünde, bu doku temizlenir ve kanallar doldurulur. Böylece dişinizi çektirmeden ağzınızda tutabilirsiniz.</p>
+      </details>
+      <details>
+        <summary>Acır mı?<i>+</i></summary>
+        <p>Tedavi diş uyuşturulduktan sonra başlar. Hastalarımızın yorumlarında en sık geçen sözcükler “acısız”, “eli hafif” ve “rahat”. Kendinizi nasıl hissettiğinizi tedavi boyunca sık sık soruyoruz.</p>
+      </details>
+      <details>
+        <summary>Kaç seans sürer?<i>+</i></summary>
+        <p>Dişin durumuna ve kanal sayısına göre değişir. Muayene ve röntgenden sonra kaç seans gerektiğini size net olarak söylüyoruz.</p>
+      </details>
+      <details>
+        <summary>Hangi cihazlarla çalışıyorsunuz?<i>+</i></summary>
+        <p>Apeks bulucu, endomotor, periapikal ve panoramik röntgen ile ağız içi kamera kullanıyoruz. Aşağıda her birinin ne işe yaradığını anlattık.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="cihaz">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Kanalın her milimetresini görerek çalışıyoruz</h2>
+      <p>Kanal tedavisinin başarısı, kökün ucuna kadar doğru ölçmeye bağlı. Kliniğimizdeki cihazlar bu ölçümü tahmine bırakmıyor.</p>
+    </div>
+    <div class="duzen">
+      <img src="../assets/unite.jpg" alt="Çağdiş kliniğinde tedavi ünitesi ve röntgen görüntüsünün açık olduğu ekran">
+      <ul>
+        <li><b>Apeks bulucu</b><span>Kök kanalının nerede bittiğini elektronik olarak ölçer.</span></li>
+        <li><b>Endomotor</b><span>Kanalları kontrollü hız ve kuvvetle temizler, şekillendirir.</span></li>
+        <li><b>Periapikal ve panoramik röntgen</b><span>Tek dişi yakından, tüm ağzı tek görüntüde gösterir.</span></li>
+        <li><b>Ağız içi kamera</b><span>Ekranda gördüğümüzü size de gösterir, tedaviyi birlikte konuşuruz.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="hekim" id="hekim">
+  <div class="kap">
+    <img src="../assets/oda-genis.jpg" alt="Çağdiş kliniğinin aydınlık tedavi odası">
+    <div>
+      <h2><small>Hekimimiz</small>Dt. Duygu Günal</h2>
+      <p>13 yılı aşkın deneyime sahip olan Duygu Hanım, endodonti, yani kanal tedavisi alanında uzmandır. Kompozit bonding, gülüş tasarımı ve estetik dolgularla da çalışıyor. Her hastanın ihtiyacını dinleyerek, işlevi ve görünümü birlikte gözeten tedaviler planlıyor.</p>
+      <div class="egitim">
+        <div><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11v5c0 1 2.5 3 5 3s5-2 5-3v-5"/></svg><span>Karadeniz Teknik Üniversitesi, Diş Hekimliği Fakültesi</span></div>
+        <div><svg viewBox="0 0 24 24"><path d="M3 9l9-5 9 5-9 5-9-5z"/><path d="M7 11v5c0 1 2.5 3 5 3s5-2 5-3v-5"/></svg><span>Sivas Cumhuriyet Üniversitesi, endodonti uzmanlığı</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="tedaviler" id="tedaviler">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Ne için geliyorsunuz?</h2>
+      <p>Tedavilerimizi ihtiyacınıza göre dört başlıkta topladık.</p>
+    </div>
+    <div class="gruplar">
+      <div class="grup"><h3>Dişi kurtarmak</h3><p>Ağrıyan ya da iltihaplanan diş için.</p><ul><li>Kanal tedavisi</li><li>Kompozit bonding</li></ul></div>
+      <div class="grup"><h3>Gülüş estetiği</h3><p>Rengi, şekli ya da dizilişi için.</p><ul><li>Gülüş tasarımı</li><li>Lamine kaplama</li><li>E-max kaplama</li><li>Zirkonyum kron</li><li>Diş beyazlatma</li></ul></div>
+      <div class="grup"><h3>Eksik dişler</h3><p>Tek dişten tüm çeneye kadar.</p><ul><li>İmplant</li><li>All-on-4</li><li>All-on-6</li></ul></div>
+      <div class="grup"><h3>Teşhis</h3><p>Tedaviden önce doğru görüntü.</p><ul><li>Panoramik röntgen</li><li>Periapikal röntgen</li><li>Ağız içi kamera</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="yorumlar">
+  <div class="kap">
+    <div class="baslik" style="grid-column:1/-1">
+      <h2>Hastalarımız anlatıyor</h2>
+    </div>
+    <div>
+      <div class="yorum"><div class="yildiz">★★★★★</div><p>“Dr. Duygu Günal’ın ismini sosyal medyadan ve Google üzerinden buldum, kendisinde kanal tedavisi yaptırdım. Eli çok hafif, çok temiz klinik, herkese tavsiye ederim.”</p><span>Barış S.</span></div>
+      <div class="yorum"><div class="yildiz">★★★★★</div><p>“Birkaç kötü deneyim yaşadıktan sonra gittim. Çok temiz, çok rahat bir yer. Doktorlar ve çalışanlar çok ilgili ve güler yüzlü.”</p><span>Pınar D.</span></div>
+      <div class="yorum"><div class="yildiz">★★★★★</div><p>“İçeriye girdiğiniz andan itibaren profesyonelliği hissettiğiniz bir yer. Dr. Duygu Hanım’a çok teşekkür ederim, çok ilgiliydi.”</p><span>Özgür Ü.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="subeler" id="subeler">
+  <div class="kap">
+    <div class="baslik">
+      <h2>İki şubemiz var, size yakın olanı seçin</h2>
+    </div>
+    <div class="sube-izgara">
+      <div class="sube">
+        <div class="ic">
+          <h3>Maltepe</h3>
+          <div class="puan">Google’da 4,8</div>
+          <dl>
+            <dt>Adres</dt><dd>Zümrütevler Mah. Hanımeli Cad. No:16B, Maltepe</dd>
+            <dt>Saatler</dt><dd>Pazartesi-cumartesi 10:00-20:00</dd>
+            <dt>Telefon</dt><dd><a href="tel:+905447336686">0544 733 66 86</a></dd>
+          </dl>
+          <a class="btn btn-l" href="https://wa.me/905447336686?text=Merhaba%2C%20Maltepe%20%C5%9Fubesi%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Maltepe’ye yazın</a>
+        </div>
+        <iframe title="Çağdiş Maltepe haritası" loading="lazy" src="https://maps.google.com/maps?q=%C3%96zel%20%C3%87a%C4%9Fdi%C5%9F%20A%C4%9F%C4%B1z%20ve%20Di%C5%9F%20Sa%C4%9Fl%C4%B1%C4%9F%C4%B1%20Poliklini%C4%9Fi%20Maltepe&amp;z=16&amp;output=embed"></iframe>
+      </div>
+      <div class="sube">
+        <div class="ic">
+          <h3>Ümraniye</h3>
+          <div class="puan">Google’da 4,8</div>
+          <dl>
+            <dt>Adres</dt><dd>Tatlısu Mah. Şenol Güneş Blv. No:12 D:14A, Ümraniye</dd>
+            <dt>Saatler</dt><dd>Pazartesi-cumartesi 09:00-19:00</dd>
+            <dt>Telefon</dt><dd><a href="tel:+905333257856">0533 325 78 56</a></dd>
+          </dl>
+          <a class="btn btn-l" href="https://wa.me/905333257856?text=Merhaba%2C%20%C3%9Cmraniye%20%C5%9Fubesi%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener">Ümraniye’ye yazın</a>
+        </div>
+        <iframe title="Çağdiş Ümraniye haritası" loading="lazy" src="https://maps.google.com/maps?q=%C3%87a%C4%9Fdi%C5%9F%20Dental%20Tatl%C4%B1su%20%C3%9Cmraniye&amp;z=16&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Özel Çağdiş Ağız ve Diş Sağlığı Polikliniği</span>
+    <span>info@cagdisdental.com</span>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905447336686?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(19,38,58,.92);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
