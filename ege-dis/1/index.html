@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ege Dental Studio · Ataşehir çocuk diş hekimi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Montserrat:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tur:#51c3c4;--derin:#0d6466;--gece:#0b3f41;--sis:#e9f7f7;--yazi:#16302f;--ikincil:#3b5553;--cizgi:#cfe7e7;--gri:#939598;--sari:#ffd166}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--yazi);background:#fff;line-height:1.62;font-size:18px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{width:min(1180px,100% - 48px);margin:0 auto}
+h1,h2,h3{font-family:'Fredoka',sans-serif;line-height:1.12;color:var(--gece);font-weight:600}
+h2{font-size:clamp(2rem,3.6vw,2.8rem)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.02rem;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn-y{background:var(--derin);color:#fff}
+.btn-w{background:#25d366;color:#08331a}
+.btn-c{background:#fff;color:var(--derin);border:2px solid var(--cizgi)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+a:focus-visible,button:focus-visible{outline:3px solid var(--derin);outline-offset:3px}
+
+header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--cizgi)}
+header .kap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:12px 0}
+.logo{display:flex;align-items:center;text-decoration:none}
+.logo svg{height:46px;width:auto}
+nav{display:flex;gap:28px;font-weight:700}
+nav a{text-decoration:none}
+nav a:hover{color:var(--derin)}
+
+.hero{background:var(--sis);padding:56px 0 0;overflow:hidden}
+.hero .kap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero .metin{padding-bottom:72px}
+.hero h1{font-size:clamp(2.6rem,5.2vw,4.3rem)}
+.hero p{font-size:1.2rem;color:var(--ikincil);margin:22px 0 30px;max-width:540px}
+.dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.hero-foto{position:relative}
+.hero-foto img{width:100%;aspect-ratio:1/1.02;object-fit:cover;border-radius:220px 220px 0 0}
+.puan{position:absolute;left:-28px;top:44px;background:#fff;border-radius:20px;padding:16px 20px;box-shadow:0 18px 40px -18px rgba(11,63,65,.45);display:flex;gap:14px;align-items:center}
+.puan b{font-family:'Fredoka',sans-serif;font-size:2.1rem;color:var(--gece)}
+.puan span{font-size:.95rem;color:var(--ikincil);line-height:1.3}
+.yildiz{color:#e0a526;letter-spacing:2px}
+
+section{padding:92px 0}
+.baslik{max-width:700px;margin-bottom:46px}
+.baslik p{color:var(--ikincil);margin-top:14px;font-size:1.12rem}
+
+.sesler{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.ses{border:2px solid var(--cizgi);border-radius:28px;padding:30px;display:flex;flex-direction:column}
+.ses .yas{align-self:flex-start;background:var(--sis);color:var(--derin);font-weight:700;border-radius:999px;padding:5px 14px;font-size:.92rem}
+.ses blockquote{font-size:1.14rem;margin:18px 0 20px;color:var(--yazi)}
+.ses cite{margin-top:auto;font-style:normal;color:var(--ikincil);font-size:.95rem}
+
+.ziyaret{background:var(--gece);color:#d5ecec}
+.ziyaret .kap{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:center}
+.ziyaret h2{color:#fff}
+.ziyaret img{width:100%;aspect-ratio:4/4.4;object-fit:cover;border-radius:28px}
+.ziyaret ol{list-style:none;counter-reset:a;margin-top:34px;display:grid;gap:26px}
+.ziyaret li{counter-increment:a;display:grid;grid-template-columns:52px 1fr;gap:18px}
+.ziyaret li::before{content:counter(a);display:grid;place-items:center;width:52px;height:52px;border-radius:50%;background:var(--tur);color:var(--gece);font-family:'Fredoka',sans-serif;font-weight:600;font-size:1.3rem}
+.ziyaret h3{color:#fff;font-size:1.3rem;margin-bottom:6px}
+.ziyaret li p{color:#c3dfdf}
+
+.hekimler{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.hekim{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:start;background:var(--sis);border-radius:28px;padding:22px}
+.hekim img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:20px}
+.hekim h3{font-size:1.45rem}
+.hekim .unvan{color:var(--derin);font-weight:700;margin:4px 0 12px}
+.hekim p{color:var(--ikincil)}
+
+.aile{background:var(--sis)}
+.aile .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.aile img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:28px}
+.aile ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:26px 0 22px}
+.aile li{background:#fff;border-radius:16px;padding:14px 16px;font-weight:700;color:var(--gece)}
+.aile .not{color:var(--ikincil)}
+.ufak{display:flex;gap:16px;align-items:center;margin-top:22px}
+.ufak img{width:72px;height:72px;border-radius:50%;object-fit:cover;aspect-ratio:1}
+.ufak .bas{width:72px;height:72px;border-radius:50%;background:var(--derin);color:#fff;display:grid;place-items:center;font-family:'Fredoka',sans-serif;font-size:1.4rem;flex:none}
+
+.iletisim .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.iletisim table{border-collapse:collapse;width:100%;margin:24px 0 28px}
+.iletisim td{padding:14px 0;border-bottom:1px solid var(--cizgi)}
+.iletisim td:last-child{text-align:right;font-weight:700}
+.harita{background:var(--sis);border-radius:28px;padding:34px}
+.harita h3{font-size:1.5rem;margin-bottom:10px}
+.harita p{color:var(--ikincil);margin-bottom:22px}
+
+footer{background:var(--gece);color:#c3dfdf;padding:34px 0 100px;font-size:.95rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#08331a;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:currentColor}
+
+@media (max-width:980px){
+  nav{display:none}
+  .hero .kap,.ziyaret .kap,.aile .kap,.iletisim .kap{grid-template-columns:1fr;gap:36px}
+  .hero .metin{padding-bottom:0}
+  .puan{left:16px;top:20px}
+  .sesler,.hekimler{grid-template-columns:1fr}
+  section{padding:70px 0}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .kap{width:calc(100% - 36px)}
+  .logo svg{height:38px}
+  header .btn{padding:11px 15px;font-size:.92rem}
+  .hero{padding-top:36px}
+  .hero h1{font-size:2.45rem}
+  .hekim{grid-template-columns:1fr}
+  .hekim img{max-width:220px}
+  .aile ul{grid-template-columns:1fr}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Ege Dental Studio ana sayfa">
+      <svg viewBox="0 0 228 64" role="img" aria-hidden="true"><path d="M17 6C9 5 4 11 4 20c0 10 4 21 6 31 1 6 7 7 9 2l14-16c5-6 3-14-4-14-6 0-8 8-3 14l14 16c2 5 8 4 9-2 2-10 6-21 6-31 0-9-5-15-13-14-5 0-8 4-13 4S22 6 17 6z" fill="none" stroke="#51c3c4" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/><text x="72" y="45" font-family="Montserrat,sans-serif" font-weight="500" font-size="40" fill="#939598">ege</text><line x1="158" y1="14" x2="158" y2="50" stroke="#939598" stroke-width="1.5"/><text x="168" y="30" font-family="Montserrat,sans-serif" font-size="17" fill="#939598">dental</text><text x="168" y="49" font-family="Montserrat,sans-serif" font-size="17" fill="#939598">studio</text></svg>
+    </a>
+    <nav>
+      <a href="#aileler">Aileler ne diyor</a>
+      <a href="#ilk-ziyaret">İlk ziyaret</a>
+      <a href="#hekimler">Hekimlerimiz</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-y" href="tel:+905465221103">Randevu alın</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="kap">
+    <div class="metin">
+      <h1>Çocuğunuz diş hekiminden korkuyorsa, buradan başlayın</h1>
+      <p>Ataşehir’deki kliniğimizde iki çocuk diş hekimimiz önce çocuğunuzla güven bağı kuruyor. Diş kontrolünü korkulan bir şey olmaktan çıkarıp sevilen bir ziyarete çevirmek istiyoruz.</p>
+      <div class="dugmeler">
+        <a class="btn btn-w" href="https://wa.me/905465221103?text=Merhaba%2C%20%C3%A7ocu%C4%9Fum%20i%C3%A7in%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp’tan yazın</a>
+        <a class="btn btn-c" href="#ilk-ziyaret">İlk ziyarette ne olur?</a>
+      </div>
+    </div>
+    <div class="hero-foto">
+      <img src="../assets/koltuk.jpg" alt="Turkuaz diş koltuğunun kenarından sarkan küçük çocuk ayakkabıları">
+      <div class="puan"><b>5,0</b><span><span class="yildiz">★★★★★</span><br>Google’da 341 yorum</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="aileler">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Başka yerde koltuğa oturmayan çocuklar</h2>
+      <p>Google’da bize yorum bırakan annelerin anlattıkları. Çoğu, çocuğunu daha önce hiçbir diş hekimine muayene ettirememişti.</p>
+    </div>
+    <div class="sesler">
+      <figure class="ses">
+        <span class="yas">5,5 yaşında</span>
+        <blockquote>“Defalarca farklı çocuk diş hekimine götürdüm, koltuğa bile oturtamadık. Pınar Hanım ilk muayenesinde en sıkıntılı dişin dolgusunu yaptı, ikinci görüşmemizde kanal tedavisi bile yaptı.”</blockquote>
+        <cite>Selcan G., Google yorumu</cite>
+      </figure>
+      <figure class="ses">
+        <span class="yas">5 yaşında</span>
+        <blockquote>“Kızım çok korkuyordu. Pınar Hanım’ın sıcak yaklaşımı sayesinde muayenesi sorunsuz oldu, hatta ilk işlemini bile gönül rahatlığıyla yaptırdı.”</blockquote>
+        <cite>Kübra Ü., Google yorumu</cite>
+      </figure>
+      <figure class="ses">
+        <span class="yas">2 yaşında</span>
+        <blockquote>“Tüm ekip o kadar güler yüzlü, ilgili ve sabırlı ki kızım kliniğe severek geliyor. Biz ebeveyn olarak da her zaman içimiz rahat oluyor.”</blockquote>
+        <cite>Hilal K., Google yorumu</cite>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="ziyaret" id="ilk-ziyaret">
+  <div class="kap">
+    <img src="../assets/model.jpg" alt="Hekimin eldivenli elleri, büyük bir çene ve diş modelini bir çocuğun ellerine gösteriyor">
+    <div>
+      <h2>İlk ziyarette neler oluyor?</h2>
+      <ol>
+        <li><div><h3>Randevunuzu alıyorsunuz</h3><p>Pazartesiden cumartesiye 10:00-19:00 arası arayın ya da WhatsApp’tan yazın. Çocuğunuzun yaşını ve şikâyetini kısaca dinliyoruz.</p></div></li>
+        <li><div><h3>Hekimimizle tanışıyor</h3><p>Hekimimiz önce çocuğunuzun kaygısını anlıyor. Yapacağı her şeyi hem ona hem size açıklayarak muayene ediyor.</p></div></li>
+        <li><div><h3>Dişlerini korumak için plan yapıyoruz</h3><p>Gerekirse tedaviyi, gerekmezse fluorid, fissür örtücü ve fırçalama eğitimi gibi koruyucu adımları birlikte planlıyoruz.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="hekimler">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Çocuk diş hekimlerimiz</h2>
+      <p>İki hekimimiz de çocuk diş hekimliği (pedodonti) alanında doktora yapıyor ya da yapmış.</p>
+    </div>
+    <div class="hekimler">
+      <article class="hekim">
+        <img src="../assets/hekim-pinar.jpg" alt="Dr. Pınar Karataban">
+        <div>
+          <h3>Dr. Pınar Karataban</h3>
+          <div class="unvan">Çocuk diş hekimi, PhD, kurucu ortak</div>
+          <p>Doktorasını Marmara Üniversitesi Pedodonti Anabilim Dalı’nda tamamladı. Akademik çalışmalarını Bahçeşehir Üniversitesi’nde sürdürüyor. Yorumlarda en çok adı geçen hekimimiz.</p>
+        </div>
+      </article>
+      <article class="hekim">
+        <img src="../assets/hekim-irmak.jpg" alt="Dr. Irmak Erakman Yel">
+        <div>
+          <h3>Dr. Irmak Erakman Yel</h3>
+          <div class="unvan">Çocuk diş hekimi</div>
+          <p>İstanbul Üniversitesi Diş Hekimliği Fakültesi’nden derece ile mezun oldu. Çalışmaları özellikle çocuklarda pozitif davranış yönlendirme üzerine.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="aile">
+  <div class="kap">
+    <div>
+      <h2>Ailenin geri kalanı için de buradayız</h2>
+      <ul>
+        <li>Ortodonti</li>
+        <li>Şeffaf plak (Invisalign)</li>
+        <li>İmplant</li>
+        <li>Diş eti tedavisi</li>
+        <li>Porselen kaplama</li>
+        <li>Diş beyazlatma</li>
+      </ul>
+      <p class="not">Yetişkin hastalarımızla kurucu ortağımız Dr. Meltem Erkan, ortodonti tedavileriyle Dr. Aybüke Öztürk ilgileniyor.</p>
+      <div class="ufak">
+        <img src="../assets/hekim-meltem.jpg" alt="Dr. Meltem Erkan">
+        <span class="bas" aria-hidden="true">AÖ</span>
+      </div>
+    </div>
+    <img src="../assets/seffaf-plak.jpg" alt="Şeffaf diş plağını tutan parmaklar">
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <div>
+      <h2>Randevu ve adres</h2>
+      <table>
+        <tr><td>Pazartesi-cumartesi</td><td>10:00-19:00</td></tr>
+        <tr><td>Pazar</td><td>Kapalı</td></tr>
+        <tr><td>Telefon</td><td><a href="tel:+905465221103">0546 522 11 03</a></td></tr>
+      </table>
+      <div class="dugmeler">
+        <a class="btn btn-w" href="https://wa.me/905465221103?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp’tan yazın</a>
+        <a class="btn btn-c" href="tel:+905465221103">Arayın</a>
+      </div>
+    </div>
+    <div class="harita">
+      <h3>Brandium Residence, Ataşehir</h3>
+      <p>Küçükbakkalköy, Brandium Residence R2 Blok, Kat 2, Daire 29. Girişimiz tekerlekli sandalyeyle gelmeye uygun.</p>
+      <a class="btn btn-y" href="https://www.google.com/maps/search/?api=1&query=%C3%96zel+Ege+A%C4%9F%C4%B1z+ve+Di%C5%9F+Sa%C4%9Fl%C4%B1%C4%9F%C4%B1+Poliklini%C4%9Fi+Ata%C5%9Fehir" target="_blank" rel="noopener">Yol tarifi alın</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Özel Ege Ağız ve Diş Sağlığı Polikliniği</span>
+    <span>Gülümsetmeyi seviyoruz.</span>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905465221103?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(11,63,65,.92);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>
