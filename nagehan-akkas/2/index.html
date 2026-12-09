@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Uzm. Dt. Nagehan Akkaş · Maltepe diş hekimi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Noto+Sans:wght@400;600;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--lac:#030541;--gece:#17255a;--celik:#2e4a7d;--arduvaz:#5b6f99;--buz:#e7ecf5;--kirli:#f5f7fb;--yazi:#141a2c;--ikincil:#3b4359;--cizgi:#d3dae8}
+html{scroll-behavior:smooth}
+body{font-family:'Noto Sans',system-ui,sans-serif;color:var(--yazi);background:#fff;line-height:1.62;font-size:18px}
+img{display:block;max-width:100%}
+a{color:inherit}
+.kap{width:min(1180px,100% - 48px);margin:0 auto}
+h1,h2,h3{font-family:'Manrope',sans-serif;line-height:1.14;color:var(--gece);letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(1.9rem,3.4vw,2.7rem)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:1.02rem;transition:background .2s}
+.btn-y{background:var(--celik);color:#fff}
+.btn-y:hover{background:var(--gece)}
+.btn-w{background:#25d366;color:#08331a}
+.btn-c{background:#fff;color:var(--gece);border:2px solid var(--cizgi)}
+.btn svg{width:20px;height:20px;fill:currentColor}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--celik);outline-offset:3px}
+
+header{background:rgba(255,255,255,.96);position:sticky;top:0;z-index:20;border-bottom:1px solid var(--cizgi)}
+header .kap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.logo{text-decoration:none;display:flex}
+.logo svg{height:22px;width:auto}
+nav{display:flex;gap:28px;font-weight:600}
+nav a{text-decoration:none}
+nav a:hover{color:var(--celik)}
+
+.hero{padding:70px 0 90px;background:linear-gradient(180deg,var(--buz),#fff)}
+.hero .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,4.6vw,3.7rem)}
+.hero p{font-size:1.2rem;color:var(--ikincil);margin:22px 0 30px;max-width:540px}
+.dugmeler{display:flex;gap:12px;flex-wrap:wrap}
+.hero-gorsel{position:relative}
+.hero-gorsel img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:24px}
+.alinti{position:absolute;left:-30px;bottom:-34px;max-width:340px;background:var(--gece);color:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 24px 50px -24px rgba(3,5,65,.7)}
+.alinti p{font:700 1.08rem/1.4 'Manrope',sans-serif;margin:0;color:#fff}
+.alinti span{display:block;margin-top:8px;font-size:.9rem;color:#c6cfe6}
+
+section{padding:92px 0}
+.baslik{max-width:720px;margin-bottom:44px}
+.baslik p{color:var(--ikincil);margin-top:14px;font-size:1.12rem}
+
+.muayene{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--cizgi);border-radius:22px;overflow:hidden}
+.muayene div{padding:32px 30px;border-left:1px solid var(--cizgi)}
+.muayene div:first-child{border-left:0}
+.muayene b{display:block;font:800 .95rem 'Manrope',sans-serif;color:var(--arduvaz);margin-bottom:10px}
+.muayene h3{font-size:1.3rem;margin-bottom:8px}
+.muayene p{color:var(--ikincil)}
+
+.yorumlar{background:var(--kirli)}
+.yrm{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.yrm figure{background:#fff;border-radius:22px;padding:28px;border:1px solid var(--cizgi);display:flex;flex-direction:column}
+.yrm blockquote{font-size:1.08rem}
+.yrm figcaption{margin-top:auto;padding-top:18px;color:var(--ikincil);font-size:.95rem;font-weight:600}
+.puanlar{display:flex;gap:16px;align-items:center;margin-bottom:28px}
+.puanlar b{font:800 2.6rem 'Manrope',sans-serif;color:var(--gece)}
+.yildiz{color:#e0a526;letter-spacing:2px}
+
+.gruplar{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grup{border-top:4px solid var(--celik);background:var(--kirli);border-radius:0 0 18px 18px;padding:24px}
+.grup:first-child{background:var(--gece);color:#fff;border-color:#8fa3d1}
+.grup:first-child h3{color:#fff}
+.grup:first-child li{color:#dbe2f3}
+.grup h3{font-size:1.2rem;margin-bottom:12px}
+.grup ul{list-style:none;display:grid;gap:8px}
+.grup li{font-weight:600;color:var(--ikincil)}
+.grup small{display:block;margin-top:12px;font-size:.92rem;color:#c6cfe6}
+
+.sss .kap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;align-items:start}
+.sss img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:22px;margin-top:26px}
+details{border-bottom:1px solid var(--cizgi);padding:20px 0}
+summary{cursor:pointer;font:700 1.15rem 'Manrope',sans-serif;color:var(--gece);list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1;color:var(--celik)}
+details[open] summary::after{content:"−"}
+details p{margin-top:12px;color:var(--ikincil)}
+
+.turizm{background:var(--gece);color:#dbe2f3}
+.turizm .kap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.turizm h2{color:#fff}
+.turizm p{margin-top:14px;color:#c6cfe6}
+.turizm .en{margin-top:20px;padding-top:20px;border-top:1px solid rgba(255,255,255,.15);font-size:1rem}
+.turizm img{width:100%;border-radius:14px;background:#fff}
+
+.iletisim .kap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.kisi{display:flex;gap:18px;align-items:center;margin:24px 0}
+.kisi img{width:84px;height:84px;border-radius:50%;object-fit:cover;object-position:top}
+.kisi b{display:block;color:var(--gece);font-family:'Manrope',sans-serif;font-size:1.15rem}
+.kisi span{color:var(--ikincil)}
+.saat{background:var(--buz);border-radius:22px;padding:30px}
+.saat div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--cizgi)}
+.saat div:last-child{border-bottom:0}
+.saat b{text-align:right}
+
+footer{background:var(--lac);color:#c6cfe6;padding:30px 0 100px;font-size:.95rem}
+footer .kap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:30;background:#25d366;color:#08331a;text-decoration:none;font-weight:700;display:flex;align-items:center;gap:10px;padding:14px 20px 14px 16px;border-radius:40px;box-shadow:0 10px 30px -6px rgba(0,0,0,.35)}
+.wa-sabit svg{width:24px;height:24px;fill:currentColor}
+
+@media (max-width:1000px){
+  nav{display:none}
+  .hero .kap,.sss .kap,.turizm .kap,.iletisim .kap{grid-template-columns:1fr;gap:56px}
+  .alinti{left:16px}
+  .muayene,.yrm{grid-template-columns:1fr}
+  .muayene div{border-left:0;border-top:1px solid var(--cizgi)}
+  .muayene div:first-child{border-top:0}
+  .gruplar{grid-template-columns:1fr 1fr}
+  section{padding:70px 0}
+}
+@media (max-width:600px){
+  body{font-size:17px}
+  .kap{width:calc(100% - 36px)}
+  .logo svg{height:16px}
+  header .btn{padding:11px 14px;font-size:.92rem}
+  .hero{padding:40px 0 80px}
+  .hero h1{font-size:2.25rem}
+  .alinti{left:12px;right:12px;max-width:none}
+  .gruplar{grid-template-columns:1fr}
+  .wa-sabit span{display:none}
+  .wa-sabit{padding:14px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="kap">
+    <a class="logo" href="#" aria-label="Uzm. Dt. Nagehan Akkaş ana sayfa"><svg viewBox="0 0 400 34" role="img" aria-hidden="true"><text x="0" y="27" font-family="Montserrat,sans-serif" font-weight="800" font-size="30" fill="#030541" textLength="398" lengthAdjust="spacingAndGlyphs">UZM. DT. NAGEHAN AKKAŞ</text></svg></a>
+    <nav>
+      <a href="#muayene">Muayene</a>
+      <a href="#tedaviler">Tedaviler</a>
+      <a href="#sorular">Sorular</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="btn btn-y" href="tel:+905449158907">0544 915 89 07</a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="kap">
+    <div>
+      <h1>Size gerçekten gereken tedaviyi öneriyorum</h1>
+      <p>Muayenede her şeyi röntgeninizin üstünden birlikte görüyoruz. Hangi dişe ne gerektiğini ve neden gerektiğini tek tek açıklıyorum, kararı birlikte veriyoruz.</p>
+      <div class="dugmeler">
+        <a class="btn btn-y" href="https://wa.me/905449158907?text=Merhaba%2C%20muayene%20randevusu%20almak%20istiyorum." target="_blank" rel="noopener">Muayene randevusu alın</a>
+        <a class="btn btn-c" href="#muayene">Muayenede ne olur?</a>
+      </div>
+    </div>
+    <div class="hero-gorsel">
+      <img src="../assets/rontgen-ekran.jpg" alt="Ekrandaki panoramik diş röntgenini gösteren hekim eli">
+      <div class="alinti"><p>“Gerek görmediği hiçbir işlemi önermiyor, bu sebeple kalbimi kazandı.”</p><span>Neslihan E., Google yorumu</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="muayene">
+  <div class="kap">
+    <div class="baslik">
+      <h2>Muayenede neler oluyor?</h2>
+      <p>Hastalarımın yorumlarında en sık geçen şey, her aşamanın açıklanması. Muayene de bunun üstüne kurulu.</p>
+    </div>
+    <div class="muayene">
+      <div><b>Önce</b><h3>Sizi dinliyorum</h3><p>Şikâyetinizi, önceki tedavilerinizi ve diş hekimi koltuğundaki kaygılarınızı konuşuyoruz.</p></div>
+      <div><b>Sonra</b><h3>Röntgenle bakıyoruz</h3><p>Muayenehanedeki röntgen cihazıyla dişlerinizi ve kemiğinizi birlikte ekranda görüyoruz.</p></div>
+      <div><b>En son</b><h3>Seçenekleri açıklıyorum</h3><p>Gerekli olanı, bekleyebilecek olanı ve hiç gerekmeyeni ayırıyorum. Karar sizin.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="yorumlar">
+  <div class="kap">
+    <div class="puanlar"><b>5,0</b><div><span class="yildiz">★★★★★</span><br>Google’da 168 yorum</div></div>
+    <div class="yrm">
+      <figure><blockquote>“İlk andan itibaren güven veren yaklaşımı, sabrı ve özenli ilgisi sayesinde diş hekimi koltuğundaki endişelerinizi bile unutuyorsunuz. Her aşamayı detaylıca açıklaması gerçekten çok kıymetli.”</blockquote><figcaption>Aycln, Google yorumu</figcaption></figure>
+      <figure><blockquote>“Son yaptırdığım diş taşı temizleme işlemlerini düşününce meğer ben diş taşı temizletmemişim. Çok detaylı ve uzun süre ilgilendi.”</blockquote><figcaption>Neslihan E., Google yorumu</figcaption></figure>
+      <figure><blockquote>“Mesleğine hâkimiyeti ve işini yaparken gösterdiği titizlik bana güven veriyor. Diş hekimi koltuğuna içim rahat oturabiliyorum.”</blockquote><figcaption>Ceyhun D., Google yorumu</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="tedaviler">
+  <div class="kap">
+    <div class="baslik"><h2>Tedaviler</h2></div>
+    <div class="gruplar">
+      <div class="grup"><h3>Protez (uzmanlık alanım)</h3><ul><li>İmplant üstü protez</li><li>Köprü</li><li>Kaplama</li><li>Tam ve bölümlü protez</li></ul><small>Protetik diş tedavisi uzmanı</small></div>
+      <div class="grup"><h3>Diş tedavisi</h3><ul><li>Dolgu</li><li>Kanal tedavisi</li><li>Diş çekimi</li><li>İmplant</li></ul></div>
+      <div class="grup"><h3>Estetik ve bakım</h3><ul><li>Estetik dolgu</li><li>Diş beyazlatma</li><li>Diş taşı temizliği</li></ul></div>
+      <div class="grup"><h3>Aileniz için</h3><ul><li>Çocuk diş tedavisi</li><li>Diş teli</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sss" id="sorular">
+  <div class="kap">
+    <div>
+      <h2>Sık sorulanlar</h2>
+      <img src="../assets/olcu.jpg" alt="Eldivenli eller, protez için alınmış bir diş ölçüsünü tutuyor">
+    </div>
+    <div>
+      <details open><summary>Protez uzmanı ne demek?</summary><p>Diş hekimliği fakültesinden sonra Protetik Diş Tedavisi alanında ayrıca uzmanlık eğitimi almış hekim demek. Eksik ve ağır hasarlı dişlerin yerine konan implant üstü protez, köprü, kaplama ve takılıp çıkarılan protezler bu alanın işi. Uzmanlığımı Akdeniz Üniversitesi’nde 2018’de tamamladım.</p></details>
+      <details><summary>İmplantı kim yapıyor?</summary><p>Çekim ve implant kökünün yerleştirilmesi gibi riskli olabilecek aşamaları birlikte çalıştığım uzman cerrah yapıyor. İmplantın üst yapısı, ölçüsü ve protezin takılması benim alanım.</p></details>
+      <details><summary>Muayenehanede röntgen çekebiliyor musunuz?</summary><p>Evet. Muayenehanede röntgen cihazımız var. Protez takılırken dişin tam oturup oturmadığını seyyar röntgenle de kontrol ediyoruz.</p></details>
+      <details><summary>Cumartesi açık mısınız?</summary><p>Cumartesi 09:00-13:30 arası açığız. Hafta içi 09:00-18:00 arası çalışıyoruz, pazar kapalıyız.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="turizm">
+  <div class="kap">
+    <div>
+      <h2>Yurt dışından gelen hastalar</h2>
+      <p>Muayenehanem, T.C. Sağlık Bakanlığı’nın Uluslararası Sağlık Turizmi Yetki Belgesi’ne sahip. Yurt dışında yaşayan hastalarımızı da yasal çerçevede kabul edebiliyoruz.</p>
+      <p class="en" lang="en">Our practice holds the International Health Tourism Authorization Certificate issued by the Turkish Ministry of Health. Patients living abroad are welcome.</p>
+    </div>
+    <img src="../assets/belge.jpg" alt="T.C. Sağlık Bakanlığı Uluslararası Sağlık Turizmi Yetki Belgesi">
+  </div>
+</section>
+
+<section class="iletisim" id="iletisim">
+  <div class="kap">
+    <div>
+      <h2>Randevu için yazın</h2>
+      <div class="kisi"><img src="../assets/hekim.jpg" alt=""><div><b>Uzm. Dt. Ayşegül Nagehan Akkaş</b><span>Protetik diş tedavisi uzmanı</span></div></div>
+      <div class="dugmeler">
+        <a class="btn btn-w" href="https://wa.me/905449158907?text=Merhaba%2C%20randevu%20almak%20istiyorum." target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg>WhatsApp’tan yazın</a>
+        <a class="btn btn-c" href="https://maps.app.goo.gl/bQAobXvzJDPNZFq77" target="_blank" rel="noopener">Yol tarifi</a>
+      </div>
+    </div>
+    <div class="saat">
+      <div><span>Adres</span><b>İdealtepe Mah. Cuma Sk. No:1 D:3, Maltepe</b></div>
+      <div><span>Pazartesi-cuma</span><b>09:00-18:00</b></div>
+      <div><span>Cumartesi</span><b>09:00-13:30</b></div>
+      <div><span>Telefon</span><b><a href="tel:+905449158907">0544 915 89 07</a></b></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="kap">
+    <span>© 2026 Uzm. Dt. Ayşegül Nagehan Akkaş Muayenehanesi</span>
+    <a href="mailto:info@dtnagehanakkas.com">info@dtnagehanakkas.com</a>
+  </div>
+</footer>
+
+<a class="wa-sabit" href="https://wa.me/905449158907?text=Merhaba%2C%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener" aria-label="WhatsApp'tan yazın"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.1.1.7-.1 1.3z"/></svg><span>WhatsApp</span></a>
+<a class="geri-don" href="../" style="position:fixed;left:20px;bottom:20px;z-index:30;display:flex;align-items:center;gap:8px;padding:12px 18px 12px 14px;border-radius:40px;background:rgba(23,37,90,.92);color:#fff;font:600 15px/1 system-ui,sans-serif;text-decoration:none;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 10px 30px -6px rgba(0,0,0,.35)"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>Tasarımlar</a>
+</body>
+</html>

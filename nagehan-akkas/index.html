@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Uzm. Dt. Nagehan Akkaş · Ana sayfa önerileri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--lacivert:#030541;--sari:#c8a36a;--zemin:#eef0fb;--yazi:#030541;--soluk:#3c3f5c}
+  body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--zemin);color:var(--yazi);min-height:100vh}
+  .ust{max-width:1240px;margin:0 auto;padding:56px 24px 36px;display:flex;align-items:center;gap:20px}
+  .ust .simge{width:64px;height:64px;object-fit:contain;background:#fff;border-radius:16px;padding:8px;box-shadow:0 6px 20px rgba(29,31,36,.08)}
+  .ust h1{font-size:clamp(1.5rem,2.6vw,2.2rem);font-weight:800;letter-spacing:-.02em;line-height:1.15;color:var(--lacivert)}
+  .ust p{margin-top:6px;color:var(--soluk);font-size:1rem}
+  .izgara{max-width:1240px;margin:0 auto;padding:0 24px 72px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+  .kart{display:block;text-decoration:none;color:inherit;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(29,31,36,.08);transition:transform .35s ease,box-shadow .35s ease}
+  .kart:hover,.kart:focus-visible{transform:translateY(-6px);box-shadow:0 22px 50px rgba(29,31,36,.16)}
+  .kart:focus-visible{outline:3px solid var(--sari);outline-offset:4px}
+  .cerceve{position:relative;height:520px;overflow:hidden;background:#dfe4ec;border-bottom:1px solid #e6e9ef}
+  .cerceve img{width:100%;height:100%;object-fit:cover;object-position:50% 0;display:block;transition:object-position 7s ease-in-out}
+  .kart:hover .cerceve img,.kart:focus-visible .cerceve img{object-position:50% 100%}
+  .alt{padding:20px 22px 22px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+  .alt h2{font-size:1.15rem;font-weight:700;color:var(--lacivert)}
+  .alt p{margin-top:4px;font-size:.92rem;color:var(--soluk);line-height:1.45}
+  .ac{flex:none;width:46px;height:46px;border-radius:50%;background:var(--lacivert);display:grid;place-items:center;transition:background .3s}
+  .ac svg{width:20px;height:20px;stroke:#fff;fill:none;stroke-width:2.2}
+  .kart:hover .ac{background:var(--sari)}
+  
+  .not{max-width:1240px;margin:0 auto;padding:0 24px 48px;color:var(--soluk);font-size:.88rem}
+  @media (max-width:980px){
+    .izgara{grid-template-columns:1fr;max-width:560px}
+    .cerceve{height:420px}
+    .ust{padding-top:36px}
+  }
+  @media (max-width:520px){
+    .ust{flex-direction:column;align-items:flex-start}
+    .cerceve{height:360px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .kart,.cerceve img{transition:none}
+  }
+</style>
+</head>
+<body>
+  <header class="ust">
+    <div class="simge" aria-hidden="true" style="display:grid;place-items:center;font:800 1.05rem/1 Montserrat,system-ui,sans-serif;color:#030541">NA</div>
+    <div>
+      <h1>Uzm. Dt. Nagehan Akkaş için 3 ana sayfa önerisi</h1>
+      <p>İncelemek istediğiniz tasarıma dokunun, sayfa tam haliyle açılır.</p>
+    </div>
+  </header>
+
+  <main class="izgara">
+    <a class="kart" href="1/">
+      <div class="cerceve"><img src="assets/onizleme-1.jpg" alt="Tasarım 1 önizlemesi" loading="eager"></div>
+      <div class="alt">
+        <div><h2>Tasarım 1</h2><p>Lacivert, protez uzmanlığını anlatan</p></div>
+        <span class="ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="kart" href="2/">
+      <div class="cerceve"><img src="assets/onizleme-2.jpg" alt="Tasarım 2 önizlemesi" loading="eager"></div>
+      <div class="alt">
+        <div><h2>Tasarım 2</h2><p>Çelik mavisi, muayene yaklaşımınızı öne çıkaran</p></div>
+        <span class="ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+    <a class="kart" href="3/">
+      <div class="cerceve"><img src="assets/onizleme-3.jpg" alt="Tasarım 3 önizlemesi" loading="eager"></div>
+      <div class="alt">
+        <div><h2>Tasarım 3</h2><p>Lacivert ve kum, muayenehanenin sıcaklığıyla</p></div>
+        <span class="ac" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </a>
+  </main>
+
+  <p class="not">Bu sayfalar size özel hazırlanmış örnek tasarımlardır, arama motorlarında görünmez.</p>
+</body>
+</html>
