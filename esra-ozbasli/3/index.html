@@ -196,7 +196,7 @@ html.hareket .gz.gor{opacity:1;transform:none}
 
 <header>
  <div class="kap">
-  <nav aria-label="Ana menü"><a href="#alanlar">Uzmanlık</a><a href="#ozgecmis">Özgeçmiş</a><a href="#">Videolar</a><a href="#">Blog</a></nav>
+  <nav aria-label="Ana menü"><a href="#alanlar" data-en="Expertise" data-de="Fachgebiete">Uzmanlık</a><a href="#ozgecmis">Özgeçmiş</a><a href="#">Videolar</a><a href="#">Blog</a></nav>
   <a class="logo" href="#"><img src="../assets/logo.png" alt="Doç. Dr. Esra Özbaşlı, Kadın Hastalıkları ve Doğum"></a>
   <div class="sag"><nav class="dil" aria-label="Dil seçimi"><a href="#" aria-current="true">TR</a><a href="#" lang="en">EN</a><a href="#" lang="de">DE</a></nav><a class="btn koyu" href="tel:+905307754276"><svg><use href="#tel"/></svg><span>Randevu</span></a></div>
  </div>
@@ -309,6 +309,7 @@ html.hareket .gz.gor{opacity:1;transform:none}
  </div>
 </footer>
 <a class="yuzen" href="https://wa.me/905307754276" aria-label="WhatsApp'tan yazın"><svg><use href="#wa"/></svg></a>
+<script src="../assets/dil.js"></script>
 <script>
 const s=[...document.querySelectorAll('[role=tab]')];
 function sec(t){s.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
