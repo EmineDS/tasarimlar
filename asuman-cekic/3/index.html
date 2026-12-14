@@ -24,7 +24,7 @@ a{color:inherit}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,21,40,.7) 0,rgba(16,21,40,.15) 22%,rgba(16,21,40,.35) 50%,rgba(16,21,40,.93) 100%)}
 .hero header{position:relative;z-index:2;border-bottom:1px solid rgba(255,255,255,.22)}
 .hero header .kap{display:flex;justify-content:space-between;align-items:center;height:84px}
-.hero header img{height:44px;display:block}
+.hero header img{height:52px;display:block}
 .hero header nav{display:flex;gap:26px}
 .hero header nav a{text-decoration:none;font-weight:500;font-size:15px}
 .hero header nav a:hover{color:var(--altin)}
@@ -35,24 +35,24 @@ a{color:inherit}
 .hizmet{background:var(--kahve);color:#fff;padding:70px 0 80px}
 .hizmet .etiket{color:#f1dfd0}
 .hizmet .ifade{font-size:clamp(1.6rem,3vw,2.5rem);font-weight:500;line-height:1.25;letter-spacing:-.015em;margin:18px 0 90px;max-width:30ch}
-.hizmet .ifade span{color:#b9a194}
+.hizmet .ifade span{color:#cdb8ab}
 .liste{list-style:none;counter-reset:s}
 .liste li{display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:14px 0;border-top:1px solid rgba(255,255,255,.1)}
-.liste li::before{counter-increment:s;content:counter(s);font-size:1.8rem;color:var(--bal);font-weight:500}
+.liste li::before{content:"§";font-size:2rem;line-height:1;color:var(--bal);font-weight:400}
 .liste li span{font-size:clamp(1.4rem,2.8vw,2.3rem);font-weight:400;color:#eadfd8;letter-spacing:-.02em;text-align:right}
 .liste li small{display:block;font-size:15px;color:#c4b1a6;letter-spacing:0;margin-top:2px}
 .hizmet .btn{margin-top:36px}
 /* hakkında */
-.hakkinda{position:relative;background:url(../assets/doku-giyos.jpg) center 70%/cover;padding:0 0 120px}
+.hakkinda{position:relative;background:url(../assets/doku-giyos.jpg) center 70%/cover;padding:120px 0}
 .hakkinda .kap{display:flex;justify-content:flex-end}
-.hakkinda .kart{background:var(--krem);max-width:470px;padding:34px 32px 36px}
+.hakkinda .kart{background:var(--krem);max-width:470px;padding:34px 32px 36px;box-shadow:0 30px 60px rgba(8,10,22,.45)}
 .hakkinda .kart .ust{display:flex;gap:18px;align-items:center;margin:16px 0 18px}
 .hakkinda .kart img{width:84px;height:104px;object-fit:cover;object-position:50% 28%}
-.hakkinda h2{font-size:1.9rem;font-weight:500;line-height:1.18;letter-spacing:-.02em;color:var(--kahve)}
+.hakkinda h2{font-size:1.75rem;font-weight:500;line-height:1.18;letter-spacing:-.02em;color:var(--kahve)}
 .hakkinda p{color:var(--ikinci);margin-bottom:22px}
 /* rakamlar */
 .rakam{padding:100px 0}
-.rakam h2{font-size:clamp(1.8rem,3vw,2.6rem);font-weight:500;letter-spacing:-.02em;color:var(--kahve);max-width:24ch;margin:14px 0 54px}
+.rakam h2{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.2;font-weight:500;letter-spacing:-.02em;color:var(--kahve);max-width:24ch;margin:14px 0 54px}
 .rakam .izgara{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--soluk)}
 .rakam .izgara div{padding:28px 28px 0 0}
 .rakam .izgara div+div{padding-left:28px;border-left:1px solid var(--soluk)}

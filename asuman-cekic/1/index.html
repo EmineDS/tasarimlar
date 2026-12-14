@@ -15,21 +15,21 @@ html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--zemin);color:var(--yazi);font-size:16.5px;line-height:1.65}
 a{color:inherit}
 .kap{max-width:1240px;margin:0 auto;padding:0 32px}
-.hero{position:relative;height:520px;background:url(../assets/doku-deri.jpg) center/cover;display:grid;place-items:center}
+.hero{position:relative;height:580px;background:url(../assets/doku-deri.jpg) center/cover;display:grid;place-items:center}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,6,8,.45),rgba(30,6,8,.1) 35%,rgba(30,6,8,.25))}
 .hero nav{position:absolute;top:0;left:0;right:0;z-index:2}
 .hero nav .kap{display:flex;justify-content:flex-end;gap:30px;padding-top:26px}
 .hero nav a{color:#fbf3e4;text-decoration:none;font-size:14.5px;font-weight:500}
 .hero nav a:hover{color:var(--altin)}
 .hero .merkez{position:relative;z-index:2;text-align:center}
-.hero .merkez img{width:min(560px,82vw);height:auto;display:block;margin:0 auto}
+.hero .merkez img{width:min(640px,80vw);height:auto;display:block;margin:0 auto}
 .hero .merkez p{font-family:Newsreader,serif;font-style:italic;color:#fbf3e4;font-size:1.35rem;margin-top:14px}
 .blok{padding:96px 0}
 .blok .satir{display:grid;grid-template-columns:220px 1fr;gap:40px;border-top:1px solid var(--cizgi);padding-top:22px}
 .etiket{font-family:Newsreader,serif;font-style:italic;color:var(--pirinc);font-size:1.05rem}
 .buyuk{font-family:Newsreader,serif;font-weight:400;font-size:clamp(1.7rem,3vw,2.6rem);line-height:1.28;color:var(--kahve)}
-.alt-satir{display:grid;grid-template-columns:1fr 420px;gap:40px;margin-top:54px}
-.alt-satir p{color:var(--ikinci)}
+.alt-satir{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-top:40px}
+.alt-satir p{color:var(--ikinci);max-width:52ch;font-size:1.02rem}
 .dugmeler{display:flex;gap:12px;margin-top:20px;flex-wrap:wrap}
 .dugme{display:inline-flex;align-items:center;gap:10px;border:1px solid var(--pirinc);color:var(--kahve);padding:10px 18px;font-size:14px;font-weight:600;text-decoration:none}
 .dugme:hover{background:var(--kahve);color:#fff;border-color:var(--kahve)}
@@ -64,12 +64,13 @@ footer a:hover{color:var(--altin)}
 footer .gorus p{font-size:14.5px;margin-bottom:6px}
 footer .gorus .dugme{border-color:var(--altin);color:#fbf3e4}
 footer .gorus .dugme:hover{background:var(--altin);color:var(--kahve)}
-footer .bant-alt{height:170px;background:url(../assets/doku-deri-orta.jpg) center/cover;display:grid;place-items:center;max-width:1176px;margin:0 auto}
-footer .bant-alt img{width:min(360px,70vw)}
+footer .bant-alt{background:url(../assets/doku-deri-orta.jpg) center/cover;display:grid;place-items:center;text-align:center;max-width:1176px;margin:0 auto;padding:54px 28px}
+footer .bant-alt blockquote{font-family:Newsreader,serif;font-style:italic;font-size:clamp(1.3rem,2.4vw,1.9rem);line-height:1.35;color:#f6e3b0;max-width:32ch}
+footer .bant-alt cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--altin)}
 footer .yasal{max-width:1240px;margin:0 auto;padding:24px 32px 34px;font-size:13.5px;color:#d8bdb6}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--pirinc);outline-offset:3px}
 @media (max-width:900px){
- .hero{height:360px}
+ .hero{height:420px;background-size:auto 100%}
  .hero nav .kap{gap:18px;justify-content:center}
  .hero nav a:nth-child(n+3){display:none}
  .blok .satir,.alt-satir,.alanlar .ic{grid-template-columns:1fr;gap:14px}
@@ -147,7 +148,7 @@ a:focus-visible,summary:focus-visible{outline:2px solid var(--pirinc);outline-of
   <div><h3>İletişim</h3><ul><li><a href="tel:+905425539026">+90 542 553 90 26</a></li><li><a href="mailto:info@svhukukdanismanlik.com">info@svhukukdanismanlik.com</a></li><li>Ritim İstanbul, Cevizli Mah. Zuhal Cad. No:46 A1 Blok D:350, Maltepe / İstanbul</li></ul></div>
   <div class="gorus"><h3>Görüşme</h3><p>Görüşme için arayabilir ya da WhatsApp'tan yazabilirsiniz. Size uygun bir gün belirleyelim.</p><div class="dugmeler"><a class="dugme" href="https://wa.me/905425539026">WhatsApp'tan yazın →</a><a class="dugme" href="tel:+905425539026">Arayın →</a></div></div>
  </div>
- <div class="bant-alt"><img src="../assets/logo.png" alt=""></div>
+ <div class="bant-alt"><figure><blockquote>“Bir tek kişiye yapılan bir haksızlık, bütün topluma karşı yapılan bir tehdittir.”</blockquote><cite>Montesquieu</cite></figure></div>
  <p class="yasal">Bu sitedeki bilgiler genel bilgilendirme amaçlıdır, hukuki görüş yerine geçmez. © 2026 SV Hukuk & Danışmanlık</p>
 </footer>
 </body>
