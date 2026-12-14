@@ -239,8 +239,8 @@ const Y=[
 let i=0;const soz=document.getElementById('soz'),kim=document.getElementById('kim'),say=document.getElementById('sayac');
 const git=d=>{i=(i+d+Y.length)%Y.length;soz.textContent=Y[i][0];kim.textContent=Y[i][1];say.textContent=(i+1)+' / '+Y.length};
 document.querySelectorAll('.alinti button').forEach(b=>b.addEventListener('click',()=>git(+b.dataset.yon)));
-const al=document.querySelector('.alinti');let dur=false;al.addEventListener('mouseenter',()=>dur=true);al.addEventListener('mouseleave',()=>dur=false);al.addEventListener('focusin',()=>dur=true);al.addEventListener('focusout',()=>dur=false);
-if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(!dur&&!document.hidden)git(1)},6000);
+const al=document.querySelector('.alinti');let dur=false;al.addEventListener('focusin',()=>dur=true);al.addEventListener('focusout',()=>dur=false);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)setInterval(()=>{if(!dur&&!document.hidden)git(1)},5000);
 const c=document.getElementById('cerez');
 if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
 c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('cerez',1);c.hidden=true}));

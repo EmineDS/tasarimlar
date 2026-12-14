@@ -149,6 +149,12 @@ footer .not{grid-column:1/-1;border-top:1px solid #3a3733;padding-top:20px;font-
  section{padding:64px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#serit{display:block!important;overflow:hidden!important;scroll-snap-type:none!important;-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+#serit .iz{display:flex;gap:20px;width:max-content;animation:kay 70s linear infinite}
+#serit .iz>*{width:360px;flex:none;margin:0}
+@keyframes kay{to{transform:translateX(calc(-50% - 10px))}}
+@media (prefers-reduced-motion:reduce){#serit{overflow-x:auto!important}#serit .iz{animation:none}}
 </style>
 </head>
 <body>
@@ -258,7 +264,7 @@ footer .not{grid-column:1/-1;border-top:1px solid #3a3733;padding-top:20px;font-
     <h2 id="yor-b">Müvekkillerimizin Google yorumları</h2>
     <p style="margin-top:8px;color:var(--ikinci)"><strong style="color:var(--yazi)">4,9</strong> <span class="yildiz" aria-hidden="true">★★★★★</span> Google'daki puanımız</p>
    </div>
-   <div class="oklar"><button type="button" data-yon="-1" aria-label="Önceki yorumlar">←</button><button type="button" data-yon="1" aria-label="Sonraki yorumlar">→</button></div>
+   
   </div>
   <div class="serit" id="serit">
    <a class="yorum" href="https://share.google/l6IkGMTKzlNFVFIZG"><q>Sadece bir soru sormak için rastgele internetten bulup aradığım bir avukatlık danışmanlık hizmeti hattıydı ve sorularıma beni güzelce dinleyerek kısa, öz ve net yanıtlar verdiler.</q><span class="kim"><span class="harf">S</span><span><b>Senem Yurtseven</b><small>2 hafta önce</small></span></span></a>
@@ -302,13 +308,9 @@ footer .not{grid-column:1/-1;border-top:1px solid #3a3733;padding-top:20px;font-
 <div class="cerez" id="cerez" hidden>Size daha iyi hizmet sunabilmek için sitemizde çerez kullanıyoruz. Ayrıntılar için Çerez Politikamızı inceleyebilirsiniz.<div><button type="button" class="kabul">Kabul et</button><button type="button">Reddet</button></div></div>
 <script>
 const s=document.getElementById('serit');
-document.querySelectorAll('.oklar button').forEach(b=>b.addEventListener('click',()=>s.scrollBy({left:b.dataset.yon*s.clientWidth*.68,behavior:'smooth'})));
-function otoKay(s){let dur=false;['mouseenter','focusin','touchstart'].forEach(e=>s.addEventListener(e,()=>dur=true));['mouseleave','focusout'].forEach(e=>s.addEventListener(e,()=>dur=false));
- if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
- setInterval(()=>{if(dur||document.hidden)return;const k=s.firstElementChild.getBoundingClientRect().width+20;
-  const h=s.scrollLeft+s.clientWidth>=s.scrollWidth-5?0:s.scrollLeft+k;s.scrollTo({left:h,behavior:'smooth'});
-  setTimeout(()=>{if(Math.abs(s.scrollLeft-h)>k/2)s.scrollLeft=h},900)},4500)}
-otoKay(s);
+function kayan(s){const iz=document.createElement('div');iz.className='iz';while(s.firstChild)iz.appendChild(s.firstChild);
+ [...iz.children].forEach(k=>{const c=k.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;iz.appendChild(c)});s.appendChild(iz)}
+kayan(s);
 const c=document.getElementById('cerez');
 if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
 c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('cerez',1);c.hidden=true}));
