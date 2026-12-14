@@ -87,6 +87,42 @@ section{padding:104px 0}
 .adimlar li::after{content:"";position:absolute;top:22px;left:58px;right:-28px;height:2px;background:repeating-linear-gradient(90deg,var(--cizgi) 0 8px,transparent 8px 14px)}
 .adimlar li:last-child::after{display:none}
 .adimlar h3{font-size:1.4rem}
+/* ders anı çevresindeki yüzen kartlar */
+.sahne{position:relative;align-self:end}
+.yuzer{position:absolute;z-index:2;background:#fff;color:var(--yazi);border-radius:16px;padding:14px 16px;box-shadow:0 18px 40px rgba(10,20,45,.35);font-size:14px}
+.yuzer b{font-family:"Bricolage Grotesque";font-weight:700;font-size:15px;display:block;margin-bottom:8px}
+.yuzer.konusma{left:-96px;bottom:34px;width:210px}
+.cubuk{display:grid;grid-template-columns:62px 1fr 34px;align-items:center;gap:8px;margin-top:6px;color:var(--ikinci)}
+.cubuk i{height:8px;border-radius:9px;background:#e9e6df;position:relative;overflow:hidden}
+.cubuk i::after{content:"";position:absolute;inset:0;width:var(--o);background:var(--kirmizi);border-radius:9px}
+.cubuk.e i::after{background:var(--lacivert)}
+.yuzer.seviye{right:-26px;top:-34px;display:flex;align-items:center;gap:12px}
+.yuzer.seviye svg{width:46px;height:46px;flex:none}
+.yuzer.seviye b{margin:0;font-size:1.25rem}
+.yuzer.seviye span{color:var(--ikinci)}
+/* adım kartları */
+.adimlar ol.kartlar{gap:24px}
+.adimlar .kartlar li{padding:30px 28px 0;background:var(--kagit);border-radius:22px;border:1px solid var(--cizgi);display:flex;flex-direction:column;overflow:hidden}
+.adimlar .kartlar li::before{position:static;margin-bottom:18px}
+.adimlar .kartlar li::after{display:none}
+.adimlar .kartlar h3{font-size:1.6rem}
+.mini{margin-top:auto;padding-top:26px}
+.mini .ekran{background:#fff;border-radius:16px 16px 0 0;border:1px solid var(--cizgi);border-bottom:0;padding:18px;font-size:14px;box-shadow:0 -6px 24px rgba(28,53,101,.08)}
+.mini .soru{font-weight:600;margin-bottom:10px}
+.mini .sec{display:block;padding:8px 12px;border:1px solid var(--cizgi);border-radius:10px;margin-top:6px;color:var(--ikinci)}
+.mini .sec.dogru{border-color:var(--yesil);color:var(--yesil);font-weight:600;background:#eef8f1}
+.mini .gunler{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;text-align:center}
+.mini .gunler span{padding:8px 0;border-radius:10px;background:var(--kagit);color:var(--ikinci);font-weight:600}
+.mini .gunler span.on{background:var(--lacivert);color:#fff}
+.mini .saat{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap}
+.mini .saat span{padding:6px 10px;border-radius:99px;border:1px solid var(--cizgi);color:var(--ikinci)}
+.mini .saat span.on{border-color:var(--kirmizi);color:var(--kirmizi);font-weight:600}
+.mini .egitmen{display:flex;align-items:center;gap:12px}
+.mini .egitmen .av{width:42px;height:42px;border-radius:50%;background:var(--lacivert);color:#fff;display:grid;place-items:center;font-weight:700}
+.mini .egitmen small{display:block;color:var(--ikinci)}
+.mini .yer{display:flex;gap:6px;margin-top:12px;flex-wrap:wrap}
+.mini .yer span{padding:6px 10px;border-radius:99px;background:var(--kagit);color:var(--yazi);font-weight:600}
+
 .adimlar p{margin-top:10px;color:var(--ikinci)}
 
 .neden .kap{display:grid;grid-template-columns:.85fr 1.15fr;gap:72px;align-items:start}
@@ -148,6 +184,8 @@ footer.alt .telif{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);pa
  .programlar .izgara{grid-template-columns:1fr 1fr}
  .adimlar ol{grid-template-columns:1fr}
  .adimlar li::after{display:none}
+ .yuzer.konusma{left:auto;right:12px;top:-60px}
+ .yuzer.seviye{display:none}
  .neden .bas{position:static}
  .subeler ul{grid-template-columns:1fr 1fr}
  footer.alt .kap{grid-template-columns:1fr 1fr}
@@ -192,12 +230,16 @@ footer.alt .telif{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);pa
    </div>
    <div class="puan"><b>4,9</b><span><span class="yildiz" aria-hidden="true">★★★★★</span><br>636 Google yorumu</span></div>
   </div>
+  <div class="sahne">
+  <div class="yuzer seviye" aria-hidden="true"><svg viewBox="0 0 46 46"><circle cx="23" cy="23" r="19" fill="none" stroke="#e9e6df" stroke-width="5"/><circle cx="23" cy="23" r="19" fill="none" stroke="#d42128" stroke-width="5" stroke-linecap="round" stroke-dasharray="84 120" transform="rotate(-90 23 23)"/></svg><div><b>A2 → B1</b><span>Seviye ilerlemesi</span></div></div>
+  <div class="yuzer konusma" aria-hidden="true"><b>Derste kim konuştu?</b><div class="cubuk"><span>Siz</span><i style="--o:73%"></i><span>%73</span></div><div class="cubuk e"><span>Eğitmen</span><i style="--o:27%"></i><span>%27</span></div></div>
   <div class="ders" aria-label="Örnek bir birebir ders anı">
    <div class="ust"><span><b>Genel İngilizce</b> · B1</span><span class="canli">Ders sürüyor</span></div>
    <div class="balon e"><small>Eğitmen</small>How was your weekend?</div>
    <div class="balon o"><small>Siz</small>I go to Bozcaada with my family.<span class="duzelt"><s>go</s> went · geçmiş zaman</span></div>
    <div class="balon e"><small>Eğitmen</small>Nice! What did you like most there?</div>
    <div class="balon o"><small>Siz</small>The sunset. It was beautiful.</div>
+  </div>
   </div>
  </div>
 </section>
@@ -217,10 +259,13 @@ footer.alt .telif{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);pa
 <section class="adimlar" id="nasil" aria-labelledby="ad-b">
  <div class="kap">
   <div class="bas"><h2 id="ad-b">Üç adımda derse başlayın</h2><p>WhatsApp'tan yazmanız yeterli. Ekibimiz size döner ve süreci birlikte başlatırız.</p></div>
-  <ol>
-   <li><h3>Seviyenizi tespit edin</h3><p>Online seviye tespit sınavıyla seviyenizi ölçün, size uygun eğitmen ve materyal belirlensin.</p></li>
-   <li><h3>Programa kaydolun</h3><p>Seviyenize göre hazırlanan eğitim teklifini ve sözleşmenizi alın.</p></li>
-   <li><h3>Eğitime başlayın</h3><p>Dilediğiniz gün ve saatte, dilediğiniz yerde, Türk ya da yabancı eğitmeninizle.</p></li>
+  <ol class="kartlar">
+   <li><h3>Seviyenizi tespit edin</h3><p>Online seviye tespit sınavıyla seviyenizi ölçün, size uygun eğitmen ve materyal belirlensin.</p>
+    <div class="mini" aria-hidden="true"><div class="ekran"><div class="soru">She ___ to work every day.</div><span class="sec">go</span><span class="sec dogru">goes ✓</span><span class="sec">going</span></div></div></li>
+   <li><h3>Programa kaydolun</h3><p>Seviyenize göre hazırlanan eğitim teklifini ve sözleşmenizi alın.</p>
+    <div class="mini" aria-hidden="true"><div class="ekran"><div class="gunler"><span>Pzt</span><span class="on">Sal</span><span>Çar</span><span class="on">Per</span><span>Cum</span></div><div class="saat"><span>09:00</span><span class="on">19:30</span><span>21:00</span></div></div></div></li>
+   <li><h3>Eğitime başlayın</h3><p>Dilediğiniz gün ve saatte, dilediğiniz yerde, Türk ya da yabancı eğitmeninizle.</p>
+    <div class="mini" aria-hidden="true"><div class="ekran"><div class="egitmen"><span class="av">EN</span><div><b>İlk dersiniz</b><small>Salı, 19:30</small></div></div><div class="yer"><span>Ofisimizde</span><span>Ofisinizde</span><span>Online</span></div></div></div></li>
   </ol>
  </div>
 </section>

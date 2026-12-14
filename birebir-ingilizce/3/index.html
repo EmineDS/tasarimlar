@@ -71,6 +71,37 @@ section{padding:104px 0}
 .liste .ok{width:52px;height:52px;border-radius:50%;border:2px solid rgba(255,255,255,.4);display:grid;place-items:center;transition:background .2s,border-color .2s}
 .liste .ok svg{width:22px;height:22px}
 .liste a:hover .ok{background:var(--kirmizi);border-color:var(--kirmizi)}
+
+/* zikzak program satırları */
+.zik{display:grid;gap:34px}
+.zik article{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:44px;border-radius:28px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)}
+.zik article:nth-child(even) .yazi{order:2}
+.zik h3{font-size:clamp(1.9rem,3.2vw,2.7rem)}
+.zik p{margin-top:14px;color:#cfd9ea;font-size:1.08rem;max-width:30em}
+.zik .git{display:inline-flex;margin-top:24px;padding:13px 22px;border-radius:999px;background:#fff;color:var(--yazi);font-weight:700;text-decoration:none}
+.zik .git:hover{background:var(--kirmizi);color:#fff}
+.zik .etiket{display:inline-block;margin-top:12px;background:var(--kirmizi);border-radius:6px;padding:3px 10px;font-size:14px;font-weight:700}
+.kolaj{position:relative;min-height:290px}
+.kolaj .k{position:absolute;background:#fff;color:var(--yazi);border-radius:18px;padding:16px 18px;box-shadow:0 18px 40px rgba(0,0,0,.3);font-size:15px;max-width:290px}
+.kolaj .en{font-weight:600}
+.kolaj .tr{display:block;margin-top:4px;color:var(--ikinci);font-size:14px}
+.kolaj .k small{display:block;font-size:13px;color:var(--ikinci);margin-bottom:6px}
+.kolaj .k1{top:0;left:0}
+.kolaj .k2{top:110px;right:0}
+.kolaj .k3{bottom:0;left:12%}
+.kolaj .sev{display:flex;align-items:center;gap:14px}
+.kolaj .sev .rozet{width:50px;height:50px;border-radius:12px;background:var(--lacivert);color:#fff;display:grid;place-items:center;font-family:Archivo;font-stretch:112%;font-weight:800;font-size:1.2rem}
+.kolaj .sev b{display:block;font-family:Archivo;font-stretch:112%;font-size:1.15rem}
+.kolaj .sev span{color:var(--yesil);font-weight:600;font-size:14px}
+.kolaj .buyuk{font-family:Archivo;font-stretch:118%;font-weight:900;font-size:3rem;line-height:1;color:var(--kirmizi)}
+.kolaj .cubuk{height:8px;border-radius:9px;background:#ece7de;margin-top:10px;overflow:hidden}
+.kolaj .cubuk i{display:block;height:100%;width:60%;background:var(--kirmizi)}
+.kolaj .cip{background:var(--kirmizi);color:#fff;font-weight:700;border-radius:999px;padding:10px 18px}
+/* kırmızı söz bandı */
+.bant{background:var(--kirmizi);color:#fff;text-align:center;padding:110px 0}
+.bant h2{font-size:clamp(2.4rem,6vw,5.2rem);max-width:15em;margin:0 auto}
+.bant p{margin-top:22px;font-size:1.15rem;color:#ffe3e4}
+.bant a{display:inline-flex;margin-top:30px;padding:16px 28px;border-radius:999px;background:#fff;color:var(--kirmizi);font-weight:800;text-decoration:none}
 .liste .etiket{display:inline-block;margin-top:8px;background:var(--kirmizi);border-radius:6px;padding:3px 10px;font-size:14px;font-weight:700}
 
 .adimlar ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:a;border-top:3px solid var(--yazi)}
@@ -116,6 +147,8 @@ footer.alt a:hover{text-decoration:underline}
  header nav{display:none}
  .hero .alt-sira,.bas,.iletisim .kap{grid-template-columns:1fr}
  .liste a{grid-template-columns:1fr auto}
+ .zik article{grid-template-columns:1fr;gap:34px;padding:28px}
+ .zik article:nth-child(even) .yazi{order:0}
  .liste p{grid-column:1/-1;grid-row:2}
  .adimlar ol{grid-template-columns:1fr}
  .adimlar li,.adimlar li+li{padding:28px 0;border-left:0;border-bottom:1px solid var(--cizgi)}
@@ -133,6 +166,7 @@ footer.alt a:hover{text-decoration:underline}
  h2{font-stretch:100%}
  .bas{min-width:0}
 }
+@media (max-width:640px){.kolaj{min-height:330px}.kolaj .k{max-width:250px;font-size:14px}.kolaj .k2{top:120px}.kolaj .k3{left:0}.bant{padding:80px 0}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.serit{overflow-x:auto}.serit .iz{animation:none}}
 </style>
 </head>
@@ -187,11 +221,15 @@ footer.alt a:hover{text-decoration:underline}
 <section class="programlar" id="programlar" aria-labelledby="pr-b">
  <div class="kap">
   <div class="bas"><h2 id="pr-b">Programlar</h2><p>Türk ya da yabancı eğitmenle, bireysel veya şirketinize özel.</p></div>
-  <div class="liste">
-   <a href="#"><h3>Genel İngilizce</h3><p>Konuşma, dinleme ve yazmada günlük hayatta rahat edeceğiniz seviyeye ulaşın.</p><span class="ok"><svg><use href="#ok"/></svg></span></a>
-   <a href="#"><div><h3>Kurumsal İngilizce</h3><span class="etiket">1 kişi fiyatına 6 kişi</span></div><p>Yöneticileriniz ve çalışanlarınız eğitimi kendi ofislerinde alır. Kapalı grup seçeneğiyle.</p><span class="ok"><svg><use href="#ok"/></svg></span></a>
-   <a href="#"><h3>Sınav İngilizcesi</h3><p>Hedef sınavınıza göre çalışma planı ve deneme pratikleri.</p><span class="ok"><svg><use href="#ok"/></svg></span></a>
-   <a href="#"><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><span class="ok"><svg><use href="#ok"/></svg></span></a>
+  <div class="zik">
+   <article><div class="yazi"><h3>Genel İngilizce</h3><p>Konuşma, dinleme ve yazmada günlük hayatta rahat edeceğiniz seviyeye ulaşın.</p><a class="git" href="#">Programı inceleyin</a></div>
+    <div class="kolaj" aria-hidden="true"><div class="k k1"><small>Eğitmen</small><span class="en">Could you recommend a good restaurant?</span><span class="tr">Bana iyi bir restoran önerebilir misin?</span></div><div class="k k2"><small>Siz</small><span class="en">Sure! There's a nice place in Kadıköy.</span><span class="tr">Tabii! Kadıköy'de güzel bir yer var.</span></div><div class="k k3 sev"><span class="rozet">B1</span><div><b>Intermediate</b><span>Seviye tamamlandı</span></div></div></div></article>
+   <article><div class="yazi"><h3>Kurumsal İngilizce</h3><span class="etiket">1 kişi fiyatına 6 kişi</span><p>Yöneticileriniz ve çalışanlarınız eğitimi kendi ofislerinde alır. Kapalı grup seçeneğiyle.</p><a class="git" href="#">Şirketiniz için teklif alın</a></div>
+    <div class="kolaj" aria-hidden="true"><div class="k k1"><small>Toplantı pratiği</small><span class="en">Let's move on to the next slide.</span><span class="tr">Bir sonraki slayta geçelim.</span></div><div class="k k2"><span class="buyuk">1 = 6</span><span class="tr">Kapalı grup eğitimi</span></div><div class="k k3 cip">Eğitmen ofisinize gelir</div></div></article>
+   <article><div class="yazi"><h3>Sınav İngilizcesi</h3><p>Hedef sınavınıza göre çalışma planı ve deneme pratikleri.</p><a class="git" href="#">Programı inceleyin</a></div>
+    <div class="kolaj" aria-hidden="true"><div class="k k1"><small>Çalışma planı</small><span class="en">Reading, writing, listening, speaking</span><span class="tr">Dört beceri, ayrı ayrı</span></div><div class="k k2"><small>Deneme sınavları</small><b>3 / 5 tamamlandı</b><div class="cubuk"><i></i></div></div><div class="k k3 cip">Sınav gününe hazır</div></div></article>
+   <article><div class="yazi"><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><a class="git" href="#">Programı inceleyin</a></div>
+    <div class="kolaj" aria-hidden="true"><div class="k k1"><small>İlk gün</small><span class="en">Excuse me, where is the student office?</span><span class="tr">Affedersiniz, öğrenci ofisi nerede?</span></div><div class="k k2"><small>Siz</small><span class="en">I'm here for the summer programme.</span><span class="tr">Yaz programı için buradayım.</span></div><div class="k k3 cip">Dil okulu seçiminde yönlendirme</div></div></article>
   </div>
  </div>
 </section>
@@ -204,6 +242,14 @@ footer.alt a:hover{text-decoration:underline}
    <li><h3>Programa kaydolun</h3><p>Seviyenize göre hazırlanan eğitim teklifini ve sözleşmenizi alın.</p></li>
    <li><h3>Derse başlayın</h3><p>Dilediğiniz gün, saat ve yerde eğitmeninizle ilk dersinizi yapın.</p></li>
   </ol>
+ </div>
+</section>
+
+<section class="bant" aria-labelledby="ba-b">
+ <div class="kap">
+  <h2 id="ba-b">Sınıftaki yirmi kişiden biri değil, dersin tek öğrencisisiniz.</h2>
+  <p>Farkı ilk derste görün.</p>
+  <a href="#iletisim">Ücretsiz deneme dersi alın</a>
  </div>
 </section>
 
