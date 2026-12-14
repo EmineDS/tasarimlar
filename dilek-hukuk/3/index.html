@@ -46,18 +46,18 @@ h1,h2,h3{font-family:Literata,Georgia,serif;font-weight:600;line-height:1.15;let
 .hero .puan strong{display:block;font-family:Literata,serif;font-size:3rem;line-height:1;color:var(--altin)}
 .hero .puan span{font-size:14.5px;color:var(--ikinci-acik)}
 
-section{padding:100px 0}
+section{padding:112px 0}
 .ust-baslik{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:48px}
 .ust-baslik h2{font-size:clamp(2.1rem,4vw,3.4rem)}
 .ust-baslik p{color:var(--ikinci-acik);max-width:30em;justify-self:end}
 .karolar{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.karo{background:var(--karo);border-top:2px solid var(--altin);padding:30px 26px 28px;display:flex;flex-direction:column;min-height:330px;text-decoration:none;transition:background .25s}
-.karo:hover{background:var(--karo2)}
-.karo h3{font-size:1.7rem}
+.karo{background:linear-gradient(rgba(10,8,6,.55),rgba(10,8,6,.7)),url(../assets/doku-abanoz.jpg) center/cover;border-top:2px solid var(--altin);padding:30px 26px 28px;display:flex;flex-direction:column;min-height:330px;text-decoration:none;transition:background .25s}
+.karo:hover{background:linear-gradient(rgba(10,8,6,.35),rgba(10,8,6,.55)),url(../assets/doku-abanoz.jpg) center/cover}
+.karo h3{font-size:1.7rem;padding-bottom:16px;border-bottom:1px solid rgba(229,189,33,.35)}
 .karo ul{list-style:none;margin-top:18px;display:grid;gap:8px;color:var(--ikinci-acik);font-size:16px}
 .karo span{margin-top:auto;padding-top:20px;font-weight:600;color:var(--altin);font-size:15px}
 
-.alinti{background:var(--fildisi);color:var(--yazi)}
+.alinti{background:var(--fildisi) url(../assets/doku-kagit.jpg) top center/1600px auto repeat;color:var(--yazi)}
 .alinti .kap{display:grid;grid-template-columns:200px 1fr;gap:56px}
 .alinti .sol strong{display:block;font-family:Literata,serif;font-size:4.2rem;line-height:1}
 .alinti .sol .yildiz{color:#a37a00;letter-spacing:3px}
@@ -69,7 +69,7 @@ section{padding:100px 0}
 .alinti button:hover{background:var(--yazi);color:var(--fildisi)}
 .alinti .sayac{margin-left:10px;font-weight:600;color:var(--ikinci)}
 
-.hakkinda{position:relative;overflow:hidden}
+.hakkinda{position:relative;overflow:hidden;background:linear-gradient(rgba(0,0,0,.72),rgba(0,0,0,.8)),url(../assets/doku-abanoz.jpg) center/cover}
 .hakkinda::after{content:"";position:absolute;right:-120px;top:50%;width:640px;height:263px;transform:translateY(-50%);background:url(../assets/logo.png) center/contain no-repeat;opacity:.08;pointer-events:none}
 .hakkinda .kap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:64px}
 .hakkinda h2{font-size:clamp(2.1rem,4vw,3.2rem)}

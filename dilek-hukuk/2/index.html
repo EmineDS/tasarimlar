@@ -31,7 +31,7 @@ h1,h2,h3{font-weight:800;letter-spacing:-.02em;line-height:1.15}
 .serit-ust .kap{display:flex;justify-content:space-between;gap:20px;height:40px;align-items:center}
 .serit-ust a{text-decoration:none}
 .serit-ust a:hover{color:var(--altin)}
-header{position:sticky;top:0;z-index:20;background:var(--grafit);color:#fff}
+header{position:sticky;top:0;z-index:20;background:var(--grafit) url(../assets/doku-arduvaz.jpg) center 30%/1600px;color:#fff;border-bottom:1px solid rgba(229,189,33,.35)}
 header .kap{display:flex;align-items:center;gap:26px;height:80px}
 .marka{display:flex;align-items:center;gap:14px;text-decoration:none}
 .marka img{width:96px}
@@ -62,9 +62,10 @@ header .btn{padding:11px 18px;font-size:15px}
 .form .btn{width:100%;margin-top:18px}
 .form small{display:block;margin-top:10px;color:var(--ikinci);font-size:13.5px}
 
-section{padding:88px 0}
+section{padding:100px 0}
 .baslik{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:40px}
 .baslik h2{font-size:clamp(1.9rem,3vw,2.5rem);max-width:15em}
+.baslik h2::before,.hakkinda .metin h2::before,.iletisim h2::before{content:"";display:block;width:56px;height:3px;background:var(--altin);margin-bottom:20px}
 .baslik p{color:var(--ikinci);max-width:30em}
 .izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--cizgi);border:2px solid var(--cizgi)}
 .alan{background:#fff;padding:30px 28px;display:flex;flex-direction:column;gap:12px;text-decoration:none;transition:background .2s}
@@ -84,7 +85,7 @@ section{padding:88px 0}
 
 .hakkinda{background:var(--acik)}
 .hakkinda .kap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
-.avukat{background:var(--grafit);color:#fff;border-radius:6px;padding:34px 30px}
+.avukat{background:var(--grafit) url(../assets/doku-arduvaz.jpg) center/cover;color:#fff;border-radius:6px;padding:34px 30px;border-top:3px solid var(--altin)}
 .avukat .mono{width:150px;margin-bottom:22px}
 .avukat b{display:block;font-size:1.3rem}
 .avukat span{color:#d6d8db;font-size:15px}
@@ -109,7 +110,7 @@ section{padding:88px 0}
 .google strong{font-size:1.6rem}
 .google small{display:block;font-size:13.5px;color:var(--ikinci);font-weight:600}
 
-.iletisim{background:var(--grafit);color:#fff}
+.iletisim{background:var(--grafit) url(../assets/doku-arduvaz.jpg) center/cover;color:#fff}
 .iletisim .kap{display:grid;grid-template-columns:1fr 1.2fr;gap:48px}
 .iletisim h2{font-size:clamp(1.9rem,3vw,2.5rem)}
 .iletisim .alt{color:#d6d8db;margin-top:10px}
