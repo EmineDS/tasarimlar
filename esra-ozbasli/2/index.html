@@ -98,31 +98,6 @@ section{padding:110px 0}
 .cizik.gor li:nth-child(3) span::after{transition-delay:.7s}
 .cizik h2{margin-top:44px;font-size:clamp(2.4rem,5vw,4rem);color:var(--yazi)}
 .cizik p{margin:16px auto 0;max-width:34em;color:var(--ikinci);font-size:1.1rem}
-
-.hero .en-alt{margin-top:14px;font-family:Gloock,Georgia,serif;font-size:clamp(1.3rem,2vw,1.7rem);color:var(--altin);font-style:italic}
-/* yurtdışı */
-.yurtdisi{background:var(--espresso);color:var(--yazi-a);position:relative;overflow:hidden}
-.yurtdisi .ust-sira{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center;margin-bottom:64px}
-.yurtdisi h2{font-size:clamp(2.6rem,5vw,4.4rem)}
-.yurtdisi .tr{margin-top:12px;color:var(--ikinci-a);font-size:1.1rem}
-.rozet{justify-self:end;width:250px;aspect-ratio:1;border-radius:50%;border:1px solid var(--altin);display:grid;place-items:center;text-align:center;padding:34px;position:relative}
-.rozet::before{content:"";position:absolute;inset:10px;border-radius:50%;border:1px dashed rgba(201,164,101,.45)}
-.rozet svg{width:40px;height:40px;color:var(--altin);margin:0 auto 8px}
-.rozet b{display:block;font-family:Gloock,serif;font-weight:400;font-size:1.3rem;line-height:1.2;color:var(--yazi-a)}
-.rozet span{display:block;margin-top:6px;font-size:13.5px;color:var(--ikinci-a)}
-.adimlar{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--cizgi-a);counter-reset:a}
-.adimlar li{counter-increment:a;padding:30px 26px 0 0}
-.adimlar li::before{content:counter(a,decimal-leading-zero);display:block;font-family:Gloock,serif;font-size:2.6rem;color:var(--altin);line-height:1}
-.adimlar h3{margin-top:16px;font-size:1.45rem}
-.adimlar p{margin-top:8px;color:var(--ikinci-a);font-size:15.5px}
-.en-video{margin-top:80px}
-.en-video h3.k{font-family:Manrope,sans-serif;font-size:1.05rem;font-weight:600;color:var(--altin);margin-bottom:20px}
-.en-video .s{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.en-video a{text-decoration:none;display:block}
-.en-video .kapak{position:relative;aspect-ratio:16/9;overflow:hidden;border:1px solid var(--cizgi-a)}
-.en-video img{width:100%;height:100%;object-fit:cover;filter:saturate(.85)}
-.en-video .kapak::after{content:"";position:absolute;left:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--altin) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M8 5l12 7-12 7z' fill='%23251c16'/%3E%3C/svg%3E") 55% 50%/18px no-repeat}
-.en-video b{display:block;margin-top:12px;font-weight:600;line-height:1.4}
 .sss .kap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
 .sss h2{font-size:clamp(2.2rem,4vw,3.3rem)}
 .sss .sol p{margin-top:14px;color:var(--ikinci)}
@@ -163,9 +138,6 @@ footer a:hover{color:var(--altin)}
  .bas,.sss .kap,.iletisim .kap{grid-template-columns:1fr}
  .alanlar .liste a{grid-template-columns:56px 1fr 24px}
  .alanlar .liste p{grid-column:2/-1}
- .yurtdisi .ust-sira,.en-video .s{grid-template-columns:1fr}
- .rozet{justify-self:start;width:210px}
- .adimlar{grid-template-columns:1fr 1fr;gap:10px 20px}
  .zaman{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--cizgi-a);padding-left:26px;gap:24px}
  .zaman li{padding:0}
  .zaman li::before{top:10px;left:-32px}
@@ -199,7 +171,6 @@ footer a:hover{color:var(--altin)}
   </header>
   <div class="icerik">
    <h1 id="h1">Kendinizi rahat hissedeceğiniz bir muayenehane.</h1>
-   <p class="en-alt" lang="en">A practice where you feel at ease.</p>
    <p class="unvan">Doç. Dr. Esra Özbaşlı · Kadın Hastalıkları ve Doğum Uzmanı</p>
    <p class="giris">Nişantaşı'nda gebelik takibi, minimal jinekolojik cerrahi, menopoz, ürojinekoloji ve aile planlaması. Türkçe ve İngilizce muayene.</p>
    <div class="dugmeler">
@@ -207,7 +178,7 @@ footer a:hover{color:var(--altin)}
     <a class="btn cizgi" href="https://wa.me/905307754276"><svg><use href="#wa"/></svg>WhatsApp'tan yazın</a>
    </div>
   </div>
-  <nav class="menu" aria-label="Ana menü"><a href="#alanlar">Uzmanlık alanları</a><a href="#ozgecmis">Özgeçmiş</a><a href="#yurtdisi" lang="en">International patients</a><a href="#">Videolar</a><a href="#iletisim">İletişim</a></nav>
+  <nav class="menu" aria-label="Ana menü"><a href="#alanlar">Uzmanlık alanları</a><a href="#ozgecmis">Özgeçmiş</a><a href="#">Videolar</a><a href="#">Sağlık bloğu</a><a href="#iletisim">İletişim</a></nav>
  </div>
  <div class="gorsel"><img src="../assets/portre.jpg" alt="Doç. Dr. Esra Özbaşlı Nişantaşı'ndaki muayenehanesinde"></div>
 </section>
@@ -225,22 +196,6 @@ footer a:hover{color:var(--altin)}
    <a href="#"><svg class="ik" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M20 34s-12-7-12-16a7 7 0 0 1 12-5 7 7 0 0 1 12 5c0 9-12 16-12 16z"/></svg><h3>Genital estetik</h3><p>Genital estetik cerrahi ve vajinal gençleştirme.</p><svg class="ok"><use href="#ok"/></svg></a>
    <a href="#"><svg class="ik" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><rect x="9" y="8" width="22" height="24" rx="3"/><path d="M14 16h12M14 22h8"/></svg><h3>Aile planlaması</h3><p>Size uygun kontrasepsiyon yöntemi.</p><svg class="ok"><use href="#ok"/></svg></a>
   </div>
- </div>
-</section>
-
-<section class="yurtdisi" id="yurtdisi" aria-labelledby="yd-b" lang="en">
- <div class="kap">
-  <div class="ust-sira">
-   <div><h2 id="yd-b">Coming from abroad?</h2><p class="tr" lang="tr">Yurtdışından gelen hastalar için muayene ve tedavi süreci.</p></div>
-   <div class="rozet"><div><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="16" r="9"/><path d="M14 23l-3 11 9-4 9 4-3-11"/></svg><b>Health Tourism Authorisation</b><span>Republic of Türkiye, Ministry of Health</span></div></div>
-  </div>
-  <ol class="adimlar">
-   <li><h3>Write before you travel</h3><p>Send a message on WhatsApp or by e-mail and share any previous reports.</p></li>
-   <li><h3>Consultation in English</h3><p>Dr. Özbaşlı examines you at her practice in Nişantaşı, Istanbul.</p></li>
-   <li><h3>Treatment</h3><p>Including minimally invasive laparoscopic, hysteroscopic and robotic surgery when needed.</p></li>
-   <li><h3>Follow-up</h3><p>Your check-ups and follow-up plan are discussed before you return home.</p></li>
-  </ol>
-  <div class="en-video"><h3 class="k">Watch Dr. Özbaşlı in English</h3><div class="s"><a href="https://www.youtube.com/watch?v=kXhh0bebSfc"><div class="kapak"><img src="https://i.ytimg.com/vi/kXhh0bebSfc/hqdefault.jpg" alt="" loading="lazy"></div><b>Fibroids? You may not need a hysterectomy</b></a><a href="https://www.youtube.com/watch?v=LCd0TlRzFGY"><div class="kapak"><img src="https://i.ytimg.com/vi/LCd0TlRzFGY/hqdefault.jpg" alt="" loading="lazy"></div><b>Bleeding on HRT: when should you worry?</b></a><a href="https://www.youtube.com/watch?v=jmZZVD7Qlak"><div class="kapak"><img src="https://i.ytimg.com/vi/jmZZVD7Qlak/hqdefault.jpg" alt="" loading="lazy"></div><b>What is vaginoplasty? Who it's for and what the process involves</b></a></div></div>
  </div>
 </section>
 
@@ -262,15 +217,32 @@ footer a:hover{color:var(--altin)}
    <li><b>2009</b><p>Ardahan Göle Devlet Hastanesi'nde mecburi hizmet</p></li>
    <li><b>2023</b><p>Nişantaşı'nda kendi muayenehanesi</p></li>
   </ol>
+  <div class="belge">
+   <svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="20" cy="16" r="9"/><path d="M14 23l-3 11 9-4 9 4-3-11"/></svg>
+   <div><h3>Yurtdışı Hasta Turizmi Belgesi</h3><p>T.C. Sağlık Bakanlığı tarafından yetkilendirildi. Muayenehanede yabancı hastaların takip ve tedavisi de yapılıyor.</p></div>
+   <span class="dil-rozet">TR · EN</span>
+  </div>
  </div>
 </section>
 
+<section class="sss" aria-labelledby="ss-b">
+ <div class="kap">
+  <div class="sol"><h2 id="ss-b">Sık sorulan sorular</h2><p>Daha fazlası için sağlık bloğuna ve YouTube videolarına göz atabilirsiniz.</p></div>
+  <div>
+   <details open><summary>Menopoz belirtileri nelerdir?</summary><p>Menopoz belirtileri arasında adet düzensizlikleri, sıcak basmaları, gece terlemeleri, uyku sorunları, vajinal kuruluk ve duygusal değişiklikler yer alır.</p></details>
+   <details><summary>Pap smear testi nedir ve ne sıklıkla yaptırılmalıdır?</summary><p>Yanıtı sağlık bloğunda okuyabilirsiniz. <a href="#">Yazıya gidin</a></p></details>
+   <details><summary>Gebelik belirtileri nelerdir?</summary><p>Yanıtı sağlık bloğunda okuyabilirsiniz. <a href="#">Yazıya gidin</a></p></details>
+   <details><summary>Gebelikte hangi vitaminleri almalıyım?</summary><p>Yanıtı sağlık bloğunda okuyabilirsiniz. <a href="#">Yazıya gidin</a></p></details>
+   <details><summary>Doğumdan sonra ne zaman işe dönebilirim?</summary><p>Yanıtı sağlık bloğunda okuyabilirsiniz. <a href="#">Yazıya gidin</a></p></details>
+  </div>
+ </div>
+</section>
 
 <section class="iletisim" id="iletisim" aria-labelledby="il-b">
  <div class="kap">
   <div>
    <h2 id="il-b">Randevu ve iletişim</h2>
-   <p class="alt-yazi">Muayenehane Harbiye'de, Nişantaşı ile Taksim arasında. Ziyaret edebilir, arayabilir ya da e-posta gönderebilirsiniz.</p>
+   <p class="alt-yazi">Muayenehaneyi ziyaret edebilir, arayabilir ya da e-posta gönderebilirsiniz.</p>
    <ul>
     <li><a href="tel:+905307754276"><small>Telefon</small><span>+90 530 775 42 76</span></a></li>
     <li><a href="mailto:info@docdresraozbasli.com"><small>E-posta</small><span>info@docdresraozbasli.com</span></a></li>
