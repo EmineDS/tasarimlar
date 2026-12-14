@@ -153,6 +153,39 @@ footer a:hover{color:var(--altin)}
  section{padding:80px 0}
 }
 @media (prefers-reduced-motion:reduce){.serit{overflow-x:auto}.serit .iz{animation:none}.cizik li span::after{transform:scaleX(1);transition:none}html{scroll-behavior:auto}.alanlar .liste a{transition:none}}
+
+/* ===== etkileşim ===== */
+.btn{transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(40,28,20,.18)}
+.btn svg{transition:transform .3s}
+.btn:hover svg{transform:rotate(-12deg) scale(1.1)}
+html.hareket .gz{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+html.hareket .gz.gor{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.hareket .gz{opacity:1;transform:none;transition:none}.btn:hover,.btn:hover svg{transform:none}}
+
+.serit:hover .iz{animation-play-state:paused}
+.serit span{transition:background .25s,color .25s,border-color .25s}
+.serit span:hover{background:var(--altin);color:var(--espresso);border-color:var(--altin)}
+.hero .gorsel{overflow:hidden}
+.hero .gorsel img{animation:yakin 22s ease-in-out infinite alternate}
+@keyframes yakin{from{transform:scale(1)}to{transform:scale(1.07) translateX(-1.5%)}}
+.alanlar .liste a{position:relative;isolation:isolate}
+.alanlar .liste a::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(201,164,101,.16),transparent 70%);transform:scaleX(0);transform-origin:left;transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.alanlar .liste a:hover::before{transform:scaleX(1)}
+.alanlar .liste svg.ik,.alanlar .ok{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.alanlar .liste a:hover svg.ik{transform:rotate(-10deg) scale(1.1)}
+.alanlar .liste a:hover .ok{transform:translateX(8px)}
+.zaman{border-top:0;position:relative}
+.zaman::before{content:"";position:absolute;left:0;top:0;height:1px;width:100%;background:var(--altin);opacity:.6;transform:scaleX(0);transform-origin:left;transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.zaman.acik::before{transform:scaleX(1)}
+.zaman li::before{transform:scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.zaman.acik li::before{transform:scale(1)}
+.zaman.acik li:nth-child(2)::before{transition-delay:.3s}.zaman.acik li:nth-child(3)::before{transition-delay:.6s}.zaman.acik li:nth-child(4)::before{transition-delay:.9s}.zaman.acik li:nth-child(5)::before{transition-delay:1.2s}
+.zaman li b{display:inline-block;transition:transform .3s}
+.zaman li:hover b{transform:translateY(-4px)}
+.ozgecmis .belge{transition:border-color .3s,background .3s}
+.ozgecmis .belge:hover{border-color:var(--altin);background:rgba(201,164,101,.06)}
+@media (prefers-reduced-motion:reduce){.hero .gorsel img{animation:none}.zaman::before,.zaman li::before{transform:none;transition:none}}
 </style>
 </head>
 <body>
@@ -210,7 +243,7 @@ footer a:hover{color:var(--altin)}
 <section class="ozgecmis" id="ozgecmis" aria-labelledby="oz-b">
  <div class="kap">
   <div class="bas"><h2 id="oz-b">Doç. Dr. Esra Özbaşlı</h2><p>Cerrahpaşa'dan Nişantaşı'ndaki muayenehaneye uzanan bir yol.</p></div>
-  <ol class="zaman">
+  <ol class="zaman" data-izle>
    <li><b>2002</b><p>İstanbul Üniversitesi Cerrahpaşa Tıp Fakültesi'nden mezuniyet</p></li>
    <li><b>İhtisas</b><p>Zeynep Kamil Kadın ve Çocuk Hastalıkları Eğitim ve Araştırma Hastanesi</p></li>
    <li><b>New York</b><p>New York Üniversitesi Jinekopatoloji Kliniği'nde gözlemci</p></li>
@@ -270,6 +303,14 @@ footer a:hover{color:var(--altin)}
  [...iz.children].forEach(k=>{const c=k.cloneNode(true);c.setAttribute('aria-hidden','true');iz.appendChild(c)});s.appendChild(iz)})(document.getElementById('serit'));
 const ci=document.getElementById('cizik');
 if('IntersectionObserver' in window){new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ci.classList.add('gor');o.disconnect()}},{threshold:.4}).observe(ci)}else ci.classList.add('gor');
+</script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('hareket');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('gor');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.bas, .alanlar .liste a, .zaman li, .belge, .sss .sol, .sss details, .iletisim .kap > *').forEach((el,i,a)=>{el.classList.add('gz');const k=[...el.parentNode.children].indexOf(el);el.style.transitionDelay=Math.min(k,6)*90+'ms';io.observe(el)});
+document.querySelectorAll('[data-izle]').forEach(el=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.classList.add('acik');o.disconnect()}},{threshold:.3}).observe(el));
+})();
 </script>
 </body>
 </html>

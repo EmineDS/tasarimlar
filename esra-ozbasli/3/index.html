@@ -158,6 +158,34 @@ footer a:hover{color:var(--altin)}
  .sekmeler{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* ===== etkileşim ===== */
+.btn{transition:background .25s,color .25s,border-color .25s,transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(40,28,20,.18)}
+.btn svg{transition:transform .3s}
+.btn:hover svg{transform:rotate(-12deg) scale(1.1)}
+html.hareket .gz{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
+html.hareket .gz.gor{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.hareket .gz{opacity:1;transform:none;transition:none}.btn:hover,.btn:hover svg{transform:none}}
+
+.halka-kap{position:relative;display:grid;place-items:center}
+.halka{position:absolute;width:calc(100% + 120px);height:auto;left:-60px;top:50%;transform:translateY(-50%);pointer-events:none;overflow:visible}
+.halka text{font-family:"Albert Sans",sans-serif;font-size:15px;font-weight:700;letter-spacing:.14em;fill:#7a5a26;stroke:var(--sampanya);stroke-width:5px;stroke-linejoin:round;paint-order:stroke}
+.sahne .pencere img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.sahne .pencere:hover img{transform:scale(1.05)}
+.sahne .yan>div{transition:transform .35s}
+.sahne .yan.sol>div:hover{transform:translateX(6px)}
+.sahne .yan.sag>div:hover{transform:translateX(-6px)}
+.donem a{transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.donem a:hover{transform:translateY(-8px);box-shadow:0 26px 50px rgba(43,34,32,.22)}
+.donem a img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.donem a:hover img{transform:scale(1.08)}
+.donem span{transition:gap .3s}
+.donem a:hover span{gap:14px}
+.sekmeler button{transition:border-color .2s,background .2s,color .2s,transform .2s}
+.sekmeler button:hover{transform:translateY(-2px)}
+@media (max-width:700px){.halka{width:calc(100% + 60px);left:-30px}.halka text{font-size:17px}}
+@media (prefers-reduced-motion:reduce){.donem a:hover,.donem a:hover img{transform:none}}
 </style>
 </head>
 <body>
@@ -185,7 +213,8 @@ footer a:hover{color:var(--altin)}
   </div>
   <div class="sahne">
    <div class="yan sol"><div><b>Cerrahpaşa</b><span>Tıp Fakültesi mezunu</span></div><div><b>Zeynep Kamil</b><span>Uzmanlık eğitimi</span></div></div>
-   <div class="pencere"><img src="../assets/portre.jpg" alt="Doç. Dr. Esra Özbaşlı Nişantaşı'ndaki muayenehanesinde"></div>
+   <div class="halka-kap"><div class="pencere"><img src="../assets/portre.jpg" alt="Doç. Dr. Esra Özbaşlı Nişantaşı'ndaki muayenehanesinde"></div>
+   <svg class="halka" viewBox="0 0 500 640" aria-hidden="true"><defs><path id="elips" d="M250,22 a226,298 0 1,1 -0.1,0"/></defs><text><textPath href="#elips" startOffset="0">Kadın Hastalıkları ve Doğum ✦ Nişantaşı, İstanbul ✦ </textPath></text></svg></div>
    <div class="yan sag"><div><b>Nişantaşı</b><span>Muayenehane, 2023'ten beri</span></div><div><b>Türkçe · English</b><span>Yabancı hasta takibi</span></div></div>
   </div>
  </div>
@@ -285,6 +314,25 @@ const s=[...document.querySelectorAll('[role=tab]')];
 function sec(t){s.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})}
 document.querySelectorAll('[data-sekme]').forEach(a=>a.addEventListener('click',()=>sec(document.getElementById(a.dataset.sekme))));
 s.forEach((t,i)=>{t.addEventListener('click',()=>sec(t));t.addEventListener('keydown',e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=s[(i+d+s.length)%s.length];sec(n);n.focus()}})});
+</script>
+<script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;
+document.documentElement.classList.add('hareket');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('gor');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.bas, .donem a, .ozgecmis .kap > *, .sss details, .iletisim .kap > *').forEach((el,i,a)=>{el.classList.add('gz');const k=[...el.parentNode.children].indexOf(el);el.style.transitionDelay=Math.min(k,6)*90+'ms';io.observe(el)});
+document.querySelectorAll('[data-izle]').forEach(el=>new IntersectionObserver((es,o)=>{if(es[0].isIntersecting){el.classList.add('acik');o.disconnect()}},{threshold:.3}).observe(el));
+})();
+</script>
+<script>
+(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){const tp=document.querySelector('.halka textPath'),yol=document.getElementById('elips');if(!tp)return;
+const tx=tp.parentNode,birim=tp.textContent,L=yol.getTotalLength();
+const olc=document.createElementNS('http://www.w3.org/2000/svg','text');olc.setAttribute('x',0);olc.setAttribute('y',-50);olc.textContent=birim+birim;tx.parentNode.appendChild(olc);
+let ls=parseFloat(getComputedStyle(tx).letterSpacing)||0;olc.style.letterSpacing=ls+'px';
+const k=Math.max(1,Math.floor(L/(olc.getComputedTextLength()/2))),u=L/k;
+for(let j=0;j<4;j++){ls+=(2*u-olc.getComputedTextLength())/(2*birim.length);olc.style.letterSpacing=ls+'px'}
+olc.remove();tx.style.letterSpacing=ls+'px';tp.textContent=birim.repeat(k+2);tp.setAttribute('startOffset',-u);
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+let t0=null;function ad(t){if(t0===null)t0=t;tp.setAttribute('startOffset',-u-(((t-t0)/1000*14)%u));requestAnimationFrame(ad)}requestAnimationFrame(ad)});
 </script>
 </body>
 </html>
