@@ -302,6 +302,11 @@ footer .not{grid-column:1/-1;border-top:1px solid #3a3733;padding-top:20px;font-
 <script>
 const s=document.getElementById('serit');
 document.querySelectorAll('.oklar button').forEach(b=>b.addEventListener('click',()=>s.scrollBy({left:b.dataset.yon*s.clientWidth*.68,behavior:'smooth'})));
+function otoKay(s){let dur=false;['mouseenter','focusin','touchstart'].forEach(e=>s.addEventListener(e,()=>dur=true));['mouseleave','focusout'].forEach(e=>s.addEventListener(e,()=>dur=false));
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ setInterval(()=>{if(dur||document.hidden)return;const k=s.firstElementChild.getBoundingClientRect().width+20;
+  if(s.scrollLeft+s.clientWidth>=s.scrollWidth-5)s.scrollTo({left:0,behavior:'smooth'});else s.scrollBy({left:k,behavior:'smooth'})},4500)}
+otoKay(s);
 const c=document.getElementById('cerez');
 if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
 c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('cerez',1);c.hidden=true}));

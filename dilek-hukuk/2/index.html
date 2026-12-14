@@ -98,8 +98,9 @@ section{padding:88px 0}
 .ilkeler b{display:block}
 .ilkeler span{color:var(--ikinci);font-size:15.5px}
 
-.yorum-izgara{columns:3 320px;column-gap:20px}
-.yorum{break-inside:avoid;margin-bottom:20px;display:block;text-decoration:none;border:1.5px solid var(--cizgi);border-radius:6px;padding:24px}
+.yorum-izgara{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 40px)/3);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.yorum-izgara::-webkit-scrollbar{display:none}
+.yorum{scroll-snap-align:start;display:block;text-decoration:none;border:1.5px solid var(--cizgi);border-radius:6px;padding:24px}
 .yorum .yildiz{font-size:15px}
 .yorum q{quotes:none;display:block;margin:10px 0 16px}
 .yorum b{display:block;font-size:15px}
@@ -138,6 +139,7 @@ footer a:hover{color:#fff}
  header nav,.serit-ust .sag{display:none}
  .hero .kap,.hakkinda .kap,.iletisim .kap{grid-template-columns:1fr}
  .izgara{grid-template-columns:1fr 1fr}
+ .yorum-izgara{grid-auto-columns:85%}
 }
 @media (max-width:560px){
  .kap{padding:0 20px}
@@ -244,7 +246,7 @@ footer a:hover{color:#fff}
    <h2 id="yor-b">Müvekkillerimiz ne diyor?</h2>
    <a class="google" href="https://share.google/l6IkGMTKzlNFVFIZG"><strong>4,9</strong><span><span class="yildiz" aria-hidden="true">★★★★★</span><small>Google yorumlarının tamamı</small></span></a>
   </div>
-  <div class="yorum-izgara">
+  <div class="yorum-izgara" id="serit">
    <a class="yorum" href="https://share.google/l6IkGMTKzlNFVFIZG"><span class="yildiz" aria-hidden="true">★★★★★</span><q>5 yıllık çalıştığım firmadan tazminatımı alamıyordum. Bu hukuk bürosuna ulaştıktan sonra beni gayet iyi bir şekilde yönlendirdiler.</q><b>Furkan Koç</b><small>1 ay önce</small></a>
    <a class="yorum" href="https://share.google/l6IkGMTKzlNFVFIZG"><span class="yildiz" aria-hidden="true">★★★★★</span><q>Yasin Bey'e çok teşekkür ederim. Danıştığım konularda bana çok açıklayıcı bir şekilde yardımcı oldu.</q><b>Enishan Uzakgören</b><small>9 ay önce</small></a>
    <a class="yorum" href="https://share.google/l6IkGMTKzlNFVFIZG"><span class="yildiz" aria-hidden="true">★★★★★</span><q>Sadece bir soru sormak için rastgele internetten bulup aradığım bir hattı. Beni güzelce dinleyerek kısa, öz ve net yanıtlar verdiler.</q><b>Senem Yurtseven</b><small>2 hafta önce</small></a>
@@ -287,6 +289,11 @@ document.getElementById('form').addEventListener('submit',e=>{
  const t=`Merhaba, ben ${f.ad.value||'-'}. Konu: ${f.konu.value}. ${f.mesaj.value}`;
  window.open('https://wa.me/905015142534?text='+encodeURIComponent(t),'_blank');
 });
+function otoKay(s){let dur=false;['mouseenter','focusin','touchstart'].forEach(e=>s.addEventListener(e,()=>dur=true));['mouseleave','focusout'].forEach(e=>s.addEventListener(e,()=>dur=false));
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ setInterval(()=>{if(dur||document.hidden)return;const k=s.firstElementChild.getBoundingClientRect().width+20;
+  if(s.scrollLeft+s.clientWidth>=s.scrollWidth-5)s.scrollTo({left:0,behavior:'smooth'});else s.scrollBy({left:k,behavior:'smooth'})},4500)}
+otoKay(document.getElementById('serit'));
 const c=document.getElementById('cerez');
 if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
 c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('cerez',1);c.hidden=true}));
