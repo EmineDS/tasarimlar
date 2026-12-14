@@ -7,196 +7,186 @@
 <title>Av. Asuman Çekiç · SV Hukuk & Danışmanlık · Maltepe</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--koyu:#2b2416;--pirinc:#8a671c;--altin:#e8c052;--bal:#f6e7bd;--zemin:#ffffff;--tas:#f3f2ee;--yazi:#231f17;--ikinci:#4a4436;--cizgi:#e2dfd6}
+:root{--lac:#1d2b4d;--lac2:#263a66;--lac3:#121c33;--bej:#c9ab72;--altin:#e8c052;--zemin:#f4f5f8;--yazi:#1d2235;--ikinci:#454b60;--acik:#b9c6e6}
 html{scroll-behavior:smooth}
-body{font-family:"Public Sans",system-ui,sans-serif;color:var(--yazi);background:var(--zemin);font-size:17px;line-height:1.7}
+body{font-family:"Nunito Sans",system-ui,sans-serif;color:var(--yazi);background:#fff;font-size:16.5px;line-height:1.7}
 a{color:inherit}
-.kap{max-width:1200px;margin:0 auto;padding:0 32px}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.015em}
-.ust{background:var(--koyu)}
-.ust .kap{display:flex;align-items:center;justify-content:space-between;height:84px}
-.ust img{height:46px;display:block}
-.ust nav{display:flex;gap:34px;align-items:center}
-.ust nav a{color:#efe9da;text-decoration:none;font-size:15.5px;font-weight:500}
-.ust nav a:hover{color:var(--altin)}
-.ust nav .tel{color:var(--altin);font-weight:700}
-.hero{padding:96px 0 0}
-.hero .kap{display:grid;grid-template-columns:1.5fr 1fr;gap:64px;align-items:end}
-.hero h1{font-size:clamp(2.6rem,5.4vw,4.7rem)}
-.hero .sag p{color:var(--ikinci);font-size:1.12rem;margin-bottom:26px}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:6px;font-weight:700;text-decoration:none;font-size:16px;background:var(--koyu);color:#fff}
-.btn:hover{background:var(--pirinc)}
-.btn.acik{background:transparent;color:var(--koyu);border:1.5px solid var(--koyu)}
-.btn.acik:hover{background:var(--koyu);color:#fff}
-.rakam{margin-top:80px;border-top:1px solid var(--cizgi);border-bottom:1px solid var(--cizgi)}
-.rakam .kap{display:grid;grid-template-columns:repeat(3,1fr)}
-.rakam div{padding:34px 0 34px 0}
-.rakam div+div{padding-left:36px;border-left:1px solid var(--cizgi)}
-.rakam b{font-family:Newsreader,serif;font-weight:500;font-size:2.6rem;display:block;line-height:1.1;color:var(--pirinc)}
-.rakam span{color:var(--ikinci)}
-section.b{padding:110px 0}
-.tanis{background:var(--tas)}
-.tanis .kap{display:grid;grid-template-columns:.85fr 1.15fr;gap:80px;align-items:center}
-.tanis img{width:100%;border-radius:4px;display:block;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;box-shadow:24px 24px 0 var(--bal)}
-.tanis h2,.alanlar h2,.sss h2{font-size:clamp(2rem,3.4vw,2.9rem);margin-bottom:22px}
-.tanis p{color:var(--ikinci);margin-bottom:16px;font-size:1.06rem}
-.tanis .imza{font-family:Newsreader,serif;font-size:1.35rem;color:var(--yazi);margin-top:26px}
-.tanis .imza small{display:block;font-family:"Public Sans",sans-serif;font-size:14.5px;color:var(--ikinci)}
-.alanlar .ust-satir{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:46px}
-.alanlar .ust-satir p{max-width:440px;color:var(--ikinci)}
-.satir{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:40px;padding:40px 0;border-top:1px solid var(--cizgi)}
-.satir:last-of-type{border-bottom:1px solid var(--cizgi)}
-.satir h3{font-size:1.9rem}
-.satir p{color:var(--ikinci)}
-.satir ul{list-style:none;columns:1}
-.satir li{padding:5px 0;border-bottom:1px dotted var(--cizgi);font-weight:500;font-size:15.5px}
-.satir li:last-child{border-bottom:0}
-.alanlar .diger{margin-top:30px;color:var(--ikinci)}
-.sss{background:var(--tas)}
-.sss .kap{display:grid;grid-template-columns:.8fr 1.2fr;gap:80px}
-details{border-bottom:1px solid var(--cizgi);padding:22px 0}
-details:first-of-type{border-top:1px solid var(--cizgi)}
-summary{cursor:pointer;font-family:Newsreader,serif;font-size:1.35rem;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::after{content:"+";color:var(--pirinc);font-size:1.6rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin-top:12px;color:var(--ikinci)}
-.son{background:var(--koyu);color:#fff;padding:100px 0}
-.son .kap{display:grid;grid-template-columns:1.2fr 1fr;gap:70px;align-items:start}
-.son h2{font-size:clamp(2.1rem,3.8vw,3.2rem);margin-bottom:22px}
-.son p{color:#e3dccb;font-size:1.1rem;margin-bottom:30px}
-.son .btn{background:var(--altin);color:var(--koyu)}
-.son .btn:hover{background:var(--bal)}
-.son .btn.acik{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
-.son dl{display:grid;gap:24px;border-left:1px solid rgba(232,192,82,.35);padding-left:36px}
-.son dt{color:var(--altin);font-weight:700;font-size:14px}
-.son dd{font-size:1.06rem;color:#f3eee2}
-.son dd a{text-decoration:none}
-.son dd a:hover{color:var(--altin)}
-footer{background:#1f1a10;color:#c9c1ad;font-size:14.5px}
-footer .kap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;padding-top:28px;padding-bottom:28px;align-items:center}
-footer img{height:34px}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--pirinc);outline-offset:3px}
-@media (max-width:980px){
- .ust nav a:not(.tel){display:none}
- .hero .kap,.tanis .kap,.sss .kap,.son .kap{grid-template-columns:1fr;gap:44px}
- .hero{padding-top:64px}
- .rakam .kap{grid-template-columns:1fr}
- .rakam div+div{padding-left:0;border-left:0;border-top:1px solid var(--cizgi)}
- .satir{grid-template-columns:1fr;gap:16px}
- .alanlar .ust-satir{flex-direction:column;align-items:start}
- section.b{padding:76px 0}
- .tanis img{max-width:420px}
- .son dl{border-left:0;padding-left:0}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;font-weight:400;line-height:1.25}
+.kap{max-width:1180px;margin:0 auto;padding:0 28px}
+.btn{display:inline-block;background:var(--bej);color:var(--lac3);text-decoration:none;font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;padding:12px 26px}
+.btn:hover{background:var(--altin)}
+.alt-baslik{font-family:"Libre Baskerville",serif;color:var(--lac2);font-size:1.05rem;margin-top:6px}
+/* üst şerit + menü */
+.serit{background:var(--lac3);color:#dfe5f3;font-size:14px}
+.serit .kap{display:flex;justify-content:flex-end;gap:10px;padding-top:8px;padding-bottom:8px}
+.serit b{color:var(--altin);font-family:"Libre Baskerville",serif;font-size:1.1rem;font-weight:400}
+header{background:var(--lac);position:sticky;top:0;z-index:10}
+header .kap{display:flex;justify-content:space-between;align-items:center;height:92px}
+header img{height:50px;display:block}
+header nav{display:flex;gap:28px}
+header nav a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+header nav a:hover{color:var(--altin)}
+/* hero */
+.hero{position:relative;background:url(../assets/doku-tas.jpg) center/cover;color:#fff;text-align:center;padding:120px 0 130px}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,28,51,.82),rgba(18,28,51,.7))}
+.hero .kap{position:relative}
+.hero h1{font-size:clamp(2rem,4vw,3.1rem);margin-bottom:10px}
+.hero .alt{font-family:"Libre Baskerville",serif;color:var(--acik);font-size:clamp(1.1rem,2vw,1.4rem);margin-bottom:28px}
+.hero p{max-width:640px;margin:0 auto 30px;color:#e6ebf6;font-size:1.08rem}
+.cizgi-bant{height:10px;position:relative}
+.cizgi-bant::before{content:"";position:absolute;left:0;top:0;width:35%;height:6px;background:var(--lac)}
+.cizgi-bant::after{content:"";position:absolute;right:0;bottom:0;width:22%;height:4px;background:var(--bej)}
+/* tanıtım paneli */
+.panel-bolum{padding:70px 0 40px;background:linear-gradient(180deg,#fff,var(--zemin))}
+.panel{background:var(--lac2);color:#fff;display:grid;grid-template-columns:1.1fr .9fr;gap:50px;padding:56px 54px;border-left:6px solid var(--bej)}
+.panel h2{font-size:clamp(1.6rem,2.6vw,2.1rem)}
+.panel .alt-baslik{color:var(--acik);margin-bottom:22px}
+.panel p{color:#e3e8f4;margin-bottom:14px;font-size:15.5px}
+.panel .ilke{border-left:1px solid rgba(255,255,255,.25);padding-left:44px;display:flex;flex-direction:column;justify-content:center}
+.panel .ilke .tirnak{font-family:"Libre Baskerville",serif;font-size:3.5rem;line-height:1;color:var(--bej)}
+.panel .ilke blockquote{font-family:"Libre Baskerville",serif;font-size:1.25rem;line-height:1.55;margin:8px 0 16px}
+.panel .ilke cite{font-style:normal;color:var(--acik);font-size:14.5px}
+/* tanışın + neden */
+.tanis{padding:90px 0;background:var(--zemin)}
+.tanis .kap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.foto{position:relative;padding-bottom:90px;max-width:440px}
+.foto img{width:260px;height:320px;object-fit:cover;object-position:50% 28%;display:block;margin-left:30px;border:6px solid #fff;box-shadow:0 14px 30px rgba(18,28,51,.15)}
+.foto .kart{position:absolute;left:0;bottom:0;right:0;background:var(--lac);color:#fff;text-align:center;padding:30px 24px 28px;border-top:5px solid var(--bej)}
+.foto .kart h3{font-size:1.45rem;margin-bottom:6px}
+.foto .kart p{color:var(--acik);font-size:14.5px;margin-bottom:16px}
+.neden h2{font-size:clamp(1.6rem,2.6vw,2.1rem);color:var(--lac)}
+.neden .alt-baslik{margin-bottom:28px}
+.madde{display:grid;grid-template-columns:44px 1fr;gap:16px;margin-bottom:24px}
+.madde svg{width:34px;height:34px;stroke:var(--lac2);fill:none;stroke-width:1.5}
+.madde h3{font-family:"Nunito Sans",sans-serif;font-weight:700;color:var(--lac2);font-size:1.1rem}
+.madde p{color:var(--ikinci);font-size:15px}
+/* alanlar */
+.yardim{position:relative;background:url(../assets/doku-tas.jpg) center/cover;padding:100px 0;color:#fff}
+.yardim::before{content:"";position:absolute;inset:0;background:rgba(18,28,51,.88)}
+.yardim .kap{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.yardim h2{font-size:clamp(1.6rem,2.6vw,2.1rem);margin-bottom:20px}
+.yardim p{color:#e0e6f3;margin-bottom:16px;font-size:15.5px}
+.kutu{background:rgba(244,245,248,.94);color:var(--yazi);padding:40px 36px;text-align:center}
+.kutu h2{color:var(--lac);margin-bottom:4px}
+.kutu .alt-baslik{margin-bottom:24px}
+.kutu .izgara{display:grid;grid-template-columns:1fr 1fr;border:1px solid #c9cfdc}
+.kutu .izgara div{padding:24px 12px;border:1px solid #c9cfdc}
+.kutu svg{width:34px;height:34px;stroke:var(--lac2);fill:none;stroke-width:1.5;margin-bottom:8px}
+.kutu .izgara b{display:block;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--lac)}
+/* kapanış */
+.kapanis{padding:90px 0 0;text-align:center}
+.kapanis h2{font-size:clamp(1.6rem,2.8vw,2.3rem);color:var(--lac);margin-bottom:46px}
+.kapanis .kap{display:grid;grid-template-columns:1fr 1.4fr;gap:50px;align-items:center;text-align:center}
+.kapanis .bilgi .logo-kutu{background:var(--lac);display:inline-block;padding:16px 20px;margin-bottom:20px}
+.kapanis .bilgi .logo-kutu img{height:46px;display:block}
+.kapanis .bilgi p{color:var(--ikinci);font-size:15.5px}
+.kapanis .bilgi a{color:var(--lac2);font-weight:700}
+.kapanis iframe{width:100%;height:340px;border:0;display:block}
+.kapanis .alt-serit{margin-top:60px;background:var(--lac);color:#fff;font-family:"Libre Baskerville",serif;padding:16px;font-size:1.05rem}
+footer{background:var(--lac3);color:#b7c0d6;font-size:14px;text-align:center;padding:22px 20px}
+a:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
+@media (max-width:960px){
+ header nav{display:none}
+ .panel,.tanis .kap,.yardim .kap,.kapanis .kap{grid-template-columns:1fr;gap:36px}
+ .panel{padding:40px 28px}
+ .panel .ilke{border-left:0;padding-left:0;border-top:1px solid rgba(255,255,255,.25);padding-top:28px}
+ .hero{padding:80px 0 90px}
 }
-@media (max-width:520px){.kap{padding:0 20px}.ust img{height:34px}}
+@media (max-width:520px){.kap{padding:0 18px}header img{height:38px}.foto img{margin-left:auto;margin-right:auto}}
 </style>
 </head>
 <body>
-<header class="ust">
+<div class="serit"><div class="kap">Görüşme için arayın: <b>0542 553 90 26</b></div></div>
+<header>
  <div class="kap">
   <a href="#"><img src="../assets/logo.png" alt="Av. Asuman Çekiç, SV Hukuk & Danışmanlık"></a>
-  <nav>
-   <a href="#tanis">Asuman Çekiç</a>
-   <a href="#alanlar">Çalışma alanları</a>
-   <a href="#sss">Sık sorulanlar</a>
-   <a class="tel" href="tel:+905425539026">0542 553 90 26</a>
-  </nav>
+  <nav><a href="#">Ana sayfa</a><a href="#tanis">Asuman Çekiç</a><a href="#alanlar">Çalışma alanları</a><a href="#iletisim">İletişim</a></nav>
  </div>
 </header>
 
 <section class="hero">
  <div class="kap">
-  <h1>Hukuku hem kürsüden hem savunma tarafından bilen bir avukat.</h1>
-  <div class="sag">
-   <p>Av. Asuman Çekiç, savcılık, hakimlik ve Yargıtay tetkik hakimliğinden sonra Maltepe'de avukatlık yapıyor. Ceza, aile, miras ve iş davalarında sizi temsil ediyor.</p>
-   <a class="btn" href="#iletisim">Görüşme ayarlayın</a>
-  </div>
- </div>
- <div class="rakam">
-  <div class="kap">
-   <div><b>15 yıl</b><span>hakimlik tecrübesi</span></div>
-   <div><b>Yargıtay</b><span>tetkik hakimi olarak görev</span></div>
-   <div><b>2000</b><span>yılından beri ruhsatlı hukukçu</span></div>
-  </div>
+  <h1>Savcılık ve hakimlikten gelen tecrübe</h1>
+  <div class="alt">Maltepe'deki bürosunda müvekkillerinin yanında</div>
+  <p>Ceza, aile, miras ve iş davalarında 15 yıllık hakimlik ve Yargıtay tetkik hakimliği tecrübesiyle temsil.</p>
+  <a class="btn" href="#iletisim">Görüşme ayarlayın</a>
  </div>
 </section>
+<div class="cizgi-bant"></div>
 
-<section class="b tanis" id="tanis">
+<section class="panel-bolum">
  <div class="kap">
-  <img src="../assets/portre.jpg" alt="Av. Asuman Çekiç">
-  <div>
-   <h2>Asuman Çekiç ile tanışın</h2>
-   <p>1975'te Sivas'ta doğdu, okul yıllarını orada tamamladı. 1993'te İzmir Dokuz Eylül Üniversitesi Hukuk Fakültesi'ne girdi ve 2000'de avukatlık ruhsatını aldı.</p>
-   <p>Ardından Türkiye'nin farklı bölgelerinde savcı ve hakim olarak çalıştı. Uzun yıllar ceza hakimliği yaptı, hukuk mahkemelerinde de görev aldı. Yargıtay'da tetkik hakimi olarak yüksek mahkemenin dosyalara nasıl baktığını yakından gördü.</p>
-   <p>Bugün bu tecrübeyi müvekkillerinin tarafında kullanıyor. Mevzuat değişikliklerini ve yüksek mahkeme kararlarını takip ederek her dosyada çözüm odaklı bir yol izliyor.</p>
-   <div class="imza">Av. Asuman Çekiç<small>SV Hukuk & Danışmanlık kurucusu</small></div>
-  </div>
- </div>
-</section>
-
-<section class="b alanlar" id="alanlar">
- <div class="kap">
-  <div class="ust-satir">
-   <h2>Çalışma alanları</h2>
-   <p>Ağırlık ceza davalarında. Aile, miras ve iş hukukunda da dava takibi ve danışmanlık veriliyor.</p>
-  </div>
-  <div class="satir">
-   <h3>Ceza hukuku</h3>
-   <p>Soruşturmanın ilk ifadesinden ağır ceza duruşmasına kadar savunma. Yıllarca ceza kürsüsünde oturmuş olmak, dosyayı mahkemenin göreceği gibi görmeyi sağlar.</p>
-   <ul><li>Ağır ceza ve asliye ceza davaları</li><li>Soruşturmada hazır bulunma</li><li>Çek ve icra ceza davaları</li><li>AYM ve AİHM bireysel başvuru</li></ul>
-  </div>
-  <div class="satir">
-   <h3>Aile ve miras</h3>
-   <p>Boşanmadan mirasın paylaşımına, ailenin en hassas dönemlerinde sakin ve açık bir rehberlik.</p>
-   <ul><li>Boşanma, nafaka, velayet</li><li>Veraset ve vasi tayini</li><li>Ortaklığın giderilmesi</li><li>Tapu iptali ve tescil</li></ul>
-  </div>
-  <div class="satir">
-   <h3>İş ve tazminat</h3>
-   <p>İşçi alacaklarından trafik kazasına, uğradığınız zararın karşılığını almak için dava takibi.</p>
-   <ul><li>Kıdem, ihbar ve işçi alacakları</li><li>Trafik kazası tazminatı</li><li>Maddi ve manevi tazminat</li><li>Kira ve tahliye davaları</li></ul>
-  </div>
-  <p class="diger">Ayrıca icra ve iflas, ticaret, tüketici, gayrimenkul, fikri mülkiyet ile yabancıların çalışma ve oturma izni konularında da destek veriliyor.</p>
- </div>
-</section>
-
-<section class="b sss" id="sss">
- <div class="kap">
-  <h2>Sık sorulanlar</h2>
-  <div>
-   <details open><summary>İlk görüşmede neler konuşuyoruz?</summary><p>Yaşadığınız durumu baştan sona dinliyoruz. Ardından hangi hukuki yolların açık olduğunu ve sürecin nasıl ilerleyeceğini sade bir dille anlatıyoruz.</p></details>
-   <details><summary>Görüşmeye hangi belgeleri getirmeliyim?</summary><p>Elinize ulaşan tebligatları, mahkeme ya da savcılık yazılarını, sözleşmeleri ve konuyla ilgili diğer belgeleri getirmeniz yeterli. Eksik belge olursa birlikte tamamlarız.</p></details>
-   <details><summary>Soruşturma aşamasında avukat gerekli mi?</summary><p>İfade verirken yanınızda bir müdafi bulundurma hakkınız var. Sürecin en başında doğru adım atmak, dosyanın sonraki aşamalarını da etkiler.</p></details>
-   <details><summary>Dava sürerken nasıl bilgi alırım?</summary><p>Duruşmalardan ve dosyadaki gelişmelerden sizi düzenli olarak haberdar ediyoruz. Sorularınızı telefonla ya da WhatsApp'tan iletebilirsiniz.</p></details>
-  </div>
- </div>
-</section>
-
-<section class="son" id="iletisim">
- <div class="kap">
-  <div>
-   <h2>Dosyanıza bir de hakimin gözüyle bakalım.</h2>
-   <p>Görüşme için arayabilir ya da WhatsApp'tan yazabilirsiniz.</p>
-   <div style="display:flex;gap:14px;flex-wrap:wrap">
-    <a class="btn" href="tel:+905425539026">Hemen arayın</a>
-    <a class="btn acik" href="https://wa.me/905425539026">WhatsApp'tan yazın</a>
+  <div class="panel">
+   <div>
+    <h2>Maltepe'de ceza avukatı</h2>
+    <div class="alt-baslik">Ceza, aile, miras ve iş hukukunda dava takibi</div>
+    <p>Hakkınızda bir soruşturma başladıysa ya da bir dava açmanız gerekiyorsa, atacağınız ilk adımlar sürecin geri kalanını belirler.</p>
+    <p>Av. Asuman Çekiç, savcı ve hakim olarak geçirdiği yıllarda bir dosyanın hem iddia hem de karar tarafını gördü. Bugün bu tecrübeyi müvekkillerinin tarafında kullanıyor. Mevzuat değişikliklerini ve Yargıtay kararlarını takip ederek her dosyada çözüm odaklı bir yol izliyor.</p>
+   </div>
+   <div class="ilke">
+    <span class="tirnak">“</span>
+    <blockquote>Meslek etiği kurallarından taviz vermeden kalıcılığı ve kaliteyi ilke ediniyoruz.</blockquote>
+    <cite>SV Hukuk & Danışmanlık</cite>
    </div>
   </div>
-  <dl>
-   <div><dt>Adres</dt><dd>Ritim İstanbul, Cevizli Mah. Zuhal Cad. No:46 A1 Blok D:350, Maltepe / İstanbul</dd></div>
-   <div><dt>Telefon</dt><dd><a href="tel:+905425539026">+90 542 553 90 26</a></dd></div>
-   <div><dt>E-posta</dt><dd><a href="mailto:info@svhukukdanismanlik.com">info@svhukukdanismanlik.com</a></dd></div>
-  </dl>
  </div>
 </section>
 
-<footer>
+<section class="tanis" id="tanis">
  <div class="kap">
-  <img src="../assets/logo.png" alt="SV Hukuk & Danışmanlık">
-  <span>Bu sitedeki bilgiler genel bilgilendirme amaçlıdır, hukuki görüş yerine geçmez.</span>
+  <div class="foto">
+   <img src="../assets/portre.jpg" alt="Av. Asuman Çekiç">
+   <div class="kart"><h3>Asuman Çekiç ile tanışın</h3><p>Avukatınız hakkında daha fazlasını öğrenin</p><a class="btn" href="#alanlar">Özgeçmiş</a></div>
+  </div>
+  <div class="neden">
+   <h2>Neden Asuman Çekiç?</h2>
+   <div class="alt-baslik">Mahkemeyi içeriden bilen bir avukat</div>
+   <div class="madde"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6zM8 21h8"/></svg><div><h3>15 yıl hakimlik</h3><p>Türkiye'nin farklı bölgelerinde savcı ve hakim olarak çalıştı, uzun yıllar ceza mahkemelerinde karar verdi.</p></div></div>
+   <div class="madde"><svg viewBox="0 0 24 24"><path d="M4 21h16M6 18V10M10 18V10M14 18V10M18 18V10M3 10l9-6 9 6z"/></svg><div><h3>Yargıtay tetkik hakimliği</h3><p>Yüksek mahkemede dosyaları inceledi. Yargıtay'ın kararlarını nasıl kurduğunu yakından biliyor.</p></div></div>
+   <div class="madde"><svg viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></svg><div><h3>Her aşamada bilgi</h3><p>Süreci sade bir dille anlatıyor, sorularınızı sabırla yanıtlıyor, gelişmelerden sizi haberdar ediyor.</p></div></div>
+  </div>
  </div>
-</footer>
+</section>
+
+<section class="yardim" id="alanlar">
+ <div class="kap">
+  <div>
+   <h2>Asuman Çekiç size nasıl yardımcı olabilir?</h2>
+   <p>1975 Sivas doğumlu. Dokuz Eylül Üniversitesi Hukuk Fakültesi'nden sonra 2000'de avukatlık ruhsatını aldı. Savcılık ve hakimliğin ardından Yargıtay'da tetkik hakimi olarak çalıştı. Ceza mahkemelerinin yanında hukuk mahkemelerinde de görev aldı.</p>
+   <p>Bugün Maltepe'deki bürosunda ceza davalarının yanında boşanma, miras, kira ve iş davalarını da takip ediyor. Anayasa Mahkemesi ve AİHM bireysel başvurularını da hazırlıyor.</p>
+   <a class="btn" href="#iletisim">Görüşme ayarlayın</a>
+  </div>
+  <div class="kutu">
+   <h2>Çalışma alanları</h2>
+   <div class="alt-baslik">Ceza davaları ağırlıklı</div>
+   <div class="izgara">
+    <div><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 7h6zM17 7l-3 7h6z"/></svg><b>Ceza</b></div>
+    <div><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M3 20c0-3 2.5-5 5-5s5 2 5 5M11 20c0-3 2.5-5 5-5s5 2 5 5"/></svg><b>Boşanma</b></div>
+    <div><svg viewBox="0 0 24 24"><path d="M4 10l8-6 8 6v10H4z"/><path d="M10 20v-6h4v6"/></svg><b>Miras ve tapu</b></div>
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg><b>İş hukuku</b></div>
+    <div><svg viewBox="0 0 24 24"><path d="M3 21V9l9-6 9 6v12M9 21v-6h6v6"/></svg><b>Kira ve tahliye</b></div>
+    <div><svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-6h-11z"/><circle cx="8" cy="18" r="2"/><circle cx="16" cy="18" r="2"/></svg><b>Tazminat</b></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="kapanis" id="iletisim">
+ <h2>Dosyanıza bir de hakimin gözüyle bakalım</h2>
+ <div class="kap">
+  <div class="bilgi">
+   <div class="logo-kutu"><img src="../assets/logo.png" alt="SV Hukuk & Danışmanlık"></div>
+   <p>Ritim İstanbul, Cevizli Mah. Zuhal Cad.<br>No:46 A1 Blok D:350<br>Maltepe / İstanbul</p>
+   <p style="margin-top:12px"><a href="tel:+905425539026">0542 553 90 26</a> · <a href="https://wa.me/905425539026">WhatsApp</a></p>
+   <p><a href="mailto:info@svhukukdanismanlik.com">info@svhukukdanismanlik.com</a></p>
+  </div>
+  <iframe title="Büronun haritadaki yeri" loading="lazy" src="https://www.google.com/maps?q=Ritim+%C4%B0stanbul+Zuhal+Cad.+No:46+Maltepe&output=embed"></iframe>
+ </div>
+ <div class="alt-serit">Ceza, aile, miras ve iş hukukunda temsil</div>
+</section>
+<footer>Bu sitedeki bilgiler genel bilgilendirme amaçlıdır, hukuki görüş yerine geçmez. © 2026 SV Hukuk & Danışmanlık</footer>
 </body>
 </html>
