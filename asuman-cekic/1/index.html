@@ -10,13 +10,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--zemin:#f8f4ee;--kahve:#3a2616;--pirinc:#8f6424;--altin:#e8c052;--yazi:#33241a;--ikinci:#5a4636;--cizgi:#dccbb6}
+:root{--zemin:#f8f4ee;--kahve:#4a1519;--pirinc:#8f6424;--altin:#e8c052;--yazi:#2f1a1a;--ikinci:#5a3e3c;--cizgi:#dfcbc0}
 html{scroll-behavior:smooth}
 body{font-family:Inter,system-ui,sans-serif;background:var(--zemin);color:var(--yazi);font-size:16.5px;line-height:1.65}
 a{color:inherit}
 .kap{max-width:1240px;margin:0 auto;padding:0 32px}
-.hero{position:relative;height:440px;background:url(../assets/doku-tas.jpg) center/cover;display:grid;place-items:center}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,18,8,.6),rgba(30,18,8,.3) 40%,rgba(30,18,8,.5))}
+.hero{position:relative;height:520px;background:url(../assets/doku-deri.jpg) center/cover;display:grid;place-items:center}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(30,6,8,.45),rgba(30,6,8,.1) 35%,rgba(30,6,8,.25))}
 .hero nav{position:absolute;top:0;left:0;right:0;z-index:2}
 .hero nav .kap{display:flex;justify-content:flex-end;gap:30px;padding-top:26px}
 .hero nav a{color:#fbf3e4;text-decoration:none;font-size:14.5px;font-weight:500}
@@ -38,7 +38,7 @@ a{color:inherit}
 .slogan i{color:var(--pirinc);font-weight:500}
 @keyframes kay{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.slogan .ser{animation:none}}
-.bant{max-width:1176px;margin:20px auto 0;height:460px;background:url(../assets/doku-tas.jpg) center/cover;display:grid;place-items:center}
+.bant{max-width:1176px;margin:20px auto 0;height:460px;background:url(../assets/doku-deri-orta.jpg) center/cover;display:grid;place-items:center}
 .bant .cam{background:rgba(248,244,238,.88);backdrop-filter:blur(6px);display:grid;grid-template-columns:150px 1fr;gap:30px;align-items:center;padding:30px 36px;max-width:640px;margin:0 24px}
 .bant img{width:150px;height:186px;object-fit:cover;object-position:50% 28%;display:block}
 .bant h2{font-family:Newsreader,serif;font-weight:400;font-size:1.65rem;line-height:1.25;color:var(--kahve);margin-bottom:8px}
@@ -54,7 +54,7 @@ a{color:inherit}
 .alanlar .ic p{color:var(--ikinci)}
 .alanlar .ic ul{list-style:none;columns:2;gap:24px}
 .alanlar .ic li{padding:4px 0;font-size:15px}
-footer{background:var(--kahve);color:#eadccb}
+footer{background:var(--kahve);color:#f0dcd6}
 footer .ust{display:grid;grid-template-columns:1fr 1fr 1.3fr 1.4fr;gap:40px;padding:70px 32px 50px;max-width:1240px;margin:0 auto}
 footer h3{font-family:Newsreader,serif;font-style:italic;font-weight:400;color:var(--altin);font-size:1.1rem;margin-bottom:14px;border-bottom:1px solid rgba(232,192,82,.3);padding-bottom:10px}
 footer ul{list-style:none}
@@ -64,9 +64,9 @@ footer a:hover{color:var(--altin)}
 footer .gorus p{font-size:14.5px;margin-bottom:6px}
 footer .gorus .dugme{border-color:var(--altin);color:#fbf3e4}
 footer .gorus .dugme:hover{background:var(--altin);color:var(--kahve)}
-footer .bant-alt{height:170px;background:url(../assets/doku-tas.jpg) center 70%/cover;display:grid;place-items:center;max-width:1176px;margin:0 auto}
+footer .bant-alt{height:170px;background:url(../assets/doku-deri-orta.jpg) center/cover;display:grid;place-items:center;max-width:1176px;margin:0 auto}
 footer .bant-alt img{width:min(360px,70vw)}
-footer .yasal{max-width:1240px;margin:0 auto;padding:24px 32px 34px;font-size:13.5px;color:#cdbba5}
+footer .yasal{max-width:1240px;margin:0 auto;padding:24px 32px 34px;font-size:13.5px;color:#d8bdb6}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--pirinc);outline-offset:3px}
 @media (max-width:900px){
  .hero{height:360px}
