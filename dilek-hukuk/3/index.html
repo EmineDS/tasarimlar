@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dilek Hukuk ve Danışmanlık · Pendik avukat</title>
+<meta name="description" content="Pendik'te ceza, aile, miras, gayrimenkul ve iş hukukunda avukatlık ve danışmanlık.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--siyah:#000;--karo:#141414;--karo2:#1c1c1c;--altin:#e5bd21;--fildisi:#f3eee2;--acik:#ece6d6;--yazi-acik:#f3eee2;--ikinci-acik:#d4cdbd;--yazi:#141210;--ikinci:#4a443a;--yesil:#1f8f4e}
+html{scroll-behavior:smooth}
+body{font-family:"Instrument Sans",system-ui,sans-serif;background:var(--siyah);color:var(--yazi-acik);line-height:1.6;font-size:17px}
+a{color:inherit}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:700;line-height:1.08;letter-spacing:-.01em}
+.kap{max-width:1240px;margin:0 auto;padding:0 32px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:16px;text-decoration:none;padding:15px 24px;border:1.5px solid transparent;transition:background .2s,color .2s}
+.btn svg{width:19px;height:19px}
+.btn.altin{background:var(--altin);color:#000}
+.btn.altin:hover{background:#f2cd3c}
+.btn.cizgi{border-color:var(--fildisi);color:var(--fildisi)}
+.btn.cizgi:hover{background:var(--fildisi);color:#000}
+:focus-visible{outline:3px solid var(--altin);outline-offset:3px}
+
+.hero{position:relative;min-height:min(100vh,860px);display:flex;flex-direction:column;background:#000 url(../assets/tokmak.jpg) right -300px center/auto 100% no-repeat}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#000 0,#000 28%,rgba(0,0,0,0) 48%),linear-gradient(180deg,rgba(0,0,0,.55) 0,rgba(0,0,0,.1) 30%,rgba(0,0,0,.35) 60%,#000 100%)}
+.hero header{position:relative;z-index:2}
+.hero header .kap{display:flex;align-items:center;gap:30px;height:96px}
+.hero header .logo img{width:112px}
+.hero nav{display:flex;gap:28px;margin-left:auto}
+.hero nav a{text-decoration:none;font-weight:600;font-size:15px}
+.hero nav a:hover{color:var(--altin)}
+.hero header .btn{padding:11px 18px;font-size:15px}
+.wa-kucuk{width:46px;height:46px;border-radius:50%;background:var(--yesil);display:grid;place-items:center;flex:none}
+.wa-kucuk svg{width:22px;height:22px;color:#fff}
+.hero .alt{position:relative;z-index:2;margin-top:auto;padding-bottom:70px}
+.hero .alt .kap{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end}
+.hero h1{font-size:clamp(2.6rem,6.2vw,5.4rem);max-width:12ch}
+.hero p{margin-top:20px;font-size:1.15rem;color:var(--ikinci-acik);max-width:34em}
+.hero .dugmeler{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.hero .puan{text-decoration:none;text-align:right;border-left:1.5px solid rgba(229,189,33,.6);padding-left:22px}
+.hero .puan strong{display:block;font-family:"Bodoni Moda",serif;font-size:3rem;line-height:1;color:var(--altin)}
+.hero .puan span{font-size:14.5px;color:var(--ikinci-acik)}
+
+section{padding:100px 0}
+.ust-baslik{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:48px}
+.ust-baslik h2{font-size:clamp(2.1rem,4vw,3.4rem)}
+.ust-baslik p{color:var(--ikinci-acik);max-width:30em;justify-self:end}
+.karolar{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.karo{background:var(--karo);border-top:2px solid var(--altin);padding:30px 26px 28px;display:flex;flex-direction:column;min-height:330px;text-decoration:none;transition:background .25s}
+.karo:hover{background:var(--karo2)}
+.karo h3{font-size:1.7rem}
+.karo ul{list-style:none;margin-top:18px;display:grid;gap:8px;color:var(--ikinci-acik);font-size:16px}
+.karo span{margin-top:auto;padding-top:20px;font-weight:600;color:var(--altin);font-size:15px}
+
+.alinti{background:var(--fildisi);color:var(--yazi)}
+.alinti .kap{display:grid;grid-template-columns:200px 1fr;gap:56px}
+.alinti .sol strong{display:block;font-family:"Bodoni Moda",serif;font-size:4.2rem;line-height:1}
+.alinti .sol .yildiz{color:#a37a00;letter-spacing:3px}
+.alinti .sol a{display:block;margin-top:10px;font-weight:600;color:var(--ikinci);font-size:15px;text-underline-offset:4px}
+.alinti blockquote{font-family:"Bodoni Moda",serif;font-weight:600;font-size:clamp(1.6rem,3vw,2.5rem);line-height:1.3;min-height:4.2em}
+.alinti cite{display:block;margin-top:22px;font-style:normal;font-weight:600;color:var(--ikinci)}
+.alinti .oklar{display:flex;gap:10px;margin-top:30px;align-items:center}
+.alinti button{width:50px;height:50px;border:1.5px solid var(--yazi);background:transparent;cursor:pointer;font-size:20px;color:var(--yazi)}
+.alinti button:hover{background:var(--yazi);color:var(--fildisi)}
+.alinti .sayac{margin-left:10px;font-weight:600;color:var(--ikinci)}
+
+.hakkinda{position:relative;overflow:hidden}
+.hakkinda::after{content:"";position:absolute;right:-120px;top:50%;width:640px;height:263px;transform:translateY(-50%);background:url(../assets/logo.png) center/contain no-repeat;opacity:.08;pointer-events:none}
+.hakkinda .kap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:64px}
+.hakkinda h2{font-size:clamp(2.1rem,4vw,3.2rem)}
+.hakkinda .metin p{color:var(--ikinci-acik);margin-bottom:18px}
+.hakkinda .metin b{color:var(--yazi-acik)}
+.hakkinda dl{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px;border-top:1px solid #333;padding-top:26px}
+.hakkinda dt{font-weight:700}
+.hakkinda dd{color:var(--ikinci-acik);font-size:15.5px}
+
+.iletisim{background:var(--karo)}
+.iletisim .kap{display:grid;grid-template-columns:1fr 1.15fr;gap:56px}
+.iletisim h2{font-size:clamp(2.1rem,4vw,3.2rem)}
+.iletisim ul{list-style:none;margin-top:34px;display:grid;gap:4px}
+.iletisim li a,.iletisim li div{display:flex;justify-content:space-between;gap:20px;padding:18px 0;border-bottom:1px solid #2d2d2d;text-decoration:none}
+.iletisim li small{color:var(--ikinci-acik);font-size:14.5px;flex:none}
+.iletisim li span{font-weight:600;text-align:right}
+.iletisim li a:hover span{color:var(--altin)}
+.harita{min-height:460px;background:#222}
+.harita iframe{width:100%;height:100%;min-height:460px;border:0;display:block;filter:grayscale(1) contrast(1.05)}
+
+footer{padding:40px 0;border-top:1px solid #222;color:var(--ikinci-acik);font-size:14.5px}
+footer .kap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer img{width:80px}
+footer nav{display:flex;gap:22px;flex-wrap:wrap}
+footer a{text-decoration:none}
+footer a:hover{color:var(--altin)}
+
+.yuzen{position:fixed;right:22px;bottom:22px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--yesil);display:grid;place-items:center;box-shadow:0 10px 26px rgba(0,0,0,.5)}
+.yuzen svg{width:30px;height:30px;color:#fff}
+.cerez{position:fixed;left:22px;bottom:22px;z-index:31;max-width:440px;background:var(--fildisi);color:var(--yazi);padding:20px 22px;font-size:15px}
+.cerez div{display:flex;gap:10px;margin-top:14px}
+.cerez button{font:inherit;font-weight:600;padding:9px 18px;border:1.5px solid var(--yazi);background:transparent;cursor:pointer}
+.cerez button.kabul{background:var(--yazi);color:var(--fildisi)}
+
+@media (max-width:1000px){
+ .hero nav{display:none}
+ .hero{background-position:center;background-size:cover}
+ .hero .alt .kap,.ust-baslik,.alinti .kap,.hakkinda .kap,.iletisim .kap{grid-template-columns:1fr}
+ .ust-baslik p{justify-self:start}
+ .hero .puan{text-align:left}
+ .karolar{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+ .kap{padding:0 20px}
+ .hero header .btn span{display:none}
+ .karolar,.hakkinda dl{grid-template-columns:1fr}
+ .karo{min-height:0}
+ section{padding:70px 0}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3z"/></symbol>
+</svg>
+
+<section class="hero" aria-labelledby="h1" style="padding:0">
+ <header>
+  <div class="kap">
+   <a class="logo" href="#"><img src="../assets/logo.png" alt="Dilek Hukuk ve Danışmanlık"></a>
+   <nav aria-label="Ana menü"><a href="#alanlar">Çalışma alanları</a><a href="#hakkimizda">Hakkımızda</a><a href="#">Blog</a><a href="#iletisim">İletişim</a></nav>
+   <a class="btn cizgi" href="tel:+905015142534"><svg><use href="#tel"/></svg><span>Hemen ara</span></a>
+   <a class="wa-kucuk" href="https://wa.me/905015142534" aria-label="WhatsApp'tan yazın"><svg><use href="#wa"/></svg></a>
+  </div>
+ </header>
+ <div class="alt">
+  <div class="kap">
+   <div>
+    <h1 id="h1">Davanızın her aşamasında yanınızdayız.</h1>
+    <p>Dilek Hukuk ve Danışmanlık, Pendik'te ceza, aile, miras, gayrimenkul ve iş hukukunda dava takip ediyor.</p>
+    <div class="dugmeler">
+     <a class="btn altin" href="tel:+905015142534"><svg><use href="#tel"/></svg>Bizi arayın</a>
+     <a class="btn cizgi" href="https://wa.me/905015142534"><svg><use href="#wa"/></svg>WhatsApp'tan yazın</a>
+    </div>
+   </div>
+   <a class="puan" href="https://share.google/l6IkGMTKzlNFVFIZG"><strong>4,9</strong><span>Google'daki müvekkil puanı</span></a>
+  </div>
+ </div>
+</section>
+
+<main>
+<section id="alanlar" aria-labelledby="alan-b">
+ <div class="kap">
+  <div class="ust-baslik">
+   <h2 id="alan-b">Çalışma alanlarımız</h2>
+   <p>Ceza davalarından kira ve iş uyuşmazlıklarına kadar 17 alanda avukatlık ve danışmanlık veriyoruz.</p>
+  </div>
+  <div class="karolar">
+   <a class="karo" href="#"><h3>Ceza hukuku</h3><ul><li>Ceza davası savunma</li><li>Ağır ceza savunma</li><li>Uyuşturucu ticareti suçları</li><li>Cinsel suçlar</li></ul><span>Ayrıntılar</span></a>
+   <a class="karo" href="#"><h3>Aile ve miras</h3><ul><li>Boşanma ve aile hukuku</li><li>Miras hukuku</li><li>Vesayet davaları</li><li>Vekaletname işlemleri</li></ul><span>Ayrıntılar</span></a>
+   <a class="karo" href="#iletisim"><h3>Gayrimenkul</h3><ul><li>Gayrimenkul ihtilafları</li><li>Ev sahibi ve kiracı</li><li>Mülk hissesi davaları</li></ul><span>Danışın</span></a>
+   <a class="karo" href="#iletisim"><h3>İş ve tazminat</h3><ul><li>İş hukuku</li><li>İcra hukuku</li><li>Sigorta ve maddi hasar</li><li>Kusurlu otomobil davaları</li><li>Hukuk danışmanlığı</li></ul><span>Danışın</span></a>
+  </div>
+ </div>
+</section>
+
+<section class="alinti" aria-labelledby="alinti-b">
+ <div class="kap">
+  <div class="sol">
+   <h2 id="alinti-b" style="font-size:1.1rem;font-family:'Instrument Sans',sans-serif;margin-bottom:12px">Google yorumları</h2>
+   <strong>4,9</strong>
+   <span class="yildiz" aria-hidden="true">★★★★★</span>
+   <a href="https://share.google/l6IkGMTKzlNFVFIZG">Tüm yorumları okuyun</a>
+  </div>
+  <div>
+   <blockquote id="soz">Yasin Bey alanında son derece bilgili, güvenilir bir avukat. Her aşamada bizi detaylı olarak bilgilendirdi.</blockquote>
+   <cite id="kim">Onur Kaya, 5 ay önce</cite>
+   <div class="oklar"><button type="button" data-yon="-1" aria-label="Önceki yorum">←</button><button type="button" data-yon="1" aria-label="Sonraki yorum">→</button><span class="sayac" id="sayac" aria-live="polite">1 / 6</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="hakkinda" id="hakkimizda" aria-labelledby="hak-b">
+ <div class="kap">
+  <h2 id="hak-b">Her dosyayı titizlikle inceliyor, size özel bir yol çiziyoruz.</h2>
+  <div class="metin">
+   <p><b>Dilek Hukuk ve Danışmanlık</b>, Av. Muhammet Yasin Dilek'in Pendik'teki hukuk bürosu. Yerli ve yabancı müvekkillerine hukukun üstünlüğü ilkesiyle avukatlık ve danışmanlık hizmeti veriyor.</p>
+   <p>Süreci şeffaf yürütüyor, dosyanızdaki her gelişmeyi zamanında paylaşıyoruz. Sorularınıza açık ve anlaşılır yanıtlar veriyoruz.</p>
+   <dl>
+    <div><dt>Kişiye özel strateji</dt><dd>Dosyanın kendi koşullarına göre plan</dd></div>
+    <div><dt>Güncel mevzuat</dt><dd>Yasa değişiklikleri ve içtihat takibi</dd></div>
+    <div><dt>Açık iletişim</dt><dd>Her aşamada bilgilendirme</dd></div>
+    <div><dt>Pendik'te büro</dt><dd>Halıcıoğlu İş Merkezi, kat 4</dd></div>
+   </dl>
+  </div>
+ </div>
+</section>
+
+<section class="iletisim" id="iletisim" aria-labelledby="il-b">
+ <div class="kap">
+  <div>
+   <h2 id="il-b">Büromuza ulaşın</h2>
+   <ul>
+    <li><a href="tel:+905015142534"><small>Telefon</small><span>+90 501 514 25 34</span></a></li>
+    <li><a href="https://wa.me/905015142534"><small>WhatsApp</small><span>WhatsApp'tan yazın</span></a></li>
+    <li><a href="mailto:info@dilekhukuk.com"><small>E-posta</small><span>info@dilekhukuk.com</span></a></li>
+    <li><div><small>Adres</small><span>Gazi Paşa Cd. Halıcıoğlu İş Merkezi No: 54 Kat: 4 Daire: 5, Pendik/İstanbul</span></div></li>
+   </ul>
+  </div>
+  <div class="harita"><iframe title="Dilek Hukuk ofisinin haritadaki yeri" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Hal%C4%B1c%C4%B1o%C4%9Flu%20%C4%B0%C5%9F%20Merkezi%2C%20Gazi%20Pa%C5%9Fa%20Cd.%2054%2C%20Pendik&z=16&output=embed"></iframe></div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="kap">
+  <img src="../assets/logo.png" alt="Dilek Hukuk logosu">
+  <nav aria-label="Alt menü"><a href="#">Ana sayfa</a><a href="#alanlar">Çalışma alanları</a><a href="#">Blog</a><a href="#iletisim">İletişim</a></nav>
+  <span>© 2026 Dilek Hukuk ve Danışmanlık. Bilgiler genel bilgilendirme amaçlıdır.</span>
+ </div>
+</footer>
+
+<a class="yuzen" href="https://wa.me/905015142534" aria-label="WhatsApp'tan yazın"><svg><use href="#wa"/></svg></a>
+<div class="cerez" id="cerez" hidden>Size daha iyi hizmet sunabilmek için sitemizde çerez kullanıyoruz. Ayrıntılar için Çerez Politikamızı inceleyebilirsiniz.<div><button type="button" class="kabul">Kabul et</button><button type="button">Reddet</button></div></div>
+<script>
+const Y=[
+ ['Yasin Bey alanında son derece bilgili, güvenilir bir avukat. Her aşamada bizi detaylı olarak bilgilendirdi.','Onur Kaya, 5 ay önce'],
+ ['5 yıllık çalıştığım firmadan tazminatımı alamıyordum. Bu hukuk bürosuna ulaştıktan sonra beni gayet iyi bir şekilde yönlendirdiler.','Furkan Koç, 1 ay önce'],
+ ['Davamız süresince gösterdikleri ilgi, şeffaflık ve profesyonellik için teşekkür ederim.','Ahmet Şeker, 4 hafta önce'],
+ ['Sorularıma beni güzelce dinleyerek kısa, öz ve net yanıtlar verdiler.','Senem Yurtseven, 2 hafta önce'],
+ ['Yasin Bey\'e çok teşekkür ederim. Danıştığım konularda bana çok açıklayıcı bir şekilde yardımcı oldu.','Enishan Uzakgören, 9 ay önce'],
+ ['İlgi ve alakaları, yönlendirmeleri, destek oldukları ve güzel kahveler için teşekkür ederim.','Onur Demir, 2 ay önce']
+];
+let i=0;const soz=document.getElementById('soz'),kim=document.getElementById('kim'),say=document.getElementById('sayac');
+document.querySelectorAll('.alinti button').forEach(b=>b.addEventListener('click',()=>{i=(i+ +b.dataset.yon+Y.length)%Y.length;soz.textContent=Y[i][0];kim.textContent=Y[i][1];say.textContent=(i+1)+' / '+Y.length}));
+const c=document.getElementById('cerez');
+if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
+c.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{localStorage.setItem('cerez',1);c.hidden=true}));
+</script>
+</body>
+</html>
