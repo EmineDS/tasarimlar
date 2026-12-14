@@ -6,6 +6,12 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Birebir İngilizce · Kişiye özel İngilizce eğitim</title>
 <meta name="description" content="Eğitmeninizle birebir İngilizce. Genel, kurumsal ve sınav İngilizcesi, yurtdışı eğitim. Ücretsiz deneme dersi ve seviye tespit sınavı.">
+<meta property="og:title" content="Birebir İngilizce · Kişiye özel İngilizce eğitim">
+<meta property="og:description" content="Birebir İngilizce için hazırlanan örnek ana sayfa tasarımları.">
+<meta property="og:image" content="https://emineds.github.io/tasarimlar/birebir-ingilizce/assets/paylasim.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -34,7 +40,7 @@ header nav a{text-decoration:none;font-weight:600;font-size:15px;color:#dfe6f3}
 header nav a:hover{color:#fff}
 header .btn{padding:11px 18px;font-size:15px}
 
-.hero{background:var(--lacivert);color:#fff;padding:72px 0 0;overflow:hidden}
+.hero{background:var(--lacivert) url(../assets/hero-arka.jpg) right center/cover no-repeat;color:#fff;padding:72px 0 0;overflow:hidden}
 .hero .kap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:end}
 .hero .sol{padding-bottom:96px}
 .hero h1{font-size:clamp(2.7rem,5.6vw,4.9rem);font-weight:800}
@@ -72,6 +78,8 @@ section{padding:104px 0}
 .program:hover{border-color:var(--lacivert)}
 .program .ikon{width:48px;height:48px;border-radius:12px;background:#eef2f9;display:grid;place-items:center;color:var(--lacivert)}
 .program .ikon svg{width:26px;height:26px}
+.program .ikon-g{width:84px;height:84px;border-radius:18px;margin:-6px 0 4px -6px}
+.subeler .harita{width:100%;aspect-ratio:2000/857;object-fit:cover;border-radius:22px;margin-bottom:44px}
 .program h3{font-size:1.45rem;font-weight:700}
 .program p{color:var(--ikinci);font-size:15.5px}
 .program span{margin-top:auto;font-weight:700;font-size:15px;color:var(--kirmizi)}
@@ -248,10 +256,10 @@ footer.alt .telif{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);pa
  <div class="kap">
   <div class="bas"><h2 id="pr-b">Hangi İngilizceye ihtiyacınız var?</h2><p>Kur sistemi yok. Her program sizin hedefinize ve müsaitliğinize göre hazırlanıyor.</p></div>
   <div class="izgara">
-   <a class="program" href="#"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 5h11a3 3 0 0 1 3 3v8H8l-4 3z"/><path d="M8 9h7M8 12h5"/></svg></span><h3>Genel İngilizce</h3><p>Konuşma, dinleme ve yazmada günlük hayatta rahat edeceğiniz seviyeye.</p><span>Programı inceleyin</span></a>
-   <a class="program vurgu" href="#"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20V8h16v12zM9 8V5h6v3M4 13h16"/></svg></span><h3>Kurumsal İngilizce</h3><p>Eğitim kendi ofisinizde. Kapalı grup eğitimleriyle 1 kişi fiyatına 6 kişiye ders.</p><span>Şirketiniz için teklif alın</span></a>
-   <a class="program" href="#"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 3h9l3 3v15H6zM9 11h6M9 15h6M9 7h3"/></svg></span><h3>Sınav İngilizcesi</h3><p>Hedeflediğiniz sınava göre çalışma planı ve deneme pratikleri.</p><span>Programı inceleyin</span></a>
-   <a class="program" href="#"><span class="ikon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.3 3 14.7 0 18M12 3c-3 3.3-3 14.7 0 18"/></svg></span><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><span>Programı inceleyin</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-genel.jpg" alt="" width="84" height="84" loading="lazy"><h3>Genel İngilizce</h3><p>Konuşma, dinleme ve yazmada günlük hayatta rahat edeceğiniz seviyeye.</p><span>Programı inceleyin</span></a>
+   <a class="program vurgu" href="#"><img class="ikon-g" src="../assets/ikon-kurumsal.jpg" alt="" width="84" height="84" loading="lazy"><h3>Kurumsal İngilizce</h3><p>Eğitim kendi ofisinizde. Kapalı grup eğitimleriyle 1 kişi fiyatına 6 kişiye ders.</p><span>Şirketiniz için teklif alın</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-sinav.jpg" alt="" width="84" height="84" loading="lazy"><h3>Sınav İngilizcesi</h3><p>Hedeflediğiniz sınava göre çalışma planı ve deneme pratikleri.</p><span>Programı inceleyin</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-yurtdisi.jpg" alt="" width="84" height="84" loading="lazy"><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><span>Programı inceleyin</span></a>
   </div>
  </div>
 </section>
@@ -324,6 +332,7 @@ footer.alt .telif{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.15);pa
 <section class="subeler" aria-labelledby="su-b">
  <div class="kap">
   <div class="bas"><h2 id="su-b">Neredeyiz?</h2><p>İstanbul'daki ofislerimizin yanında İzmir, Ankara, Antalya ve Dubai'de de eğitim veriyoruz.</p></div>
+  <img class="harita" src="../assets/istanbul-cizgi.jpg" alt="İstanbul silüeti, Ataşehir işaretli" loading="lazy">
   <ul>
    <li><b>Ataşehir</b><span>Genel merkez, İstanbul</span></li>
    <li><b>Maslak</b><span>İstanbul</span></li>

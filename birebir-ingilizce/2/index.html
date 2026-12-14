@@ -6,6 +6,12 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Birebir İngilizce · Kurumsal ve bireysel İngilizce</title>
 <meta name="description" content="Çalışanlarınız İngilizceyi kendi ofisinde öğrensin. Kurumsal, genel ve sınav İngilizcesi, birebir ya da kapalı grup.">
+<meta property="og:title" content="Birebir İngilizce · Kurumsal ve bireysel İngilizce">
+<meta property="og:description" content="Birebir İngilizce için hazırlanan örnek ana sayfa tasarımları.">
+<meta property="og:image" content="https://emineds.github.io/tasarimlar/birebir-ingilizce/assets/paylasim.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -67,6 +73,13 @@ section{padding:100px 0}
 
 .kurumsal{background:var(--acik)}
 .kurumsal .kap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.foto{position:relative;padding:0 0 70px 50px}
+.foto img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:26px}
+.foto .buyuk{position:absolute;left:0;bottom:0;width:min(330px,80%);padding:28px}
+.foto .buyuk .sayi{font-size:3.6rem}
+.foto .buyuk p{font-size:15px}
+.foto .buyuk .kisiler span{width:24px;height:24px}
+.program .ikon-g{width:84px;height:84px;border-radius:18px;margin:-8px 0 10px -8px}
 .buyuk{background:#fff;border-radius:24px;padding:44px;text-align:center;box-shadow:0 20px 50px rgba(20,40,78,.1)}
 .buyuk .sayi{display:flex;justify-content:center;align-items:center;gap:18px;font-weight:800;font-size:clamp(3.4rem,7vw,5.4rem);color:var(--lacivert);letter-spacing:-.04em;line-height:1}
 .buyuk .sayi i{font-style:normal;color:var(--kirmizi);font-size:.6em}
@@ -180,7 +193,7 @@ footer.alt a:hover{color:#fff}
  .buyuk,form{padding:26px}
  .yol{padding:28px 24px}
 }
-@media (max-width:560px){.pastel{width:290px;padding:24px}.oneri{flex-direction:column;align-items:flex-start}}
+@media (max-width:560px){.foto{padding:0 0 90px}.foto .buyuk{left:14px}.pastel{width:290px;padding:24px}.oneri{flex-direction:column;align-items:flex-start}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.yol{transition:none}.serit{overflow-x:auto}.serit .iz{animation:none}}
 </style>
 </head>
@@ -243,11 +256,12 @@ footer.alt a:hover{color:#fff}
    </ul>
    <a class="btn kirmizi" href="#iletisim">Şirketiniz için teklif alın</a>
   </div>
+  <div class="foto"><img src="../assets/ofis-ders.jpg" alt="Şirket toplantı odasında açık İngilizce kitabı, defter ve kahve" loading="lazy">
   <div class="buyuk" aria-label="Kapalı grup eğitimlerinde 1 kişi fiyatına 6 kişi">
    <div class="sayi">1 <i>=</i> 6</div>
    <p>Kapalı grup eğitimleriyle 1 kişi fiyatına 6 kişiye eğitim aldırabilirsiniz.</p>
    <div class="kisiler" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
-  </div>
+  </div></div>
  </div>
 </section>
 
@@ -255,9 +269,9 @@ footer.alt a:hover{color:#fff}
  <div class="kap">
   <div class="bas"><h2 id="pr-b">Bireysel programlar</h2><p>Kur sistemi yok. Müfredat ihtiyacınıza, program müsaitliğinize göre hazırlanır.</p></div>
   <div class="izgara">
-   <a class="program" href="#"><h3>Genel İngilizce</h3><p>Konuşma ağırlıklı derslerle günlük hayatta ve işte rahat iletişim.</p><span>İnceleyin</span></a>
-   <a class="program" href="#"><h3>Sınav İngilizcesi</h3><p>Hedef sınavınıza göre plan, konu tekrarı ve deneme pratikleri.</p><span>İnceleyin</span></a>
-   <a class="program" href="#"><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><span>İnceleyin</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-genel.jpg" alt="" width="84" height="84" loading="lazy"><h3>Genel İngilizce</h3><p>Konuşma ağırlıklı derslerle günlük hayatta ve işte rahat iletişim.</p><span>İnceleyin</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-sinav.jpg" alt="" width="84" height="84" loading="lazy"><h3>Sınav İngilizcesi</h3><p>Hedef sınavınıza göre plan, konu tekrarı ve deneme pratikleri.</p><span>İnceleyin</span></a>
+   <a class="program" href="#"><img class="ikon-g" src="../assets/ikon-yurtdisi.jpg" alt="" width="84" height="84" loading="lazy"><h3>Yurtdışı Eğitim</h3><p>Yurtdışında dil okulu ve eğitim seçeneklerinde yönlendirme.</p><span>İnceleyin</span></a>
   </div>
  </div>
 </section>
