@@ -5,6 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>Doç. Dr. Esra Özbaşlı · Kadın Hastalıkları ve Doğum · Nişantaşı</title>
+<meta property="og:title" content="Doç. Dr. Esra Özbaşlı · Kadın Hastalıkları ve Doğum · Nişantaşı">
+<meta property="og:description" content="Doç. Dr. Esra Özbaşlı için hazırlanan örnek ana sayfa tasarımları.">
+<meta property="og:image" content="https://emineds.github.io/tasarimlar/esra-ozbasli/assets/paylasim.jpg?v=1">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
 <meta name="description" content="Doç. Dr. Esra Özbaşlı, Nişantaşı'ndaki muayenehanesinde jinekoloji, gebelik takibi, menopoz, ürojinekoloji ve aile planlaması alanlarında hizmet veriyor.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -73,6 +80,24 @@ section{padding:110px 0}
 .ozgecmis .belge p{color:var(--ikinci-a);margin-top:4px}
 .ozgecmis .belge .dil-rozet{font-family:Gloock,serif;font-size:1.8rem;color:var(--altin)}
 
+
+/* kayan tedavi şeridi */
+.serit{background:#1a140f;padding:22px 0;overflow:hidden;border-top:1px solid var(--cizgi-a);border-bottom:1px solid var(--cizgi-a);-webkit-mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.serit .iz{display:flex;gap:14px;width:max-content;animation:kay 55s linear infinite}
+.serit span{flex:none;padding:10px 22px;border:1px solid var(--cizgi-a);border-radius:999px;color:var(--yazi-a);font-size:15.5px;font-weight:500;white-space:nowrap}
+.serit span:nth-child(3n+1){color:var(--altin);border-color:rgba(201,164,101,.6)}
+@keyframes kay{to{transform:translateX(calc(-50% - 7px))}}
+/* üstü çizili cümleler */
+.cizik{background:#efe6d8;text-align:center}
+.cizik ul{list-style:none;display:grid;gap:6px}
+.cizik li{font-family:Gloock,Georgia,serif;font-size:clamp(1.9rem,4.4vw,3.4rem);color:#6e5f50;line-height:1.25}
+.cizik li span{position:relative;display:inline-block}
+.cizik li span::after{content:"";position:absolute;left:-4%;right:-4%;top:54%;height:3px;background:var(--altin-k);transform:scaleX(0);transform-origin:left;transition:transform .7s ease}
+.cizik.gor li span::after{transform:scaleX(1)}
+.cizik.gor li:nth-child(2) span::after{transition-delay:.35s}
+.cizik.gor li:nth-child(3) span::after{transition-delay:.7s}
+.cizik h2{margin-top:44px;font-size:clamp(2.4rem,5vw,4rem);color:var(--yazi)}
+.cizik p{margin:16px auto 0;max-width:34em;color:var(--ikinci);font-size:1.1rem}
 .sss .kap{display:grid;grid-template-columns:.8fr 1.2fr;gap:72px}
 .sss h2{font-size:clamp(2.2rem,4vw,3.3rem)}
 .sss .sol p{margin-top:14px;color:var(--ikinci)}
@@ -127,7 +152,7 @@ footer a:hover{color:var(--altin)}
  .iletisim li>a,.iletisim li>div{grid-template-columns:1fr;gap:2px}
  section{padding:80px 0}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.alanlar .liste a{transition:none}}
+@media (prefers-reduced-motion:reduce){.serit{overflow-x:auto}.serit .iz{animation:none}.cizik li span::after{transform:scaleX(1);transition:none}html{scroll-behavior:auto}.alanlar .liste a{transition:none}}
 </style>
 </head>
 <body>
@@ -158,6 +183,8 @@ footer a:hover{color:var(--altin)}
  <div class="gorsel"><img src="../assets/portre.jpg" alt="Doç. Dr. Esra Özbaşlı Nişantaşı'ndaki muayenehanesinde"></div>
 </section>
 
+<div class="serit" id="serit" aria-label="Tedaviler"><span>Laparoskopik cerrahi</span><span>Histeroskopik cerrahi</span><span>Robotik cerrahi</span><span>Gebelik takibi</span><span>Doğum</span><span>Menopoz</span><span>İdrar kaçırması tedavisi</span><span>Aile planlaması</span><span>Genital estetik</span><span>Vajinal gençleştirme</span></div>
+
 <section class="alanlar" id="alanlar" aria-labelledby="al-b">
  <div class="kap">
   <div class="bas"><h2 id="al-b">Uzmanlık alanları</h2><p>Kadın sağlığının her döneminde muayene, tanı, tedavi ve takip.</p></div>
@@ -169,6 +196,14 @@ footer a:hover{color:var(--altin)}
    <a href="#"><svg class="ik" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M20 34s-12-7-12-16a7 7 0 0 1 12-5 7 7 0 0 1 12 5c0 9-12 16-12 16z"/></svg><h3>Genital estetik</h3><p>Genital estetik cerrahi ve vajinal gençleştirme.</p><svg class="ok"><use href="#ok"/></svg></a>
    <a href="#"><svg class="ik" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><rect x="9" y="8" width="22" height="24" rx="3"/><path d="M14 16h12M14 22h8"/></svg><h3>Aile planlaması</h3><p>Size uygun kontrasepsiyon yöntemi.</p><svg class="ok"><use href="#ok"/></svg></a>
   </div>
+ </div>
+</section>
+
+<section class="cizik" id="cizik" aria-labelledby="ci-b">
+ <div class="kap">
+  <ul aria-hidden="true"><li><span>Sorularım yarım kaldı.</span></li><li><span>Acele ettirildim.</span></li><li><span>Kimse bana anlatmadı.</span></li></ul>
+  <h2 id="ci-b">Burada her sorunuzu sorabilirsiniz.</h2>
+  <p>Muayenede ne bulunduğunu, hangi seçeneklerin olduğunu ve sonraki adımı birlikte konuşuruz.</p>
  </div>
 </section>
 
@@ -230,5 +265,11 @@ footer a:hover{color:var(--altin)}
  </div>
 </footer>
 <a class="yuzen" href="https://wa.me/905307754276" aria-label="WhatsApp'tan yazın"><svg><use href="#wa"/></svg></a>
+<script>
+(function(s){const iz=document.createElement('div');iz.className='iz';while(s.firstChild)iz.appendChild(s.firstChild);
+ [...iz.children].forEach(k=>{const c=k.cloneNode(true);c.setAttribute('aria-hidden','true');iz.appendChild(c)});s.appendChild(iz)})(document.getElementById('serit'));
+const ci=document.getElementById('cizik');
+if('IntersectionObserver' in window){new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){ci.classList.add('gor');o.disconnect()}},{threshold:.4}).observe(ci)}else ci.classList.add('gor');
+</script>
 </body>
 </html>
