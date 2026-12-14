@@ -305,7 +305,8 @@ document.querySelectorAll('.oklar button').forEach(b=>b.addEventListener('click'
 function otoKay(s){let dur=false;['mouseenter','focusin','touchstart'].forEach(e=>s.addEventListener(e,()=>dur=true));['mouseleave','focusout'].forEach(e=>s.addEventListener(e,()=>dur=false));
  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  setInterval(()=>{if(dur||document.hidden)return;const k=s.firstElementChild.getBoundingClientRect().width+20;
-  if(s.scrollLeft+s.clientWidth>=s.scrollWidth-5)s.scrollTo({left:0,behavior:'smooth'});else s.scrollBy({left:k,behavior:'smooth'})},4500)}
+  const h=s.scrollLeft+s.clientWidth>=s.scrollWidth-5?0:s.scrollLeft+k;s.scrollTo({left:h,behavior:'smooth'});
+  setTimeout(()=>{if(Math.abs(s.scrollLeft-h)>k/2)s.scrollLeft=h},900)},4500)}
 otoKay(s);
 const c=document.getElementById('cerez');
 if(!localStorage.getItem('cerez')&&location.hash!=='#o')c.hidden=false;
