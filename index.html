@@ -66,13 +66,9 @@ footer{max-width:1240px;margin:0 auto;padding:50px 24px 60px;color:#555c6b;font-
 <script>
 const d=document.querySelectorAll('nav.dizin button'),f=document.querySelectorAll('.firma');
 d.forEach(b=>b.addEventListener('click',()=>{
+ d.forEach(x=>x.setAttribute('aria-pressed',x===b));
  const t=b.dataset.s;
- if(t==='hepsi'){d.forEach(x=>x.setAttribute('aria-pressed',x===b))}
- else{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');
-  const sec=[...d].filter(x=>x.dataset.s!=='hepsi'&&x.getAttribute('aria-pressed')==='true');
-  d[0].setAttribute('aria-pressed',sec.length===0)}
- const ac=[...d].filter(x=>x.dataset.s!=='hepsi'&&x.getAttribute('aria-pressed')==='true').map(x=>x.dataset.s);
- f.forEach(x=>x.hidden=ac.length>0&&!ac.includes(x.dataset.sektor));
+ f.forEach(x=>x.hidden=t!=='hepsi'&&x.dataset.sektor!==t);
 }));
 </script>
 </body>
