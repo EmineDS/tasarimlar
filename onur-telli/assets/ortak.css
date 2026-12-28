@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+[id]{scroll-margin-top:96px}
+img,svg{display:block;max-width:100%}img{height:auto}
+a{color:inherit}
+.atla{position:absolute;left:-999px}.atla:focus{left:12px;top:12px;background:#fff;padding:10px 16px;z-index:99}
+:focus-visible{outline:3px solid #e08a2e;outline-offset:3px;border-radius:6px}
+.menu-ac{display:none}
+.akis{overflow:hidden}.akis .iz{display:flex;width:max-content;animation:kay 46s linear infinite}.akis .tur{display:flex}.akis:hover .iz{animation-play-state:paused}
+@keyframes kay{to{transform:translateX(-50%)}}
+.hareket .gz{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1);transition-delay:var(--g,0s)}
+.hareket .gz.gor{opacity:1;transform:none}
+.wa-sabit{position:fixed;right:20px;bottom:20px;z-index:40;width:60px;height:60px;border-radius:50%;background:#128c4b;display:grid;place-items:center;box-shadow:0 10px 26px rgba(8,40,30,.32);transition:transform .25s}
+.wa-sabit:hover{transform:scale(1.08)}.wa-sabit svg{width:32px;height:32px;fill:#fff}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.akis .iz{animation:none}.akis{overflow-x:auto}*{transition:none!important}}
